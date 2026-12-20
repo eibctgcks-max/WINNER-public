@@ -1,0 +1,526 @@
+
+
+
+
+
+
+
+
+
+html[class][class][class][class] body .series-card,
+html[class][class][class][class] body .shop-card,
+html[class][class][class][class] body .feature-card,
+html[class][class][class][class] body .community-card,
+html[class][class][class][class] body .next-race-card {
+  transition:
+    transform 180ms ease-out,
+    border-color 180ms ease-out,
+    filter 180ms ease-out;
+}
+
+html[class][class][class][class] body .series-card:hover,
+html[class][class][class][class] body .shop-card:hover,
+html[class][class][class][class] body .feature-card:hover,
+html[class][class][class][class] body .community-card:hover,
+html[class][class][class][class] body .next-race-card:hover {
+  transform: translateY(-2px);
+}
+
+
+#fp-skin[class][class][class][class] body .series-card:hover,
+#fp-skin[class][class][class][class] body .shop-card:hover,
+#fp-skin[class][class][class][class] body .feature-card:hover,
+#fp-skin[class][class][class][class] body .community-card:hover,
+#fp-skin[class][class][class][class] body .next-race-card:hover {
+  border-color: rgba(201, 164, 92, 0.35) !important;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.08));
+}
+
+
+
+
+
+
+html[class][class][class][class] body .shop-card-media,
+html[class][class][class][class] body .card-image {
+  overflow: hidden;
+}
+
+html[class][class][class][class] body .shop-card-media img,
+html[class][class][class][class] body .card-image img,
+html[class][class][class][class] body .series-cover img,
+html[class][class][class][class] body .news-cover img,
+html[class][class][class][class] body .news-card-media img,
+html[class][class][class][class] body .gallery-card figure img,
+html[class][class][class][class] body .gallery-card > img {
+  transition:
+    transform 240ms ease-out,
+    opacity 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html[class][class][class][class] body .shop-card-media:hover img,
+html[class][class][class][class] body .card-image:hover img,
+html[class][class][class][class] body .series-cover:hover img,
+html[class][class][class][class] body .news-cover:hover img,
+html[class][class][class][class] body .news-card-media:hover img,
+html[class][class][class][class] body .gallery-card figure:hover img,
+html[class][class][class][class] body .gallery-card:hover > img,
+html[class][class][class][class] body .series-card:hover .series-cover img,
+html[class][class][class][class] body .shop-card:hover .shop-card-media img,
+html[class][class][class][class] body .news-card:hover img,
+html[class][class][class][class] body .gallery-card:hover img {
+  transform: scale(1.035);
+}
+
+html[class][class][class][class] body .shop-card-media img,
+html[class][class][class][class] body .card-image img {
+  transition:
+    transform 180ms ease-out,
+    opacity 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html[class][class][class][class] body .shop-card-media:hover img,
+html[class][class][class][class] body .card-image:hover img {
+  transform: scale(1.03);
+}
+
+
+html[class][class][class][class] body .sponsor-wall-item img {
+  transition: opacity 180ms ease-out;
+}
+
+html[class][class][class][class] body .sponsor-wall-item:hover img {
+  opacity: 0.86;
+}
+
+
+html[class][class][class][class] body .site-header .site-nav > a {
+  position: relative;
+}
+
+html[class][class][class][class] body .site-header .site-nav > a::after {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  bottom: 5px;
+  height: 2px;
+  border-radius: var(--tz-r-md, 12px);
+  background-color: rgba(201, 164, 92, 0.9);
+  transform: scaleX(0);
+  transform-origin: left center;
+  
+
+  transition: transform 180ms ease-out !important;
+  pointer-events: none;
+}
+
+html[class][class][class][class] body .site-header .site-nav > a:hover::after,
+html[class][class][class][class] body .site-header .site-nav > a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+
+
+html[class][class][class][class] body .schedule-table tbody tr,
+html[class][class][class][class] body .results-table tbody tr,
+html[class][class][class][class] body .entrylist-table tbody tr {
+  transition: background-color 180ms ease-out;
+}
+
+html[class][class][class][class] body .schedule-table tbody tr > td,
+html[class][class][class][class] body .results-table tbody tr > td,
+html[class][class][class][class] body .entrylist-table tbody tr > td {
+  transition: background-color 180ms ease-out;
+}
+
+html[class][class][class][class] body .schedule-table tbody tr:hover,
+html[class][class][class][class] body .schedule-table tbody tr:hover > td,
+html[class][class][class][class] body .results-table tbody tr:hover,
+html[class][class][class][class] body .results-table tbody tr:hover > td,
+html[class][class][class][class] body .entrylist-table tbody tr:hover,
+html[class][class][class][class] body .entrylist-table tbody tr:hover > td {
+  background-color: rgba(255, 255, 255, 0.03) !important;
+}
+
+
+html[class][class][class][class] body .section-heading .eyebrow::before,
+html[class][class][class][class] body .section-grid .eyebrow::before,
+html[class][class][class][class] body .page-head .eyebrow::before,
+html[class][class][class][class] body .page-heading .eyebrow::before {
+  content: "";
+  display: block;
+  flex: none;
+  width: 16px;
+  height: 2px;
+  background-color: rgba(201, 164, 92, 0.85);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 200ms ease-out 80ms;
+  pointer-events: none;
+}
+
+html[class][class][class][class] body .tz-line-in .eyebrow::before {
+  transform: scaleX(1);
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  html[class][class][class][class] body .series-card,
+  html[class][class][class][class] body .shop-card,
+  html[class][class][class][class] body .feature-card,
+  html[class][class][class][class] body .community-card,
+  html[class][class][class][class] body .next-race-card,
+  html[class][class][class][class] body .shop-card-media img,
+  html[class][class][class][class] body .card-image img,
+  html[class][class][class][class] body .schedule-table tbody tr,
+  html[class][class][class][class] body .schedule-table tbody tr > td,
+  html[class][class][class][class] body .results-table tbody tr,
+  html[class][class][class][class] body .results-table tbody tr > td,
+  html[class][class][class][class] body .entrylist-table tbody tr,
+  html[class][class][class][class] body .entrylist-table tbody tr > td {
+    transition: none;
+  }
+
+  html[class][class][class][class] body .series-card:hover,
+  html[class][class][class][class] body .shop-card:hover,
+  html[class][class][class][class] body .feature-card:hover,
+  html[class][class][class][class] body .community-card:hover,
+  html[class][class][class][class] body .next-race-card:hover,
+  html[class][class][class][class] body .shop-card-media:hover img,
+  html[class][class][class][class] body .card-image:hover img {
+    transform: none;
+  }
+
+  html[class][class][class][class] body .series-card:hover,
+  html[class][class][class][class] body .shop-card:hover,
+  html[class][class][class][class] body .feature-card:hover,
+  html[class][class][class][class] body .community-card:hover,
+  html[class][class][class][class] body .next-race-card:hover {
+    filter: none;
+  }
+
+  #fp-skin[class][class][class][class] body .series-card:hover,
+  #fp-skin[class][class][class][class] body .shop-card:hover,
+  #fp-skin[class][class][class][class] body .feature-card:hover,
+  #fp-skin[class][class][class][class] body .community-card:hover,
+  #fp-skin[class][class][class][class] body .next-race-card:hover {
+    filter: none;
+  }
+
+  html[class][class][class][class] body .site-header .site-nav > a::after {
+    transition: none;
+  }
+
+  
+  html[class][class][class][class] body .shop-card:hover .shop-card-media img {
+    transform: none;
+  }
+
+  html[class][class][class][class] body .series-card::after {
+    transition: none;
+  }
+
+  html[class][class][class][class] body .section-heading .eyebrow::before,
+  html[class][class][class][class] body .section-grid .eyebrow::before,
+  html[class][class][class][class] body .page-head .eyebrow::before,
+  html[class][class][class][class] body .page-heading .eyebrow::before {
+    transform: scaleX(1);
+    transition: none;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+html[class][class][class][class] body .hero.home-hero .hero-content::after,
+html#fp-skin[class][class][class][class] body .hero.home-hero .hero-content::after {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 26px;
+  top: 168px;
+  bottom: 86px;
+  width: 1px;
+  pointer-events: none;
+  background-image: linear-gradient(
+    180deg,
+    rgba(201, 164, 92, 0) 0%,
+    rgba(201, 164, 92, 0.55) 14%,
+    rgba(201, 164, 92, 0.26) 58%,
+    rgba(201, 164, 92, 0.06) 82%,
+    rgba(201, 164, 92, 0) 100%
+  );
+  opacity: 0;
+  transition: opacity 320ms ease-out 240ms;
+}
+
+html[class][class][class][class] body.page-ready .hero.home-hero .hero-content::after,
+html#fp-skin[class][class][class][class] body.page-ready .hero.home-hero .hero-content::after {
+  opacity: 1;
+}
+
+
+
+
+
+html[class][class][class][class] body .metric strong {
+  position: relative;
+  transition:
+    filter 220ms ease-out,
+    color 220ms ease-out;
+}
+
+html[class][class][class][class] body .metric strong::after {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 1px;
+  pointer-events: none;
+  opacity: 0;
+  background-image: linear-gradient(
+    90deg,
+    rgba(232, 201, 135, 0.95) 0%,
+    rgba(232, 201, 135, 0.28) 74%,
+    rgba(232, 201, 135, 0) 100%
+  );
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition:
+    transform 240ms ease-out,
+    opacity 240ms ease-out;
+}
+
+html[class][class][class][class] body .metric:hover strong,
+html[class][class][class][class] body .metric strong:hover {
+  filter: brightness(1.22);
+  color: #f7ead2;
+}
+
+html[class][class][class][class] body .metric:hover strong::after,
+html[class][class][class][class] body .metric strong:hover::after {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+
+
+
+
+html[class][class][class][class] body :is(.sponsor-card, .team-card, .shop-card,
+    .standards-grid article, .community-card, .next-race-card) {
+  position: relative;
+}
+
+html[class][class][class][class] body :is(.sponsor-card, .team-card, .shop-card,
+    .standards-grid article, .community-card, .next-race-card)::after,
+html#fp-skin[class][class][class][class] body :is(.sponsor-card, .team-card, .shop-card,
+    .standards-grid article, .community-card, .next-race-card)::after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  border-radius: 1px;
+  pointer-events: none;
+  z-index: 3;
+  opacity: 0.95;
+  background-image: linear-gradient(
+    90deg,
+    rgba(232, 201, 135, 0.95) 0%,
+    rgba(232, 201, 135, 0.4) 52%,
+    rgba(232, 201, 135, 0) 100%
+  );
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 200ms ease-out;
+}
+
+html[class][class][class][class] body :is(.sponsor-card, .team-card, .shop-card,
+    .standards-grid article, .community-card, .next-race-card):hover::after,
+html[class][class][class][class] body :is(.sponsor-card, .team-card, .shop-card,
+    .standards-grid article, .community-card, .next-race-card):focus-within::after {
+  transform: scaleX(1);
+}
+
+
+
+html[class][class][class][class] body :is(.button, .tz-btn-gold, .nav-promo, .nav-strong,
+    .calm-textlink, .fp-tool, .nav-dropdown-toggle, .nav-auth-link, .admin-tab) {
+  transition:
+    transform 180ms ease-out,
+    background-color 180ms ease-out,
+    border-color 180ms ease-out,
+    color 180ms ease-out,
+    filter 180ms ease-out;
+}
+
+html[class][class][class][class] body :is(.button, .tz-btn-gold, .nav-promo, .nav-strong,
+    .calm-textlink, .fp-tool, .nav-dropdown-toggle, .nav-auth-link, .admin-tab):active {
+  transform: scale(0.97);
+}
+
+
+
+
+@keyframes tz-page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+html.js-anim body.page-ready main {
+  animation: tz-page-enter 300ms cubic-bezier(0.22, 0.8, 0.2, 1) both;
+}
+
+
+
+html[class][class][class][class] body .tz-motion-top {
+  transition:
+    opacity 180ms ease-out,
+    transform 180ms ease-out,
+    filter 180ms ease-out;
+}
+
+html[class][class][class][class] body .tz-motion-top.is-on:hover,
+html[class][class][class][class] body .tz-motion-top.is-on:focus-visible {
+  transform: translateY(-1px);
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.32));
+}
+
+
+
+
+
+html[class][class][class][class] body .site-header {
+  transition: filter 200ms ease-out;
+}
+
+html[class][class][class][class] body .site-header.scrolled {
+  filter: brightness(0.9) saturate(1.06);
+}
+
+html[class][class][class][class] body .site-header.scrolled::after {
+  height: 2px;
+  opacity: 1;
+}
+
+
+
+html[class][class][class][class] body .section-heading h2::after {
+  background-image: linear-gradient(
+    90deg,
+    rgba(232, 201, 135, 0.85) 0%,
+    rgba(232, 201, 135, 0.16) 100%
+  );
+  opacity: 0;
+  transition: opacity 260ms ease-out 80ms;
+}
+
+html[class][class][class][class] body .section-heading.tz-line-in h2::after,
+html[class][class][class][class] body .section-heading.in h2::after {
+  opacity: 1;
+}
+
+
+
+
+@media (prefers-reduced-motion: reduce) {
+  html[class][class][class][class] body :is(.button, .tz-btn-gold, .nav-promo, .nav-strong,
+      .calm-textlink, .fp-tool, .nav-dropdown-toggle, .nav-auth-link, .admin-tab) {
+    transition:
+      background-color 140ms ease-out,
+      border-color 140ms ease-out,
+      color 140ms ease-out;
+  }
+
+  html[class][class][class][class] body :is(.button, .tz-btn-gold, .nav-promo, .nav-strong,
+      .calm-textlink, .fp-tool, .nav-dropdown-toggle, .nav-auth-link, .admin-tab):active {
+    transform: none;
+  }
+
+  html.js-anim body.page-ready main {
+    animation: none;
+  }
+
+  html[class][class][class][class] body .metric strong {
+    transition: none;
+  }
+
+  html[class][class][class][class] body .metric:hover strong {
+    filter: none;
+    color: inherit;
+  }
+
+  html[class][class][class][class] body .metric strong::after {
+    transform: scaleX(1);
+    opacity: 1;
+    transition: none;
+  }
+
+  html[class][class][class][class] body :is(.sponsor-card, .team-card, .shop-card,
+      .standards-grid article, .community-card, .next-race-card)::after {
+    transform: scaleX(1);
+    transition: none;
+  }
+
+  html[class][class][class][class] body .hero.home-hero .hero-content::after {
+    opacity: 1;
+    transition: none;
+  }
+
+  html[class][class][class][class] body .tz-motion-top {
+    transition: none;
+  }
+
+  html[class][class][class][class] body .tz-motion-top.is-on:hover {
+    transform: none;
+    filter: none;
+  }
+
+  html[class][class][class][class] body .site-header {
+    transition: none;
+  }
+
+  html[class][class][class][class] body .site-header.scrolled {
+    filter: none;
+  }
+
+  html[class][class][class][class] body .section-heading h2::after {
+    opacity: 1;
+    transition: none;
+  }
+
+  html[class][class][class][class] body .shop-card-media img,
+  html[class][class][class][class] body .card-image img,
+  html[class][class][class][class] body .series-cover img,
+  html[class][class][class][class] body .news-cover img,
+  html[class][class][class][class] body .news-card-media img,
+  html[class][class][class][class] body .gallery-card figure img,
+  html[class][class][class][class] body .gallery-card > img {
+    transition: none;
+    transform: none;
+  }
+}

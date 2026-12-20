@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WINNER | WINNER 模拟赛车 · 官方赛事网站</title>
+    <meta
+      name="description"
+      content="WINNER WINNER 模拟赛车，模拟赛车官方赛事组织。发布联赛、耐力赛、青训挑战与社区活动的赛程、报名与成绩公告。"
+    >
+    <link rel="icon" type="image/png" href="WINNER1.png">
+    <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add("js-anim");</script>
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="topbar-inner">
+        <span class="topbar-official">WINNER 官方赛事网站</span>
+        <span class="topbar-meta">
+          <span>2026 夏季赛季进行中</span>
+          <a href="mailto:3608642248@qq.com">赛事咨询：3608642248@qq.com</a>
+        </span>
+      </div>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="WINNER 首页">
+        <img src="WINNER1.png" alt="WINNER">
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="打开导航">
+      <label class="nav-button" for="nav-toggle"><span></span></label>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">主页</a>
+        <a href="schedule.html">赛程表</a>
+        <a href="teams.html">车队</a>
+        <a href="#series">赛事体系</a>
+        <a href="#standards">办赛标准</a>
+<a href="register.html">报名</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero home-hero">
+        <img src="WINNER1.png" alt="WINNER 红色赛事标识">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">TIANYA ZHENGFENG CHAMPIONS CUP</p>
+          <h1>WINNER 模拟赛车</h1>
+          <p class="hero-copy">
+            模拟赛车官方赛事组织，面向车队、车手与观众发布赛程、报名与成绩公告，为每一位参赛者提供稳定、清晰、公正的竞速舞台。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="schedule.html">查看赛程</a>
+            <a class="button ghost" href="register.html">赛事报名</a>
+          </div>
+          <div class="countdown" id="race-countdown" aria-live="polite">
+            <div class="countdown-label">下一场比赛倒计时</div>
+            <div class="countdown-race" id="countdown-race-title"></div>
+            <div class="countdown-timer">
+              <div class="countdown-unit">
+                <span id="countdown-days">00</span>
+                <em>天</em>
+              </div>
+              <div class="countdown-sep">:</div>
+              <div class="countdown-unit">
+                <span id="countdown-hours">00</span>
+                <em>时</em>
+              </div>
+              <div class="countdown-sep">:</div>
+              <div class="countdown-unit">
+                <span id="countdown-minutes">00</span>
+                <em>分</em>
+              </div>
+              <div class="countdown-sep">:</div>
+              <div class="countdown-unit">
+                <span id="countdown-seconds">00</span>
+                <em>秒</em>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="notice-bar" aria-label="组委会公告">
+        <div class="notice-inner">
+          <span class="notice-tag">组委会公告</span>
+          <p class="notice-text">
+            2026 夏季赛季赛程已正式发布：GT 锦标赛 R1 报名通道开放中，请参赛车手留意官方社群发布的赛前 Briefing 与车手手册。<a href="schedule.html">查看完整赛程 →</a>
+          </p>
+        </div>
+      </aside>
+
+      <section class="intro section">
+        <div class="section-grid">
+          <div>
+            <p class="eyebrow accent">ABOUT WINNER</p>
+            <h2>把每一次线上比赛，办成值得认真准备的赛事。</h2>
+          </div>
+          <div class="intro-copy">
+            <p>
+              WINNER WINNER 模拟赛车是面向 Assetto Corsa Competizione、iRacing、F1 系列等平台的模拟赛车赛事组织。组委会负责联赛、杯赛与耐力赛的赛历制定、仲裁判罚、直播包装与车手社区服务。
+            </p>
+            <p>
+              本网站为赛事信息唯一官方发布渠道：车手可查询赛程、报名窗口与规则重点，车队可了解组别设置、直播安排与合作方式。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="metric-band" aria-label="赛事数据">
+        <div class="metric">
+          <strong>4</strong>
+          <span>赛事组别</span>
+        </div>
+        <div class="metric">
+          <strong>12</strong>
+          <span>赛季分站</span>
+        </div>
+        <div class="metric">
+          <strong>36+</strong>
+          <span>直播场次</span>
+        </div>
+        <div class="metric">
+          <strong>200+</strong>
+          <span>社区车手</span>
+        </div>
+      </section>
+
+      <section class="section dark" id="series">
+        <div class="section-heading">
+          <p class="eyebrow accent">SERIES</p>
+          <h2>赛事体系</h2>
+        </div>
+        <div class="series-grid">
+          <article class="feature-card">
+            <div class="card-image red-plate">
+              <span>GT3</span>
+            </div>
+            <h3>WINNER GT 锦标赛</h3>
+            <p>单车手正赛与冲刺赛组合，面向稳定参赛的个人车手与车队席位。</p>
+          </article>
+          <article class="feature-card">
+            <div class="card-image photo-plate">
+              <img src="WINNER.png" alt="WINNER 白底标识">
+            </div>
+            <h3>耐力挑战赛</h3>
+            <p>双人或多人接力，强调进站策略、长距离稳定性与团队调度。</p>
+          </article>
+          <article class="feature-card">
+            <div class="card-image outline-plate">
+              <span>Rookie</span>
+            </div>
+            <h3>新秀训练营</h3>
+            <p>低门槛入门组别，配套赛前 briefing、赛后回放复盘和判罚教学。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="schedule-preview section light">
+        <div class="section-grid compact">
+          <div>
+            <p class="eyebrow accent">CALENDAR</p>
+            <h2>下一阶段赛程</h2>
+          </div>
+          <a class="button outline-dark" href="schedule.html">完整赛程表</a>
+        </div>
+        <div class="race-list" id="schedule-preview-list">
+          <article class="race-row">
+            <time datetime="2026-07-12">07.12</time>
+            <div>
+              <h3>GT 锦标赛 R1</h3>
+              <p>Monza · 资格赛 20 分钟 / 正赛 60 分钟</p>
+            </div>
+            <span>报名开放</span>
+          </article>
+          <article class="race-row">
+            <time datetime="2026-07-26">07.26</time>
+            <div>
+              <h3>耐力挑战赛</h3>
+              <p>Spa-Francorchamps · 2 小时团队接力</p>
+            </div>
+            <span>车队确认</span>
+          </article>
+          <article class="race-row">
+            <time datetime="2026-08-09">08.09</time>
+            <div>
+              <h3>新秀训练营 R1</h3>
+              <p>Nurburgring GP · 练习赛 + 短正赛</p>
+            </div>
+            <span>预报名</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section dark" id="standards">
+        <div class="section-heading">
+          <p class="eyebrow accent">STANDARD</p>
+          <h2>办赛标准</h2>
+        </div>
+        <div class="standards-grid">
+          <article>
+            <span>01</span>
+            <h3>清晰赛历</h3>
+            <p>每个赛季提前发布分站、报名截止、服务器开放和赛后公告节点。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>赛事仲裁</h3>
+            <p>采用赛后申诉与回放审查流程，让车手知道判罚依据和处理结果。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>直播包装</h3>
+            <p>为重点赛事提供导播、榜单、赛前海报和赛后战报，强化观赛体验。</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>车队服务</h3>
+            <p>支持车队席位管理、涂装规范、赞助露出和跨赛事成绩记录。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta-band" id="contact">
+        <div>
+          <p class="eyebrow">JOIN THE GRID</p>
+          <h2>准备进入下一场 WINNER 赛事？</h2>
+          <p>车手报名、车队合作、直播共创与赛事赞助均可通过官方渠道联系组委会。</p>
+        </div>
+        <a class="button primary light-on-red" href="mailto:3608642248@qq.com">联系组委会</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="WINNER1.png" alt="WINNER">
+          <p class="footer-en">WINNER Sim Racing</p>
+          <p>WINNER 模拟赛车组委会 · 模拟赛车官方赛事组织。赛历、报名、成绩与判罚信息以此网站及官方社群发布为准。</p>
+        </div>
+        <div class="footer-col">
+          <h4>快速导航</h4>
+          <a href="index.html">网站主页</a>
+          <a href="schedule.html">赛季赛程表</a>
+          <a href="teams.html">参赛车队</a>
+          <a href="register.html">车手报名</a>
+</div>
+        <div class="footer-col">
+          <h4>赛事体系</h4>
+          <a href="#series">WINNER GT 锦标赛</a>
+          <a href="#series">耐力挑战赛</a>
+          <a href="#series">新秀训练营</a>
+          <a href="#standards">办赛标准</a>
+        </div>
+        <div class="footer-col">
+          <h4>联系组委会</h4>
+          <a href="mailto:3608642248@qq.com">3608642248@qq.com</a>
+          <a href="#contact">商务与赞助合作</a>
+          <a href="register.html">报名咨询</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 WINNER 模拟赛车 WINNER · 保留所有权利</span>
+        <span>本网站为模拟赛车爱好者赛事平台，赛事内容不涉及真实道路驾驶。</span>
+      </div>
+    </footer>
+    <script src="schedule-data.js"></script>
+    <script src="schedule-view.js"></script>
+    <script>
+      (function () {
+        var els = {
+          root: document.getElementById("race-countdown"),
+          title: document.getElementById("countdown-race-title"),
+          days: document.getElementById("countdown-days"),
+          hours: document.getElementById("countdown-hours"),
+          minutes: document.getElementById("countdown-minutes"),
+          seconds: document.getElementById("countdown-seconds"),
+        };
+
+        function pad(n) {
+          return String(n).padStart(2, "0");
+        }
+
+        function updateCountdown() {
+          var schedule = window.WINNERScheduleStore
+            ? window.WINNERScheduleStore.load()
+            : [];
+          var now = Date.now();
+          var next = null;
+
+          for (var i = 0; i < schedule.length; i++) {
+            var raceDate = new Date(schedule[i].date + "T00:00:00");
+            if (raceDate.getTime() > now) {
+              next = schedule[i];
+              break;
+            }
+          }
+
+          if (!next || !els.root) return;
+
+          els.title.textContent = next.title + " \u00b7 " + next.track;
+
+          var target = new Date(next.date + "T00:00:00").getTime();
+          var diff = target - now;
+
+          if (diff <= 0) {
+            els.root.classList.add("done");
+            els.title.textContent = next.title;
+            return;
+          }
+
+          var days = Math.floor(diff / 86400000);
+          var hours = Math.floor((diff % 86400000) / 3600000);
+          var minutes = Math.floor((diff % 3600000) / 60000);
+          var seconds = Math.floor((diff % 60000) / 1000);
+
+          els.days.textContent = pad(days);
+          els.hours.textContent = pad(hours);
+          els.minutes.textContent = pad(minutes);
+          els.seconds.textContent = pad(seconds);
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+      })();
+    </script>
+<script src="page-transition.js"></script>
+  </body>
+</html>

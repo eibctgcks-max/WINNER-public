@@ -1,0 +1,232 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.tz-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  width: 44px;
+  height: 24px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tz-switch__input {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.tz-switch__track {
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--tz-line-strong, rgba(255, 255, 255, 0.14));
+  border-radius: var(--tz-r-pill, 999px);
+  background-color: rgba(255, 255, 255, 0.06);
+  transition:
+    background-color var(--tz-dur, 180ms) var(--tz-ease, ease),
+    border-color var(--tz-dur, 180ms) var(--tz-ease, ease);
+}
+
+.tz-switch__thumb {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: var(--tz-text-3, rgba(255, 255, 255, 0.42));
+  pointer-events: none;
+  transition:
+    transform var(--tz-dur, 180ms) var(--tz-ease, ease),
+    background-color var(--tz-dur, 180ms) var(--tz-ease, ease),
+    box-shadow var(--tz-dur, 180ms) var(--tz-ease, ease);
+}
+
+.tz-switch:hover .tz-switch__track {
+  border-color: var(--tz-line-gold, rgba(201, 164, 92, 0.28));
+}
+
+.tz-switch__input:checked + .tz-switch__track {
+  border-color: var(--tz-line-gold-strong, rgba(201, 164, 92, 0.55));
+  background-color: var(--tz-gold-18, rgba(201, 164, 92, 0.18));
+}
+
+.tz-switch__input:checked ~ .tz-switch__thumb {
+  transform: translateX(20px);
+  background-color: var(--tz-gold-hi, #e8c987);
+  box-shadow: 0 0 12px rgba(201, 164, 92, 0.45);
+}
+
+.tz-switch__input:focus-visible + .tz-switch__track {
+  outline: 2px solid var(--tz-gold-hi, #e8c987);
+  outline-offset: 2px;
+}
+
+.tz-switch__input:active ~ .tz-switch__thumb {
+  transform: scale(0.92);
+}
+
+.tz-switch__input:checked:active ~ .tz-switch__thumb {
+  transform: translateX(20px) scale(0.92);
+}
+
+
+.af-status[data-af-status="on"] {
+  color: var(--tz-gold-hi, #e8c987);
+}
+
+.af-status[data-af-status="off"] {
+  color: var(--tz-text-3, rgba(255, 255, 255, 0.42));
+}
+
+
+.af-state-line {
+  display: flex;
+  align-items: center;
+  gap: var(--tz-s2, 8px);
+}
+
+
+
+
+
+
+
+
+
+#admin-tab-dashboard .dash-kpi-card.tz-card-glow:hover,
+#admin-tab-dashboard .dash-kpi-card.tz-card-glow:focus-within {
+  border-left-color: var(--tz-gold-hi, #e8c987);
+  border-color: var(--tz-line-gold, rgba(201, 164, 92, 0.28));
+}
+
+#admin-tab-dashboard .dash-kpi-card.tz-card-glow.is-alert:hover,
+#admin-tab-dashboard .dash-kpi-card.tz-card-glow.is-alert:focus-within {
+  border-left-color: var(--tz-red-hi, #d21a33);
+}
+
+
+
+
+
+
+
+
+.tz-skeleton-rows {
+  display: grid;
+  gap: var(--tz-s3, 12px);
+  margin-top: var(--tz-s2, 8px);
+}
+
+.tz-skeleton-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 96px;
+  gap: var(--tz-s4, 16px);
+  align-items: center;
+  padding: var(--tz-s3, 12px) 0;
+  border-bottom: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+}
+
+.tz-skeleton-row:last-child {
+  border-bottom: 0;
+}
+
+.tz-skeleton-col {
+  display: grid;
+  gap: var(--tz-s2, 8px);
+  min-width: 0;
+}
+
+
+
+
+
+
+
+
+.admin-form .admin-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--tz-s2, 8px);
+}
+
+.admin-checkbox input.tz-check {
+  flex: none;
+  align-self: flex-start;
+}
+
+
+
+
+
+@media (prefers-reduced-motion: reduce) {
+  .tz-switch__track,
+  .tz-switch__thumb {
+    transition: none;
+  }
+
+  .tz-switch__input:active ~ .tz-switch__thumb,
+  .tz-switch__input:checked:active ~ .tz-switch__thumb {
+    transform: none;
+  }
+
+  .tz-switch__input:checked ~ .tz-switch__thumb {
+    transform: translateX(20px);
+  }
+}
+
+
+
+
+
+.admin-table th.num,
+.admin-card th.num {
+  text-align: right;
+}
+
+.admin-table td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+  white-space: nowrap;
+}
+
+
+#aso-order-body td:nth-child(5),
+#rt-admin-licenses td:nth-child(2) {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}

@@ -1,0 +1,203 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 980px) {
+  
+
+  html body .topbar .topbar-inner {
+    gap: 8px;
+    padding: 0 12px;
+    min-width: 0;
+  }
+
+  html body .topbar .topbar-official {
+    flex: 0 1 auto;
+    min-width: 0;
+    max-width: 46vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  html body .topbar .topbar-meta {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+    margin-left: auto;
+    min-width: 0;
+  }
+
+  html body .topbar .topbar-meta > .auth-area {
+    display: inline-flex;
+    align-items: center;
+    gap: 0;
+  }
+
+  
+  html body .topbar .topbar-meta .auth-user,
+  html body .topbar .topbar-meta .auth-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  html body .topbar .topbar-meta .auth-menu {
+    display: grid;
+  }
+
+  html body .topbar .topbar-meta .auth-menu-item {
+    display: block;
+  }
+
+  html body .topbar .topbar-meta > .theme-toggle,
+  html body .topbar .topbar-meta > .fullscreen-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    min-width: 34px;
+    min-height: 30px;
+    padding: 0 10px;
+    border-radius: var(--tz-r-md, 12px);
+  }
+
+  
+
+  html body .topbar .topbar-meta > .theme-toggle:not(.fullscreen-toggle):not(.dark-toggle) {
+    display: inline-flex !important;
+  }
+
+  
+  html body .topbar .topbar-meta .theme-toggle-label,
+  html body .topbar .topbar-meta .fullscreen-label {
+    display: none;
+  }
+
+  html body .topbar .topbar-meta .auth-area .auth-btn {
+    min-height: 30px;
+    padding: 0 8px;
+  }
+
+  
+  html body .topbar .topbar-meta .auth-menu {
+    right: 0;
+    max-width: calc(100vw - 24px);
+  }
+
+  
+
+  html body .site-header .nav-toggle:checked ~ .nav-button span,
+  html body .site-header .nav-toggle:checked ~ .nav-button span:nth-child(1),
+  html body .site-header .nav-toggle:checked ~ .nav-button span:nth-child(2),
+  html body .site-header .nav-toggle:checked ~ .nav-button span:nth-child(3) {
+    transform: none;
+    opacity: 1;
+  }
+
+  html body .site-header .nav-button span,
+  html body .site-header .nav-button span::before,
+  html body .site-header .nav-button span::after {
+    transition: background-color 0.18s ease, opacity 0.18s ease;
+  }
+
+  
+  html body .site-header .nav-toggle:checked ~ .nav-button {
+    border: 1px solid rgba(201, 164, 92, 0.62);
+    border-radius: var(--tz-r-md, 12px);
+    background: rgba(201, 164, 92, 0.14);
+  }
+
+  html body .site-header .nav-button {
+    cursor: pointer;
+    touch-action: manipulation;
+    position: relative;
+    z-index: 6;
+  }
+
+  
+
+  html body .site-header .site-nav:not(.nav-return) {
+    max-height: calc(100vh - 116px);
+    max-height: calc(100dvh - 116px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+
+
+@media (min-width: 721px) and (max-width: 980px) {
+  html body .topbar .topbar-meta .theme-toggle-dot {
+    display: block;
+  }
+
+  html body .topbar .topbar-meta .fs-icon {
+    display: block;
+    width: 12px;
+    height: 12px;
+  }
+}
+
+
+
+@media (max-width: 640px) {
+  
+
+  html body .topbar .topbar-meta {
+    font-size: 0 !important;
+    max-width: none !important;
+    overflow: visible !important;
+  }
+
+  html body .topbar .topbar-meta .auth-area {
+    font-size: 0;
+  }
+
+  html body .topbar .topbar-official {
+    max-width: 40vw;
+    font-size: 10px;
+  }
+
+  html body .topbar .topbar-meta .auth-menu {
+    font-size: 13px;
+  }
+}
+
+
+
+@media (max-width: 380px) {
+  html body .topbar .topbar-inner {
+    padding: 0 10px;
+    gap: 6px;
+  }
+
+  html body .topbar .topbar-meta {
+    gap: 4px;
+  }
+
+  html body .topbar .topbar-meta > .theme-toggle,
+  html body .topbar .topbar-meta > .fullscreen-toggle {
+    min-width: 30px;
+    padding: 0 8px;
+  }
+}

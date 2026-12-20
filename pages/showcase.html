@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="zh-CN" id="fp-skin">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>实机演示与精彩集锦 · WINNER</title>
+    <link rel="canonical" href="https://tzccgt.cn/showcase.html">
+    <meta name="description" content="WINNER 赛事实机演示与精彩集锦：主屏静音循环播放，进入视口才加载；按分类查看实机演示、精彩集锦与赛道预览。">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WINNER">
+    <meta property="og:title" content="实机演示与精彩集锦 | WINNER">
+    <meta property="og:description" content="赛事实机录制影像：主屏循环播放，进入视口才加载，离开视口自动暂停。">
+    <meta property="og:image" content="https://tzccgt.cn/tzcc-logo.webp">
+    <meta property="og:url" content="https://tzccgt.cn/showcase.html">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/webp" href="favicon.webp?v=145366996">
+    <link rel="apple-touch-icon" href="apple-touch-icon.webp?v=273698203">
+    <link rel="preload" href="vendor/fonts/smiley-sans-zzz.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-sans-var.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-cond-600.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="_tz-page-showcase.css?v=801054239">
+    <script>document.documentElement.classList.add("js-anim");</script>
+    <script>
+      (function () {
+        var t = "apple";
+        try { t = window.localStorage.getItem("tzcc.theme.v1") === "classic" ? "classic" : "apple"; } catch (e) {}
+        document.documentElement.classList.add(t === "classic" ? "theme-classic" : "theme-apple");
+        document.documentElement.classList.add("theme-dark");
+      })();
+    </script>
+    <script>
+      (function () {
+        window.setTimeout(function () {
+          if (!document.body || !document.body.classList.contains("page-ready")) {
+            document.documentElement.classList.add("page-loading");
+          }
+        }, 350);
+      })();
+    </script>
+    <link rel="preload" as="image" href="sprint-watkins-glen-20261030.jpg?v=343703469" fetchpriority="high">
+
+
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebPage","name":"实机演示与精彩集锦","description":"WINNER 赛事实机演示与精彩集锦：主屏静音循环播放，进入视口才加载；按分类查看实机演示、精彩集锦与赛道预览。","url":"https://tzccgt.cn/showcase.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WINNER 模拟赛车赛事平台","url":"https://tzccgt.cn/"}}
+    </script>
+</head>
+  <body class="page-sub cp-body showcase-page">
+    <noscript><div class="tz-noscript">本页的赛程、名单、成绩等数据由脚本加载，当前浏览器未启用 JavaScript，列表可能为空。请启用 JavaScript 后刷新，或直接联系组委会。</div></noscript>
+    <div class="page-loader" aria-hidden="true"><span class="page-loader-ring"></span></div>
+    <div class="topbar">
+      <div class="topbar-inner">
+        <span class="topbar-official">WINNER 官方赛事网站</span>
+        <span class="topbar-meta">
+          赛事咨询：QQ:3515138405
+        </span>
+      </div>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="WINNER 首页">
+        <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER" width="800" height="427">
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="打开导航">
+      <label class="nav-button" for="nav-toggle"><span></span></label>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">赛事</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">赛程与直播</p>
+            <a data-feature="schedule" href="schedule.html">赛程</a>
+            <a data-feature="calendar" href="calendar.html">赛历</a>
+            <a data-feature="live" data-racing-link="live" href="live.html">赛事直播</a>
+            <p class="nav-dropdown-group">赛事与参与</p>
+            <a href="index.html#series">赛事体系</a>
+            <a href="series.html">赛事详情</a>
+            <a data-feature="driverTest" href="test.html">车手测试</a>
+            <a data-feature="registration" href="championship.html">车手报名</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">数据</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">榜单</p>
+            <a data-feature="seasons" href="seasons.html">车手积分榜</a>
+            <a data-feature="speedRanking" href="speed-ranking.html">圈速榜</a>
+            <a data-feature="ratings" href="ratings.html">车手评级</a>
+            <p class="nav-dropdown-group">比赛</p>
+            <a data-feature="speedRanking" href="timing.html">实时计时</a>
+            <a data-feature="entrylist" href="entrylist.html">参赛名单</a>
+            <a data-feature="teams" href="teams.html">车队</a>
+            <p class="nav-dropdown-group">档案</p>
+            <a data-feature="driverCareer" href="driver.html">车手生涯</a>
+            <a data-feature="tracks" data-racing-link="tracks" href="tracks.html">赛道资料</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">社区</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">社区</p>
+            <a data-feature="community" href="community-feed.html">社区动态</a>
+            <a data-feature="community" href="community-register.html">社区报名</a>
+            <a data-feature="community" href="community-create.html">社区比赛创建</a>
+            <p class="nav-dropdown-group">内容</p>
+            <a data-feature="news" href="news.html">新闻</a>
+            <a data-feature="gallery" href="gallery.html">赛事相册</a>
+            <a href="showcase.html">实机演示</a>
+          </div>
+        </div>
+<div class="nav-dropdown nav-dropdown--about">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">关于</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">关于</p>
+            <a href="about.html">关于我们</a>
+            <a data-feature="associations" href="associations.html">赛会</a>
+            <p class="nav-dropdown-group">规则与治理</p>
+            <a data-feature="rules" href="rules.html">线上竞赛规则</a>
+            <a data-feature="penalties" href="penalties.html">判罚公示</a>
+            <a data-feature="reports" href="reports.html">举报与申诉</a>
+            <a data-feature="bans" href="bans.html">封禁公示</a>
+            <p class="nav-dropdown-group">帮助</p>
+            <a data-feature="help" href="help.html">系统帮助</a>
+            <a data-feature="updates" href="updates.html">更新日志</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="cs-page cp-page showcase-main">
+      
+      <section class="cs-hero cp-hero showcase-hero" aria-labelledby="page-title">
+        <div class="cs-hero-inner">
+          <div class="cp-hero-main">
+            <nav class="cp-crumbs" aria-label="面包屑">
+              <ol>
+                <li></li>
+                <li><a href="community-feed.html">社区</a></li>
+                <li aria-current="page">实机演示与精彩集锦</li>
+              </ol>
+            </nav>
+            <p class="cs-kicker">SHOWCASE · 赛事实机影像</p>
+            <h1 class="cs-hero-title" id="page-title">实机演示与精彩集锦</h1>
+            <p class="cs-hero-lead">
+              主屏循环播放赛事实机演示与精彩集锦，下方按分类收录赛道预览与集锦片段。
+              播放器默认静音，点击音量键即可开声；视频只在需要时加载。
+            </p>
+            <p class="showcase-hero-note">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5"></path><path d="M12 7.6h.01"></path></svg>
+              <span>视频来自赛事实机录制，循环播放用于展示。</span>
+            </p>
+            <div class="cs-hero-meta">
+              <span class="cp-badge"><span class="showcase-dot" aria-hidden="true"></span>循环播放</span>
+              <span class="cp-badge cp-badge--neutral">默认静音</span>
+              <span class="cp-badge cp-badge--neutral">按需加载</span>
+            </div>
+          </div>
+          <aside class="cp-hero-aside showcase-hero-aside" aria-label="片库速览">
+            <p class="cp-hero-aside-title">SHOWREEL SNAPSHOT</p>
+            <dl class="cp-facts">
+              <div><dt>视频条目</dt><dd><span id="fact-videos">6</span> 条</dd></div>
+              <div><dt>已上传素材</dt><dd><span id="fact-ready">0</span> 条</dd></div>
+              <div><dt>视频分类</dt><dd><span id="fact-categories">3</span> 类</dd></div>
+              <div><dt>播放方式</dt><dd>静音 · 循环</dd></div>
+            </dl>
+            <p class="cp-hero-note">视频素材整理中，当前展示为占位封面与示例信息；素材就位后无需改动页面结构。</p>
+          </aside>
+        </div>
+      </section>
+
+      
+      <section class="cs-section showcase-theater-section" id="showcase-theater-section" aria-labelledby="theater-title">
+        <div class="cs-section-head">
+          <span class="cs-eyebrow">/ 01</span>
+          <h2 class="cs-title" id="theater-title">主屏 · 正在播放</h2>
+          <i class="cs-rule" aria-hidden="true"></i>
+        </div>
+
+        <div class="showcase-theater" id="showcase-theater">
+          <div class="showcase-player" id="showcase-player">
+            <div class="showcase-frame" id="showcase-frame" data-state="placeholder" tabindex="0" role="group" aria-label="视频播放器：按空格键播放或暂停">
+              <video
+                class="showcase-video"
+                id="showcase-video"
+                playsinline
+                loop
+                muted
+                preload="metadata"
+                aria-label="赛事实机演示视频"
+                aria-describedby="showcase-stage-note"
+              >
+                
+              </video>
+
+              <img class="showcase-poster" id="showcase-poster" src="sprint-watkins-glen-20261030.jpg?v=343703469" alt="" width="563" height="1000" decoding="async" style="object-position: 50% 58%">
+
+              <div class="showcase-skeleton tz-skeleton" id="showcase-skeleton" aria-hidden="true">
+                <span class="showcase-skeleton-label">视频加载中…</span>
+              </div>
+
+              <div class="showcase-fallback" id="showcase-fallback">
+                <span class="showcase-fallback-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M7 5v14"></path><path d="M17 5v14"></path><path d="M3 10h4"></path><path d="M3 14h4"></path><path d="M17 10h4"></path><path d="M17 14h4"></path></svg>
+                </span>
+                <p class="showcase-fallback-title" id="showcase-fallback-title">视频待上传</p>
+                <p class="showcase-fallback-desc" id="showcase-fallback-desc">当前为占位封面。组委会上传视频后，将在此自动循环播放。</p>
+                <button class="tz-btn-ghost tz-btn--sm showcase-fallback-action" id="showcase-retry" type="button" hidden>重新加载</button>
+              </div>
+
+              <div class="showcase-bigplay-wrap">
+                <button class="tz-btn-glow showcase-bigplay" id="showcase-bigplay" type="button" aria-label="播放当前视频">
+                  <svg class="showcase-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="currentColor"><path d="M8 5.5v13l11-6.5z"></path></svg>
+                  <span class="showcase-bigplay-text">播放</span>
+                </button>
+              </div>
+
+              <div class="showcase-corner showcase-corner--tl">
+                <span class="showcase-live"><span class="showcase-dot" aria-hidden="true"></span>实机录制</span>
+              </div>
+              <div class="showcase-corner showcase-corner--tr">
+                <span class="showcase-duration" id="showcase-frame-duration">00:00</span>
+              </div>
+            </div>
+
+            <div class="showcase-controls">
+              <div class="showcase-controls-buttons">
+                <button class="tz-btn-icon showcase-play" id="showcase-play" type="button" aria-label="播放视频" disabled>
+                  <svg class="showcase-icon icon-play" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="currentColor"><path d="M8 5.5v13l11-6.5z"></path></svg>
+                  <svg class="showcase-icon icon-pause" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="currentColor"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"></path></svg>
+                </button>
+                <button class="tz-btn-icon showcase-mute" id="showcase-mute" type="button" aria-label="取消静音" aria-pressed="true" data-muted="true" disabled>
+                  <svg class="showcase-icon icon-muted" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6.5 9H3v6h3.5L11 19z"></path><path d="M16 9.5 20 14.5"></path><path d="M20 9.5 16 14.5"></path></svg>
+                  <svg class="showcase-icon icon-sound" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6.5 9H3v6h3.5L11 19z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7"></path><path d="M18.5 6a8.5 8.5 0 0 1 0 12"></path></svg>
+                </button>
+              </div>
+              <div class="showcase-timeline">
+                <input class="showcase-seek" id="showcase-seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="播放进度" disabled>
+              </div>
+              <div class="showcase-controls-time">
+                <span class="showcase-time-current" id="showcase-time-current">00:00</span>
+                <span class="showcase-time-sep" aria-hidden="true">/</span>
+                <span id="showcase-time-total">00:00</span>
+              </div>
+            </div>
+
+            <p class="showcase-note" id="showcase-stage-note">静音自动循环 · 进入视口才加载 · 离开视口自动暂停</p>
+            <noscript><p class="showcase-noscript">启用 JavaScript 后可在此播放视频。</p></noscript>
+          </div>
+
+          <div class="showcase-hint" id="showcase-hint" hidden>
+            <span class="showcase-hint-text" id="showcase-hint-text"></span>
+            <button class="tz-btn-ghost tz-btn--sm" id="showcase-hint-action" type="button" hidden>播放</button>
+          </div>
+
+          <div class="showcase-now">
+            <div class="showcase-now-main">
+              <p class="showcase-now-kicker"><span class="showcase-dot" aria-hidden="true"></span><span id="showcase-now-kicker">NOW SHOWING · 正在播放</span></p>
+              <p class="showcase-now-title" id="showcase-now-title">—</p>
+              <div class="showcase-now-tags" id="showcase-now-tags"></div>
+            </div>
+            <dl class="cp-facts showcase-now-facts">
+              <div><dt>时长</dt><dd id="now-duration">00:00</dd></div>
+              <div><dt>播放次数</dt><dd id="now-plays">0 次</dd></div>
+              <div><dt>素材状态</dt><dd id="now-status">待上传</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <p class="showcase-sr-only" id="showcase-live" aria-live="polite"></p>
+      </section>
+
+      
+      <section class="cs-section showcase-grid-section" id="showcase-grid-section" aria-labelledby="grid-title">
+        <div class="cs-section-head">
+          <span class="cs-eyebrow">/ 02</span>
+          <h2 class="cs-title" id="grid-title">集锦列表</h2>
+          <i class="cs-rule" aria-hidden="true"></i>
+        </div>
+
+        <div class="cp-toolbar showcase-toolbar">
+          <div class="cp-chips" id="showcase-filters" role="group" aria-label="按分类筛选视频">
+            <button class="cp-chip" type="button" data-filter="all" aria-pressed="true">全部<span class="cp-chip-count" data-count="all">6</span></button>
+            <button class="cp-chip" type="button" data-filter="demo" aria-pressed="false">实机演示<span class="cp-chip-count" data-count="demo">2</span></button>
+            <button class="cp-chip" type="button" data-filter="highlight" aria-pressed="false">精彩集锦<span class="cp-chip-count" data-count="highlight">2</span></button>
+            <button class="cp-chip" type="button" data-filter="track" aria-pressed="false">赛道预览<span class="cp-chip-count" data-count="track">2</span></button>
+          </div>
+          <p class="cp-toolbar-note" id="showcase-count-note">共 6 条视频</p>
+        </div>
+
+        <div class="showcase-grid" id="showcase-grid"></div>
+        <p class="showcase-grid-empty" id="showcase-grid-empty" hidden>该分类下暂无视频。</p>
+      </section>
+
+      
+      <section class="cs-section showcase-empty-section" id="showcase-empty-section" aria-labelledby="empty-title" hidden>
+        <div class="tz-empty showcase-empty">
+          <span class="tz-empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M7 5v14"></path><path d="M17 5v14"></path><path d="M10.5 9.5v5l4.5-2.5z"></path></svg>
+          </span>
+          <p class="tz-empty-title" id="empty-title">还没有可播放的视频</p>
+          <p class="tz-empty-desc">赛事实机录制的视频正在整理中，上传后会自动出现在这里。你也可以先看看赛事相册与赛程安排。</p>
+          <div class="tz-empty-actions">
+            <a class="tz-btn-ghost" href="gallery.html">赛事相册</a>
+            <a class="tz-btn-gold" href="schedule.html">查看赛程</a>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="cs-section showcase-guide-section" id="showcase-guide-section" aria-labelledby="guide-title">
+        <div class="cs-section-head">
+          <span class="cs-eyebrow">/ 03</span>
+          <h2 class="cs-title" id="guide-title">观看说明</h2>
+          <i class="cs-rule" aria-hidden="true"></i>
+        </div>
+        <p class="cs-lead">为了不打扰浏览、也为了节省流量，播放器默认静音、按需加载，并在离开时自动暂停。</p>
+        <div class="cs-grid cs-grid-4">
+          <article class="cs-card">
+            <span class="cs-card-no" aria-hidden="true">01</span>
+            <h3 class="cs-card-title">静音循环</h3>
+            <p class="cs-card-body">进入视口后静音自动循环播放；点击音量键即可开声，刷新页面后回到静音。</p>
+          </article>
+          <article class="cs-card">
+            <span class="cs-card-no" aria-hidden="true">02</span>
+            <h3 class="cs-card-title">按需加载</h3>
+            <p class="cs-card-body">主屏只预载元数据，集锦封面进入视口才加载；页面始终只有一个视频元素，不预下整片。</p>
+          </article>
+          <article class="cs-card">
+            <span class="cs-card-no" aria-hidden="true">03</span>
+            <h3 class="cs-card-title">离屏暂停</h3>
+            <p class="cs-card-body">离开视口或切到后台时自动暂停，回到页面继续播放，不会在后台偷跑流量。</p>
+          </article>
+          <article class="cs-card">
+            <span class="cs-card-no" aria-hidden="true">04</span>
+            <h3 class="cs-card-title">省流与无障碍</h3>
+            <p class="cs-card-body">窄屏且非 Wi‑Fi 时不自动播放；尊重系统「减少动态效果」，支持 Tab 聚焦与空格键播放/暂停。</p>
+          </article>
+        </div>
+        <p class="cs-note">
+          当前条目为占位示例：封面取自站内现有品牌图，视频文件待组委会上传后替换；替换素材不需要改动页面结构，赛程与报名信息不受影响。
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid hd-footer-grid">
+        <div class="footer-brand">
+          <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER" width="800" height="427">
+          <p class="footer-en">WINNER</p>
+          <p>WINNER 赛会 · 模拟赛车官方赛事组织。赛历、报名、成绩与判罚信息以此网站及官方社群发布为准。</p>
+        </div>
+        <div class="footer-col">
+          <h3>关于赛事</h3>
+          <a href="about.html">关于 WINNER</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+          <a href="index.html#series">赛事体系</a>
+          <a data-feature="help" href="help.html">帮助中心</a>
+        </div>
+        <div class="footer-col">
+          <h3>快速导航</h3>
+          <a href="index.html">网站主页</a>
+          <a data-feature="schedule" href="schedule.html">赛季赛程</a>
+          <a data-feature="teams" href="teams.html">参赛车队</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">车手报名</a>
+          <a href="about.html">关于我们</a>
+          <a href="privacy.html">隐私政策</a>
+          <a href="terms.html">用户协议</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a data-feature="seasons" href="seasons.html">赛季积分</a>
+          <a data-feature="associations" href="associations.html">赛会</a>
+          <a data-feature="driverTest" href="test.html">车手测试</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+          <a data-feature="bans" href="bans.html">封禁公示</a>
+        </div>
+        <div class="footer-col">
+          <h3>赛事体系</h3>
+          <a href="index.html#series">ACC 官方联赛</a>
+          <a href="index.html#series">LMU 耐力挑战</a>
+          <a href="index.html#series">F1 系列赛</a>
+          <a href="index.html#series">Everything 综合赛</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+        </div>
+        <div class="footer-col">
+          <h3>媒体</h3>
+          <a data-feature="news" href="news.html">新闻动态</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a href="showcase.html">实机演示</a>
+          <a data-feature="live" href="live.html">赛事直播</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+        </div>
+        <div class="footer-col">
+          <h3>联系与社交</h3>
+          <span class="footer-quiet">赛事咨询：QQ:3515138405</span>
+          <a href="https://space.bilibili.com/3632314183584402" target="_blank" rel="noopener">B 站官方账号</a>
+          <a href="index.html#contact">商务与赞助合作</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">报名咨询</a>
+          <a data-feature="help" href="help.html#contact">联系赛会</a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-links-label">友情链接</span>
+        <a href="https://acc.hh17.top/" target="_blank" rel="noopener">争锋小助手</a>
+      </div>
+      <div class="footer-bottom">
+        <span data-c="footer.bottom.copy">© 2026 WINNER · 保留所有权利</span>
+        <a class="footer-icp" data-icp href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" hidden></a>
+        <span class="footer-disclaimer">本网站为模拟赛车爱好者赛事平台，赛事内容不涉及真实道路驾驶。</span>
+      </div>
+    </footer>
+
+    <script src="auth.js?v=838317316"></script>
+    <script src="page-content-store.js?v=521898372"></script>
+    <script src="page-content.js?v=847775730"></script>
+    <script src="utils.js?v=125908213"></script>
+    <script src="table-scroll-hint.js?v=771967446"></script>
+    <script src="theme.js?v=300060242"></script>
+    <script src="curve-loader.js?v=253747300"></script>
+    <script src="page-transition.js?v=687601082"></script>
+    <script src="registration-link.js?v=280371306"></script>
+    <script src="report-float.js?v=126472250"></script>
+    <script src="ban-guard.js?v=930459178"></script>
+    <script src="nav-dropdown.js?v=819544953"></script>
+    <script src="nav-auth.js?v=609365097"></script>
+    <script src="error-guard.js?v=25492885"></script>
+    <script src="smooth-nav.js?v=318450896" defer></script>
+    <script src="premium-ui.js?v=652847986" defer></script>
+    <script src="fullpush-skin.js?v=582642224" defer></script>
+    <script src="stage-guard.js?v=72230442"></script>
+    <script src="feature-guard.js?v=227088604"></script>
+    <script src="showcase-data.js?v=944733704"></script>
+    <script src="showcase.js?v=394666856"></script>
+    <script src="error-collector.js?v=99269756" defer></script>
+      <script src="calm.js?v=275812598" defer></script>
+  <script src="enterprise.js?v=682103605" defer></script>
+  <script defer src="haute.js?v=139600524"></script>
+  <script src="spa-router.js?v=486763048"></script>
+</body>
+</html>

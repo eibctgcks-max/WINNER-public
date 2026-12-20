@@ -1,0 +1,368 @@
+
+
+
+
+
+.reg-layout {
+  width: min(100%, var(--tz-max));
+  margin: 0 auto;
+  padding: var(--tz-s9) var(--tz-gutter) var(--tz-s11);
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(320px, 1fr);
+  gap: var(--tz-s7);
+  align-items: start;
+}
+
+.reg-main,
+.reg-side {
+  min-width: 0;
+}
+
+.reg-side {
+  display: grid;
+  gap: var(--tz-s6);
+}
+
+.reg-form.admin-form {
+  position: static;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: var(--tz-s6);
+  gap: var(--tz-s5);
+}
+
+.reg-lead {
+  margin: var(--tz-s2) 0 0;
+  max-width: 54ch;
+  color: var(--body-light);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.reg-step {
+  flex: none;
+  color: var(--tz-gold);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  font-variant-numeric: tabular-nums;
+}
+
+.reg-fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0 0 var(--tz-s5);
+  border: 0;
+  border-bottom: 1px solid var(--line-light);
+  display: grid;
+  gap: var(--tz-s4);
+}
+
+.reg-form .reg-fieldset:last-of-type {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.reg-legend {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  color: var(--tz-gold);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+.reg-field {
+  display: grid;
+  gap: var(--tz-s2);
+  min-width: 0;
+  color: var(--body-light);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.reg-field > span {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--tz-s2);
+}
+
+.reg-field em {
+  color: var(--tz-text-3);
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.reg-field input,
+.reg-field select {
+  width: 100%;
+}
+
+
+
+.reg-admission {
+  padding: var(--tz-s4);
+  border: 1px solid var(--tz-line-gold);
+  border-radius: var(--tz-r-md);
+  background: var(--tz-gold-10);
+  color: var(--body-light);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.reg-admission-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--tz-s2) var(--tz-s3);
+  margin-bottom: var(--tz-s2);
+}
+
+.reg-admission-tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 20px;
+  padding: 0 var(--tz-s2);
+  border: 1px solid var(--tz-line-gold-strong);
+  border-radius: var(--tz-r-pill);
+  color: var(--tz-gold-hi);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.reg-admission-title {
+  margin: 0;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.reg-admission-meta {
+  margin: 0 0 var(--tz-s2);
+  color: var(--tz-text-3);
+  font-size: 12px;
+}
+
+.reg-conditions {
+  display: grid;
+  gap: var(--tz-s2);
+  margin: var(--tz-s2) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reg-conditions li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--tz-s2);
+  color: var(--ink);
+}
+
+.reg-check {
+  flex: none;
+  color: var(--tz-gold-hi);
+  font-weight: 800;
+}
+
+.reg-admission-note {
+  margin: 0;
+  color: var(--tz-text-3);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.reg-admission-personal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--tz-s2);
+  margin: var(--tz-s3) 0 0;
+  padding-top: var(--tz-s3);
+  border-top: 1px solid var(--tz-line-gold);
+  color: var(--body-light);
+  font-size: 12px;
+}
+
+
+
+.reg-message {
+  padding: var(--tz-s3) var(--tz-s4);
+  border: 1px solid var(--tz-line);
+  border-radius: var(--tz-r-md);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+.reg-message[hidden] {
+  display: none;
+}
+
+.reg-message.is-error {
+  color: #ffb4bf;
+  border-color: rgba(210, 26, 51, 0.45);
+  background: rgba(200, 16, 46, 0.12);
+}
+
+.reg-message.is-success {
+  color: #b9e6cb;
+  border-color: rgba(85, 190, 130, 0.4);
+  background: rgba(60, 160, 100, 0.12);
+}
+
+.reg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--tz-s3);
+}
+
+.reg-actions .button {
+  min-width: 160px;
+  justify-content: center;
+}
+
+.reg-hint {
+  margin: 0;
+  color: var(--tz-text-3);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.reg-hint a {
+  color: var(--tz-gold-hi);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+
+
+#my-registrations {
+  scroll-margin-top: 120px;
+}
+
+.reg-mine-body {
+  margin-top: var(--tz-s5);
+}
+
+.reg-mine-loading,
+.reg-mine-empty {
+  margin: 0;
+  padding: var(--tz-s5);
+  border: 1px dashed var(--tz-line-strong);
+  border-radius: var(--tz-r-md);
+  color: var(--tz-text-2);
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.reg-mine-empty p {
+  margin: 0;
+}
+
+.reg-mine-empty .button {
+  margin-top: var(--tz-s4);
+}
+
+.reg-mine-empty .reg-mine-hint {
+  margin: var(--tz-s2) 0 0;
+  color: var(--tz-text-3);
+  font-size: 12px;
+}
+
+.reg-list {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reg-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--tz-s2) var(--tz-s3);
+  padding: var(--tz-s3) 0;
+  border-top: 1px solid var(--line-light);
+}
+
+.reg-item:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.reg-item-main {
+  min-width: 0;
+}
+
+.reg-item-title {
+  margin: 0;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.reg-item-meta {
+  margin: var(--tz-s1) 0 0;
+  color: var(--tz-text-3);
+  font-size: 12px;
+}
+
+.reg-item-time {
+  grid-column: 1 / -1;
+  color: var(--tz-text-3);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.reg-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 20px;
+  padding: 0 var(--tz-s2);
+  border: 1px solid var(--tz-line-gold);
+  border-radius: var(--tz-r-pill);
+  color: var(--tz-gold-hi);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.reg-badge.is-approved {
+  border-color: rgba(85, 190, 130, 0.45);
+  color: #8fe0b2;
+}
+
+.reg-badge.is-rejected {
+  border-color: rgba(210, 26, 51, 0.5);
+  color: #ff9aa7;
+}
+
+.reg-badge.is-unknown {
+  border-color: var(--tz-line-strong);
+  color: var(--tz-text-3);
+}
+
+@media (max-width: 980px) {
+  .reg-layout {
+    grid-template-columns: 1fr;
+    padding-top: var(--tz-s7);
+  }
+
+  .reg-side {
+    gap: var(--tz-s5);
+  }
+}
+
+@media (max-width: 640px) {
+  .reg-actions .button {
+    width: 100%;
+  }
+}

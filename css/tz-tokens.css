@@ -1,0 +1,276 @@
+
+
+
+
+
+:root {
+  
+  --tz-bg: #08090b;
+  --tz-surface: #0e1117;
+  --tz-surface-2: #11151d;
+  --tz-overlay: rgba(11, 14, 20, 0.92);
+
+  
+  --tz-red: #c8102e;
+  --tz-red-hi: #d21a33;
+  --tz-red-deep: #97101f;
+  --tz-gold: #c9a45c;
+  --tz-gold-hi: #e8c987;
+  --tz-gold-soft: #a8863d;
+
+  
+  --tz-text: rgba(255, 255, 255, 0.94);
+  --tz-text-2: rgba(255, 255, 255, 0.66);
+  --tz-text-3: rgba(255, 255, 255, 0.42);
+
+  
+  --tz-line: rgba(255, 255, 255, 0.08);
+  --tz-line-strong: rgba(255, 255, 255, 0.14);
+  --tz-line-gold: rgba(201, 164, 92, 0.28);
+  --tz-line-gold-strong: rgba(201, 164, 92, 0.55);
+
+  
+  --tz-r-xs: 6px;
+  --tz-r-sm: 8px;
+  --tz-r-md: 12px;
+  --tz-r-lg: 20px;
+  --tz-r-xl: 24px;
+  --tz-r-pill: 999px;
+
+  
+
+
+
+
+
+
+
+
+
+
+
+  --tz-sh-1: 0 1px 2px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --tz-sh-2: 0 2px 4px -2px rgba(0, 0, 0, 0.14), 0 4px 8px -4px rgba(0, 0, 0, 0.12);
+  --tz-sh-3: 0 2px 4px -2px rgba(0, 0, 0, 0.2), 0 4px 8px -4px rgba(0, 0, 0, 0.14),
+             0 8px 16px -8px rgba(0, 0, 0, 0.12);
+  --tz-sh-4: 0 4px 8px -4px rgba(0, 0, 0, 0.2), 0 8px 16px -8px rgba(0, 0, 0, 0.14),
+             0 16px 32px -16px rgba(0, 0, 0, 0.12);
+
+  
+  --tz-e1: var(--tz-sh-1);
+  --tz-e2: var(--tz-sh-2);
+  --tz-e3: var(--tz-sh-3);
+
+  
+  --tz-s1: 4px;
+  --tz-s2: 8px;
+  --tz-s3: 12px;
+  --tz-s4: 16px;
+  --tz-s5: 20px;
+  --tz-s6: 24px;
+  --tz-s7: 32px;
+  --tz-s8: 40px;
+  --tz-s9: 48px;
+  --tz-s10: 64px;
+  --tz-s11: 80px;
+
+  
+  --tz-topbar-h: 36px;
+  --tz-header-h: 68px;
+  --tz-max: 1440px;
+  --tz-gutter: 48px;
+  --tz-section-y: 91px;
+
+  
+
+
+
+
+
+
+
+
+  --tz-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --tz-ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --tz-ease-spring: cubic-bezier(0.18, 1.28, 0.36, 1);
+  --tz-dur-fast: 180ms;
+  --tz-dur: 180ms;
+  --tz-dur-slow: 240ms;
+  --tz-dur-bounce: 220ms;
+  --tz-dur-spring: 420ms;
+  --tz-stagger: 40ms;
+  
+  --tz-dur-num: 600ms;
+}
+
+@media (max-width: 980px) {
+  :root {
+    --tz-gutter: 24px;
+    --tz-section-y: 72px;
+  }
+}
+
+
+
+
+
+
+:root {
+  
+  --tz-white: #fff;
+  --tz-black: #000;
+  --tz-white-90: rgba(255, 255, 255, 0.9);
+  --tz-white-95: rgba(255, 255, 255, 0.95);
+  --tz-white-06: rgba(255, 255, 255, 0.06);
+  --tz-white-10: rgba(255, 255, 255, 0.1);
+
+  
+  --tz-gold-10: rgba(201, 164, 92, 0.1);
+  --tz-gold-16: rgba(201, 164, 92, 0.16);
+  --tz-gold-18: rgba(201, 164, 92, 0.18);
+
+  
+  --tz-red-cta: #d40f22;
+  --tz-red-dark: #c2101f;
+  --tz-text-muted: #8f96a3;
+
+  
+
+
+  
+  --tz-dur-150: 180ms;
+  --tz-dur-200: 200ms;
+  --tz-dur-220: 220ms;
+  --tz-dur-240: 240ms;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+:root {
+  
+  --tz-material-1: rgba(255, 255, 255, 0.025);
+  --tz-material-2: rgba(255, 255, 255, 0.05);
+  --tz-material-head: rgba(255, 255, 255, 0.03);
+
+  
+  --tz-hairline: rgba(255, 255, 255, 0.07);
+  --tz-card-line: rgba(255, 255, 255, 0.08);
+  --tz-field-line: rgba(255, 255, 255, 0.12);
+  --tz-btn-line: rgba(255, 255, 255, 0.14);
+
+  
+  --tz-material-overlay: rgba(16, 18, 22, 0.72);
+  --tz-blur-panel: blur(20px) saturate(180%);
+
+  
+  --tz-e1-apple: 0 2px 4px -2px rgba(0, 0, 0, 0.14);
+  --tz-e2-apple: 0 4px 8px -4px rgba(0, 0, 0, 0.12);
+  --tz-shadow-card: var(--tz-sh-2);
+
+  
+  --tz-focus-ring: 0 0 0 3px rgba(201, 164, 92, 0.28);
+
+  
+  --tz-radius-btn-primary: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+@font-face {
+  font-family: "SDK US Web";
+  src: url("vendor/fonts/sdk-us-web.ttf?v1") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TZCC Display";
+  src: url("vendor/fonts/smiley-sans-zzz.woff2?v1") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TZCC Petch";
+  src: url("vendor/fonts/chakra-petch-bold-italic.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "TZCC Cond";
+  src: url("vendor/fonts/tzcc-cond-400.woff2?v1") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "TZCC Cond";
+  src: url("vendor/fonts/tzcc-cond-600.woff2?v1") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "TZCC Sans";
+  src: url("vendor/fonts/tzcc-sans-var.woff2?v1") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  
+  --tz-font-stack-display:
+    "SDK US Web",
+    "TZCC Cond", "TZCC Display", "TZCC Sans",
+    "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei UI", "Microsoft YaHei",
+    "Source Han Sans SC", "Source Han Sans CN", "Noto Sans CJK SC", "Noto Sans SC",
+    "Hiragino Sans GB", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  
+  --tz-font-stack-sans:
+    "SDK US Web",
+    "TZCC Sans", "TZCC Display", "TZCC Cond",
+    "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei UI", "Microsoft YaHei",
+    "Source Han Sans SC", "Source Han Sans CN", "Noto Sans CJK SC", "Noto Sans SC",
+    "Hiragino Sans GB", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  
+  --tz-font-stack-mono:
+    "SDK US Web",
+    "TZCC Cond", "TZCC Petch", "TZCC Sans",
+    ui-monospace, "SF Mono", SFMono-Regular, "Cascadia Mono", Menlo, Consolas,
+    "Liberation Mono", monospace;
+  --font-display: var(--tz-font-stack-display);
+  --font-serif: var(--tz-font-stack-display);
+  --font-sans: var(--tz-font-stack-sans);
+  --font-mono: var(--tz-font-stack-mono);
+}
+
+
+body {
+  font-family: var(--font-sans);
+  font-synthesis-weight: none;
+}

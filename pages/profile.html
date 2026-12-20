@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="zh-CN" id="fp-skin">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WINNER">
+    <meta property="og:title" content="个人设置 | WINNER">
+    <meta property="og:description" content="WINNER 车手个人设置：修改昵称、头像与密码，查看历史参赛记录与我创建的车队。">
+    <meta property="og:image" content="https://tzccgt.cn/tzcc-logo.webp">
+    <meta property="og:url" content="https://tzccgt.cn/profile.html">
+    <meta name="twitter:card" content="summary">
+    <title>个人设置 · WINNER</title>
+    <link rel="canonical" href="https://tzccgt.cn/profile.html">
+    <meta name="description" content="WINNER 车手个人设置：修改昵称、头像与密码，查看历史参赛记录与我创建的车队。">
+    <link rel="icon" type="image/webp" href="favicon.webp?v=145366996">
+    <link rel="apple-touch-icon" href="apple-touch-icon.webp?v=273698203">
+    <link rel="preload" href="vendor/fonts/smiley-sans-zzz.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-sans-var.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-cond-600.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="_tz-page-profile.css?v=927765146">
+    <script>document.documentElement.classList.add("js-anim");</script>
+    <script>
+      (function () {
+        var t = "apple";
+        try { t = window.localStorage.getItem("tzcc.theme.v1") === "classic" ? "classic" : "apple"; } catch (e) {}
+        document.documentElement.classList.add(t === "classic" ? "theme-classic" : "theme-apple");
+        document.documentElement.classList.add("theme-dark");
+      })();
+    </script>
+    <script>
+      (function () {
+        window.setTimeout(function () {
+          if (!document.body || !document.body.classList.contains("page-ready")) {
+            document.documentElement.classList.add("page-loading");
+          }
+        }, 350);
+      })();
+    </script>
+
+
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebPage","name":"个人设置","description":"WINNER 车手个人设置：修改昵称、头像与密码，查看历史参赛记录与我创建的车队。","url":"https://tzccgt.cn/profile.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WINNER 模拟赛车赛事平台","url":"https://tzccgt.cn/"}}
+    </script>
+</head>
+  <body class="page-sub">
+    <div class="page-loader" aria-hidden="true"><span class="page-loader-ring"></span></div>
+    <div class="topbar">
+      <div class="topbar-inner">
+        <span class="topbar-official">WINNER 官方赛事网站</span>
+        <span class="topbar-meta">
+          赛事咨询：QQ:3515138405
+        </span>
+      </div>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="WINNER 首页">
+        <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER" width="800" height="427">
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="打开导航">
+      <label class="nav-button" for="nav-toggle"><span></span></label>
+            <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">赛事</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">赛程与直播</p>
+            <a data-feature="schedule" href="schedule.html">赛程</a>
+            <a data-feature="calendar" href="calendar.html">赛历</a>
+            <a data-feature="live" data-racing-link="live" href="live.html">赛事直播</a>
+            <p class="nav-dropdown-group">赛事与参与</p>
+            <a href="index.html#series">赛事体系</a>
+            <a href="series.html">赛事详情</a>
+            <a data-feature="driverTest" href="test.html">车手测试</a>
+            <a data-feature="registration" href="championship.html">车手报名</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">数据</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">榜单</p>
+            <a data-feature="seasons" href="seasons.html">车手积分榜</a>
+            <a data-feature="speedRanking" href="speed-ranking.html">圈速榜</a>
+            <a data-feature="ratings" href="ratings.html">车手评级</a>
+            <p class="nav-dropdown-group">比赛</p>
+            <a data-feature="speedRanking" href="timing.html">实时计时</a>
+            <a data-feature="entrylist" href="entrylist.html">参赛名单</a>
+            <a data-feature="teams" href="teams.html">车队</a>
+            <p class="nav-dropdown-group">档案</p>
+            <a data-feature="driverCareer" href="driver.html">车手生涯</a>
+            <a data-feature="tracks" data-racing-link="tracks" href="tracks.html">赛道资料</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">社区</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">社区</p>
+            <a data-feature="community" href="community-feed.html">社区动态</a>
+            <a data-feature="community" href="community-register.html">社区报名</a>
+            <a data-feature="community" href="community-create.html">社区比赛创建</a>
+            <p class="nav-dropdown-group">内容</p>
+            <a data-feature="news" href="news.html">新闻</a>
+            <a data-feature="gallery" href="gallery.html">赛事相册</a>
+            <a href="showcase.html">实机演示</a>
+          </div>
+        </div>
+<div class="nav-dropdown nav-dropdown--about">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">关于</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">关于</p>
+            <a href="about.html">关于我们</a>
+            <a data-feature="associations" href="associations.html">赛会</a>
+            <p class="nav-dropdown-group">规则与治理</p>
+            <a data-feature="rules" href="rules.html">线上竞赛规则</a>
+            <a data-feature="penalties" href="penalties.html">判罚公示</a>
+            <a data-feature="reports" href="reports.html">举报与申诉</a>
+            <a data-feature="bans" href="bans.html">封禁公示</a>
+            <p class="nav-dropdown-group">帮助</p>
+            <a data-feature="help" href="help.html">系统帮助</a>
+            <a data-feature="updates" href="updates.html">更新日志</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <h1 class="tz-sr-only">个人设置</h1>
+      <section class="profile-gate" id="profile-gate" hidden>
+        <div class="admin-gate-card">
+          <p class="eyebrow accent">MEMBER SETTINGS</p>
+          <h2>个人设置 · 登录后使用</h2>
+          <p class="admin-gate-text">所有注册车手均可使用：修改昵称、头像与密码，绑定 Steam 账号，查看历史参赛记录与你创建的车队。</p>
+          <button class="button primary" type="button" data-auth="open">登录 / 注册</button>
+          <a class="button ghost" href="index.html">返回首页</a>
+        </div>
+      </section>
+
+      
+      <section class="profile-hero-card" id="profile-hero" hidden>
+        <div class="profile-hero-inner">
+          <span class="auth-avatar profile-avatar" id="profile-avatar">T</span>
+          <div class="profile-hero-main">
+            <p class="eyebrow accent">ACCOUNT CENTER</p>
+            <h2 id="profile-nickname" class="profile-name-h2">车手</h2>
+            <p class="profile-handle" id="profile-meta">@username</p>
+            <div class="profile-chips">
+              <span class="profile-chip" id="profile-chip-steam"><i class="chip-dot"></i>Steam 读取中…</span>
+              <span class="profile-chip" id="profile-chip-license" data-feature="license"><i class="chip-dot"></i>驾照分 --</span>
+            </div>
+          </div>
+          <div class="profile-hero-actions">
+            <a data-feature="teams" class="button ghost compact-button" href="teams.html">车队管理</a>
+            <a data-feature="schedule" class="button ghost compact-button" href="schedule.html">查看赛程</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section light profile-section" id="profile-body" hidden>
+        
+        <div class="profile-stats">
+          <div class="metric"><strong id="stat-total">0</strong><span>我的报名</span></div>
+          <div class="metric"><strong id="stat-approved">0</strong><span>已获得席位</span></div>
+          <div class="metric"><strong id="stat-teams">0</strong><span>我创建的车队</span></div>
+          <div class="metric" data-feature="license"><strong id="panel-license">--</strong><span>驾照分</span></div>
+          <div class="metric"><strong id="panel-test">--</strong><span>车手测试最佳</span></div>
+        </div>
+
+        
+        <nav class="profile-tabs" role="tablist" aria-label="账号设置分类">
+          <button id="profile-tab-account" aria-controls="profile-panel-account" class="profile-tab active" type="button" role="tab" aria-selected="true" data-profile-tab="account">
+            <span class="tab-index">01</span>账号资料
+          </button>
+          <button id="profile-tab-binding" aria-controls="profile-panel-binding" class="profile-tab" type="button" role="tab" aria-selected="false" data-profile-tab="binding">
+            <span class="tab-index">02</span>游戏绑定
+          </button>
+          <button id="profile-tab-security" aria-controls="profile-panel-security" class="profile-tab" type="button" role="tab" aria-selected="false" data-profile-tab="security">
+            <span class="tab-index">03</span>安全设置
+          </button>
+          <button id="profile-tab-appearance" aria-controls="profile-panel-appearance" class="profile-tab" type="button" role="tab" aria-selected="false" data-profile-tab="appearance">
+            <span class="tab-index">04</span>外观偏好
+          </button>
+          <button id="profile-tab-data" aria-controls="profile-panel-data" class="profile-tab" type="button" role="tab" aria-selected="false" data-profile-tab="data">
+            <span class="tab-index">05</span>我的数据
+          </button>
+        </nav>
+
+        
+        <section id="profile-panel-account" role="tabpanel" aria-labelledby="profile-tab-account" tabindex="0" class="profile-tab-panel active" data-profile-panel="account">
+          <div class="profile-card">
+            <div class="profile-card-head">
+              <div>
+                <p class="eyebrow accent">PROFILE</p>
+                <h2>账号资料</h2>
+                <p class="admin-help">昵称与头像会显示在车队、报名与成绩页面。</p>
+              </div>
+            </div>
+            <form class="registration-edit-form" id="profile-form">
+              <label>
+                昵称
+                <input id="pf-nickname" type="text" maxlength="20" required placeholder="2-20 个字符">
+              </label>
+              <label>
+                头像
+                <span class="team-livery-row">
+                  <span class="auth-avatar profile-avatar-small" id="pf-avatar-preview">T</span>
+                  <label class="button ghost compact-button file-button">选择图片<input id="pf-avatar-file" type="file" accept="image/png,image/jpeg,image/webp"></label>
+                </span>
+              </label>
+              <div class="admin-actions left-actions">
+                <button class="button primary compact-button" type="submit">保存资料</button>
+              </div>
+              <p class="admin-help" id="pf-state">支持 PNG/JPG/WebP，建议方形图片。</p>
+            </form>
+          </div>
+
+          <div class="profile-card profile-card-inline">
+            <div class="inline-row">
+              <div>
+                <strong>用户名</strong>
+                <p class="admin-help">用户名创建后不可修改，用于登录。</p>
+              </div>
+              <span class="inline-value" id="profile-username">@username</span>
+            </div>
+            <div class="inline-row">
+              <div>
+                <strong>登录方式</strong>
+                <p class="admin-help">当前账号的登录凭证类型。</p>
+              </div>
+              <span class="inline-value" id="profile-provider">账号密码</span>
+            </div>
+            <div class="inline-row">
+              <div>
+                <strong>注册时间</strong>
+                <p class="admin-help">加入 WINNER 的时间。</p>
+              </div>
+              <span class="inline-value" id="profile-created">--</span>
+            </div>
+          </div>
+        </section>
+
+        
+        <section id="profile-panel-binding" role="tabpanel" aria-labelledby="profile-tab-binding" tabindex="0" class="profile-tab-panel" data-profile-panel="binding">
+          <div class="binding-card" id="profile-steam-panel">
+            <div class="binding-head">
+              <div class="binding-logo-wrap">
+                <span class="binding-logo">STEAM</span>
+                <span class="binding-logo-sub">ACCOUNT BINDING</span>
+              </div>
+              <span class="status soon" id="steam-status-badge">读取中…</span>
+            </div>
+
+            <div class="steam-summary" id="steam-summary">
+              <p class="admin-help">正在读取 Steam 绑定状态…</p>
+            </div>
+
+            <div class="steam-actions" id="steam-actions"></div>
+
+            <form class="steam-form" id="steam-form" hidden>
+              <label>
+                Steam ID 或自定义链接名
+                <input id="steam-input" type="text" placeholder="76561198xxxxxxxxx 或自定义名" maxlength="64" autocomplete="off">
+                <small class="auth-hint">17 位数字（steamID64）或个人资料页的自定义链接名</small>
+              </label>
+              <div class="admin-actions left-actions">
+                <button class="button primary" type="submit" id="steam-submit">保存绑定</button>
+                <button class="button ghost" type="button" id="steam-cancel">取消</button>
+              </div>
+              <p class="form-error" id="steam-error" hidden></p>
+            </form>
+
+            <p class="admin-help" id="steam-note"></p>
+
+            <div class="binding-guide">
+              <p class="binding-guide-title">如何找到你的 Steam ID</p>
+              <ol class="binding-guide-steps">
+                <li>打开 Steam 客户端或网页，进入 <strong>个人资料</strong></li>
+                <li>点击右上角 <strong>编辑个人资料</strong></li>
+                <li>页面地址栏中的 17 位数字即为 <strong>SteamID64</strong>，复制填入上方即可</li>
+              </ol>
+              <p class="admin-help">绑定后可随时更换或解绑；解绑不影响已有报名记录，但新报名需要重新填写 Steam 信息。</p>
+            </div>
+          </div>
+        </section>
+
+        
+        <section id="profile-panel-security" role="tabpanel" aria-labelledby="profile-tab-security" tabindex="0" class="profile-tab-panel" data-profile-panel="security">
+          <div class="profile-card">
+            <div class="profile-card-head">
+              <div>
+                <p class="eyebrow accent">SECURITY</p>
+                <h2>修改密码</h2>
+                <p class="admin-help">修改后请妥善保存新密码，下次登录需要使用新密码。</p>
+              </div>
+            </div>
+            <form class="registration-edit-form" id="profile-password-form">
+              <label>原密码<input id="pfp-old" type="password" autocomplete="current-password" required></label>
+              <label>新密码（至少 6 位）<input id="pfp-new" type="password" autocomplete="new-password" required></label>
+              <div class="admin-actions left-actions">
+                <button class="button primary compact-button" type="submit">更新密码</button>
+              </div>
+              <p class="admin-help" id="pfp-state">修改后请妥善保存新密码。</p>
+            </form>
+          </div>
+        </section>
+
+        
+        <section id="profile-panel-appearance" role="tabpanel" aria-labelledby="profile-tab-appearance" tabindex="0" class="profile-tab-panel" data-profile-panel="appearance">
+          <div class="profile-card">
+            <div class="profile-card-head">
+              <div>
+                <p class="eyebrow accent">APPEARANCE</p>
+                <h2>界面外观</h2>
+                <p class="admin-help">以下设置保存在本地，即时生效并全站通用。</p>
+              </div>
+            </div>
+            <div class="radius-setting">
+              <div class="theme-mode-row">
+                <label>
+                  明暗模式
+                  <button type="button" class="dark-toggle" id="pf-dark-toggle" title="切换白天 / 暗夜模式"><span class="dark-icon"></span><span class="dark-toggle-label">暗夜模式</span></button>
+                </label>
+                <p class="admin-help">白天 / 暗夜两套配色实时切换</p>
+              </div>
+              <label>
+                界面圆润度
+                <input type="range" id="pf-radius" min="0.5" max="1.5" step="0.05" value="1">
+              </label>
+              <p class="admin-help"><span id="pf-radius-value">100%</span> · 越小越方正，越大越圆润</p>
+              <div class="glass-setting">
+                <label>
+                  玻璃模糊
+                  <input type="range" id="pf-blur" min="4" max="28" step="1" value="18">
+                </label>
+                <p class="admin-help"><span id="pf-blur-value">18px</span> · 顶部玻璃模糊强度</p>
+                <label>
+                  玻璃透明度
+                  <input type="range" id="pf-alpha" min="0.3" max="1" step="0.02" value="0.72">
+                </label>
+                <p class="admin-help"><span id="pf-alpha-value">72%</span> · 顶部玻璃透明程度</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        
+        <section id="profile-panel-data" role="tabpanel" aria-labelledby="profile-tab-data" tabindex="0" class="profile-tab-panel" data-profile-panel="data">
+          <div class="profile-card">
+            <div class="profile-card-head">
+              <div>
+                <p class="eyebrow accent">MY ENTRIES</p>
+                <h2>历史参赛记录</h2>
+              </div>
+              <a data-feature="schedule" class="button ghost compact-button" href="schedule.html">去报名</a>
+            </div>
+            <div class="profile-entries" id="profile-entries">
+              <p class="admin-help">加载中...</p>
+            </div>
+          </div>
+
+          <div class="profile-card">
+            <div class="profile-card-head">
+              <div>
+                <p class="eyebrow accent">MY APPEALS</p>
+                <h2>我的申诉</h2>
+                <p class="admin-help">对比赛判罚有异议可提交申诉，赛会将在 3 个工作日内处理。</p>
+              </div>
+              <button class="button primary compact-button" type="button" id="appeal-open">＋ 提交申诉</button>
+            </div>
+            <form class="appeal-form" id="appeal-form" hidden>
+              <label>
+                申诉场次
+                <select id="appeal-race" required>
+                  <option value="">加载中…</option>
+                </select>
+              </label>
+              <div class="form-grid">
+                <label>
+                  申诉类型
+                  <select id="appeal-type">
+                    <option value="判罚申诉">判罚申诉</option>
+                    <option value="成绩异议">成绩异议</option>
+                    <option value="技术问题">技术问题</option>
+                    <option value="其他">其他</option>
+                  </select>
+                </label>
+                <label>
+                  联系方式（可选）
+                  <input id="appeal-contact" type="text" maxlength="60" placeholder="QQ / 微信，便于赛会联系">
+                </label>
+              </div>
+              <label>
+                申诉理由
+                <textarea id="appeal-reason" rows="4" maxlength="300" required placeholder="请描述申诉原因、涉及车手与时间点…"></textarea>
+              </label>
+              <div class="admin-actions left-actions">
+                <button class="button primary" type="submit" id="appeal-submit">提交申诉</button>
+                <button class="button ghost" type="button" id="appeal-cancel">取消</button>
+              </div>
+              <p class="form-error" id="appeal-error" hidden></p>
+            </form>
+            <div class="profile-entries" id="profile-appeals-list">
+              <p class="admin-help">加载中...</p>
+            </div>
+          </div>
+
+          <div class="profile-card">
+            <div class="profile-card-head">
+              <div>
+                <p class="eyebrow accent">MY TEAMS</p>
+                <h2>我创建的车队</h2>
+              </div>
+              
+            </div>
+            <div class="profile-teams" id="profile-teams">
+              <p class="admin-help">加载中...</p>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid hd-footer-grid">
+        <div class="footer-brand">
+          <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER" width="800" height="427">
+          <p class="footer-en">WINNER</p>
+          <p>WINNER 赛会 · 模拟赛车官方赛事组织。赛历、报名、成绩与判罚信息以此网站及官方社群发布为准。</p>
+        </div>
+        <div class="footer-col">
+          <h3>关于赛事</h3>
+          <a href="about.html">关于 WINNER</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+          <a href="index.html#series">赛事体系</a>
+          <a data-feature="help" href="help.html">帮助中心</a>
+        </div>
+        <div class="footer-col">
+          <h3>快速导航</h3>
+          <a href="index.html">网站主页</a>
+          <a data-feature="schedule" href="schedule.html">赛季赛程</a>
+          <a data-feature="teams" href="teams.html">参赛车队</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">车手报名</a>
+          <a href="about.html">关于我们</a>
+          <a href="privacy.html">隐私政策</a>
+          <a href="terms.html">用户协议</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a data-feature="seasons" href="seasons.html">赛季积分</a>
+          <a data-feature="associations" href="associations.html">赛会</a>
+          <a data-feature="driverTest" href="test.html">车手测试</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+          <a data-feature="bans" href="bans.html">封禁公示</a>
+        </div>
+        <div class="footer-col">
+          <h3>赛事体系</h3>
+          <a href="index.html#series">ACC 官方联赛</a>
+          <a href="index.html#series">LMU 耐力挑战</a>
+          <a href="index.html#series">F1 系列赛</a>
+          <a href="index.html#series">Everything 综合赛</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+        </div>
+        <div class="footer-col">
+          <h3>媒体</h3>
+          <a data-feature="news" href="news.html">新闻动态</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a href="showcase.html">实机演示</a>
+          <a data-feature="live" href="live.html">赛事直播</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+        </div>
+        <div class="footer-col">
+          <h3>联系与社交</h3>
+          <span class="footer-quiet">赛事咨询：QQ:3515138405</span>
+          <a href="https://space.bilibili.com/3632314183584402" target="_blank" rel="noopener">B 站官方账号</a>
+          <a href="index.html#contact">商务与赞助合作</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">报名咨询</a>
+          <a data-feature="help" href="help.html#contact">联系赛会</a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-links-label">友情链接</span>
+        <a href="https://acc.hh17.top/" target="_blank" rel="noopener">争锋小助手</a>
+      </div>
+      <div class="footer-bottom">
+        <span data-c="footer.bottom.copy">© 2026 WINNER · 保留所有权利</span>
+        <a class="footer-icp" data-icp href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" hidden></a>
+        <span class="footer-disclaimer">本网站为模拟赛车爱好者赛事平台，赛事内容不涉及真实道路驾驶。</span>
+      </div>
+    </footer>
+
+    <script src="auth.js?v=838317316"></script>
+    <script src="schedule-data.js?v=654150644"></script>
+    <script src="registration-data.js?v=178042226"></script>
+    <script src="team-store.js?v=717985178"></script>
+    <script src="media-store.js?v=148999248"></script>
+    <script src="gallery-store.js?v=907500583"></script>
+    <script src="profile-view.js?v=221817068"></script>
+    <script src="page-content-store.js?v=521898372"></script>
+    <script src="page-content.js?v=847775730"></script>
+    <script src="utils.js?v=125908213"></script>
+    <script src="table-scroll-hint.js?v=771967446"></script>
+    <script src="theme.js?v=300060242"></script>
+    <script src="curve-loader.js?v=253747300"></script>
+    <script src="page-transition.js?v=687601082"></script>
+    <script src="registration-link.js?v=280371306"></script>
+    <script src="report-float.js?v=126472250"></script>
+    <script src="ban-guard.js?v=930459178"></script>
+    <script src="nav-dropdown.js?v=819544953"></script>
+    <script src="nav-auth.js?v=609365097"></script>
+    <script src="error-guard.js?v=25492885"></script>
+    <script src="smooth-nav.js?v=318450896" defer></script>      <script src="premium-ui.js?v=652847986" defer></script>
+      <script src="fullpush-skin.js?v=582642224" defer></script>
+    <script src="stage-guard.js?v=72230442"></script>
+      <script src="feature-guard.js?v=227088604"></script>
+    <script src="vendor/gsap.min.js?v=999972741"></script>
+    <script src="motion.js?v=307992252"></script>
+    <script src="error-collector.js?v=99269756" defer></script>
+      <script src="calm.js?v=275812598" defer></script>
+  <script src="enterprise.js?v=682103605" defer></script>
+  <script defer src="haute.js?v=139600524"></script>
+  <script src="spa-router.js?v=486763048"></script>
+</body>
+</html>

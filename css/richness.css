@@ -1,0 +1,624 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+html body {
+  background-color: #0b0d10;
+  background-image:
+    radial-gradient(1100px 520px at 50% -8%, rgba(201, 164, 92, 0.06), transparent 70%),
+    radial-gradient(760px 420px at 50% 0%, rgba(120, 140, 170, 0.05), transparent 72%);
+  background-repeat: no-repeat;
+}
+
+
+
+
+
+html body main > section:not(.hero):not(.home-hero) {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.055);
+}
+
+
+html body main > section.dark {
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.024) 0,
+    rgba(255, 255, 255, 0) 140px
+  );
+}
+
+
+html body main > section.light {
+  background-image: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.22) 0,
+    rgba(0, 0, 0, 0) 120px
+  );
+}
+
+
+
+
+
+
+html body .section-heading,
+html body .section-grid,
+html body .sponsor-wall-head {
+  position: relative;
+  padding-top: 18px;
+  background-image: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.2) 0,
+    rgba(255, 255, 255, 0.12) 26px,
+    rgba(255, 255, 255, 0) 64px
+  );
+  background-size: 64px 1px;
+  background-position: 0 0;
+  background-repeat: no-repeat;
+}
+
+html body .section-heading {
+  margin-bottom: 26px;
+  border-bottom: 0;
+}
+
+html body .section-heading .eyebrow,
+html body .section-grid .eyebrow {
+  margin: 0 0 8px;
+}
+
+
+html body .rt-hero .section-heading {
+  padding-top: 0;
+  background-image: none;
+}
+
+
+html body .site-footer {
+  background-color: #08090b;
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.018), rgba(0, 0, 0, 0) 180px);
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+html body .site-footer .footer-col h3 {
+  color: #e7e9ec;
+}
+
+html body .site-footer .footer-col a {
+  color: #959ba3;
+  text-decoration: none;
+  transition: color 180ms ease-out;
+}
+
+html body .site-footer .footer-col a:hover,
+html body .site-footer .footer-col a:focus-visible {
+  color: #e8c987;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(201, 164, 92, 0.55);
+  text-underline-offset: 4px;
+}
+
+
+
+
+
+html body .series-card,
+html body .feature-card,
+html body .shop-card,
+html body .community-card,
+html body .tg-card,
+html body .tz-panel,
+html body .next-race-card,
+html body .fd-note,
+html body .rt-stat,
+html body .standards-grid article,
+html body .team-card {
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.04) 0,
+    rgba(255, 255, 255, 0.012) 46%,
+    rgba(0, 0, 0, 0.16) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.085);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  transition:
+    border-color 180ms ease-out,
+    box-shadow 180ms ease-out,
+    transform 180ms ease-out;
+}
+
+html body .series-card:hover,
+html body .feature-card:hover,
+html body .shop-card:hover,
+html body .community-card:hover,
+html body .tg-card:hover,
+html body .next-race-card:hover,
+html body .fd-note:hover,
+html body .standards-grid article:hover,
+html body .team-card:hover {
+  border-color: rgba(201, 164, 92, 0.35);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.075),
+    var(--tz-sh-2);
+}
+
+
+html body .series-card:hover,
+html body .shop-card:hover,
+html body .community-card:hover,
+html body .tg-card:hover,
+html body .next-race-card:hover,
+html body .fd-note:hover,
+html body .standards-grid article:hover {
+  transform: translateY(-1px);
+}
+
+
+
+
+html body .series-card {
+  position: relative;
+  overflow: hidden;
+}
+
+html body .series-cover {
+  background-color: #0e1014;
+  background-image: radial-gradient(
+    120% 95% at 50% 0%,
+    rgba(255, 255, 255, 0.065) 0,
+    rgba(255, 255, 255, 0) 62%
+  );
+}
+
+html body .series-cover::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.02) 0,
+    rgba(255, 255, 255, 0.13) 32%,
+    rgba(255, 255, 255, 0.02) 100%
+  );
+}
+
+
+
+html body .series-card::after,
+html[class][class][class][class] body .series-card::after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  border-radius: 1px;
+  pointer-events: none;
+  z-index: 3;
+  opacity: 0.95;
+  background-image: linear-gradient(
+    90deg,
+    rgba(232, 201, 135, 0.95) 0%,
+    rgba(232, 201, 135, 0.45) 46%,
+    rgba(232, 201, 135, 0) 100%
+  );
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 200ms ease-out;
+}
+
+html body .series-card:hover::after,
+html[class][class][class][class] body .series-card:hover::after,
+html body .series-card:focus-within::after,
+html[class][class][class][class] body .series-card:focus-within::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html body .series-card::after,
+  html[class][class][class][class] body .series-card::after {
+    transform: scaleX(1);
+    transition: none;
+  }
+}
+
+html body .series-card:hover::after {
+  opacity: 1;
+}
+
+
+
+
+
+html[class][class][class][class][class] body .metric-band.metric-band--inline .metric strong {
+  font-size: 30px !important;
+  line-height: 1.08;
+  color: #f2f4f6;
+}
+
+
+html#fp-skin[class][class][class][class] body .metric-band.metric-band--inline .metric strong {
+  transform: none;
+  font-style: normal;
+}
+
+
+
+html#fp-skin[class][class][class][class] body .metric-band.metric-band--inline .metric {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+html#fp-skin[class][class][class][class] body .metric-band.metric-band--inline .metric + .metric {
+  padding-left: 26px;
+  box-shadow: inset 1px 0 0 rgba(255, 255, 255, 0.11);
+}
+
+
+html#fp-skin[class][class][class][class] body .metric-band.metric-band--inline .metric span {
+  margin-top: 5px;
+}
+
+html body .metric-band.metric-band--inline .metric span {
+  color: #8f959d;
+}
+
+
+html body .metric-band.metric-band--inline::after {
+  content: none;
+}
+
+@media (max-width: 760px) {
+  html#fp-skin[class][class][class][class] body .metric-band.metric-band--inline .metric {
+    flex: 0 1 auto;
+  }
+
+  html#fp-skin[class][class][class][class] body .metric-band.metric-band--inline .metric + .metric {
+    padding-left: 0;
+    box-shadow: none;
+  }
+}
+
+
+
+
+
+html body .rt-table thead th,
+html body .schedule-table thead th,
+html body .results-table thead th,
+html body .entrylist-table thead th {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  color: #9ba2ab;
+  background-color: rgba(255, 255, 255, 0.028);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+html[class][class][class][class][class] body .rt-table thead th,
+html[class][class][class][class][class] body .schedule-table thead th {
+  font-size: 11.5px !important;
+  letter-spacing: 0.1em !important;
+}
+
+html body .rt-table tbody tr,
+html body .schedule-table tbody tr {
+  transition: background-color 180ms ease-out;
+}
+
+html body .rt-table tbody tr:hover,
+html body .schedule-table tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.032);
+}
+
+
+
+
+
+html body .home-race-list .home-race {
+  padding: 12px 16px;
+  border-radius: var(--tz-r-lg, 20px);
+  border-color: rgba(255, 255, 255, 0.08);
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.035) 0,
+    rgba(255, 255, 255, 0.008) 55%,
+    rgba(0, 0, 0, 0.12) 100%
+  );
+  transition:
+    border-color 180ms ease-out,
+    background-color 180ms ease-out,
+    transform 180ms ease-out;
+}
+
+html body .home-race-list .home-race:hover {
+  transform: translateY(-1px);
+  border-color: rgba(201, 164, 92, 0.35);
+  background-color: #1b1f26;
+}
+
+html body .home-race-list .home-race-thumb {
+  border-radius: var(--tz-r-lg, 20px);
+  background-color: #0d1015;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+
+html[class][class][class][class][class] body .home-race-meta {
+  font-size: 12.5px !important;
+  color: #8f959d;
+  font-variant-numeric: tabular-nums;
+}
+
+html body .home-race-list .home-race:hover .home-race-action {
+  color: #e8c987;
+}
+
+
+
+html body .rt-stats .tz-stat-delta {
+  font-weight: 400;
+  color: #6d737b;
+}
+
+
+
+
+
+html[class][class][class][class][class] body .home-race-badge,
+html[class][class][class][class][class] body .series-badge,
+html[class][class][class][class][class] body .series-group-tag,
+html[class][class][class][class][class] body .tz-badge,
+html[class][class][class][class][class] body .cp-badge,
+html[class][class][class][class][class] body .tz-stat-label,
+html[class][class][class][class][class] body .shop-card-cat {
+  letter-spacing: 0.1em !important;
+}
+
+html[class][class][class][class][class] body .home-race-badge,
+html[class][class][class][class][class] body .series-badge,
+html[class][class][class][class][class] body .series-group-tag,
+html[class][class][class][class][class] body .tz-badge,
+html[class][class][class][class][class] body .cp-badge,
+html[class][class][class][class][class] body .tz-stat-label,
+html[class][class][class][class][class] body .shop-card-cat {
+  font-size: 11px !important;
+}
+
+html body .home-race-badge,
+html body .series-badge,
+html body .series-group-tag {
+  height: 21px;
+  padding: 0 9px;
+  border-radius: 999px;
+}
+
+html body .home-race-badge.is-official {
+  background-color: rgba(201, 164, 92, 0.1);
+  border-color: rgba(201, 164, 92, 0.42);
+}
+
+html body .home-race-badge.is-community {
+  background-color: rgba(169, 186, 203, 0.08);
+  border-color: rgba(159, 179, 200, 0.35);
+}
+
+
+html body .series-badge {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+
+
+
+
+html[class][class][class][class][class] body .rt-stats .tz-stat-value {
+  font-size: 26px !important;
+  line-height: 1.2;
+  color: #f2f4f6;
+  font-variant-numeric: tabular-nums;
+}
+
+html[class][class][class][class][class] body .rt-stats .tz-stat-unit {
+  font-size: 12px !important;
+  margin-left: 4px;
+  color: #8f959d;
+}
+
+html body .rt-stats .tz-stat-delta {
+  font-weight: 400;
+  color: #6d737b;
+}
+
+
+
+
+
+html body .shop-card-media {
+  position: relative;
+}
+
+html body .shop-card-media::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 26%;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.32));
+}
+
+html[class][class][class][class][class] body .shop-card .shop-card-price strong {
+  font-size: 24px !important;
+  color: #e8c987;
+}
+
+html body .shop-card-actions {
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+
+
+
+
+html body .standards-grid article > span:first-child {
+  display: block;
+  color: rgba(201, 164, 92, 0.75);
+  font-variant-numeric: tabular-nums;
+}
+
+html body .standards-grid article > span:first-child::after {
+  content: "";
+  display: block;
+  width: 22px;
+  height: 1px;
+  margin: 8px 0 0;
+  background: linear-gradient(90deg, rgba(201, 164, 92, 0.6), rgba(201, 164, 92, 0));
+}
+
+
+
+
+
+html body .tz-empty,
+html body .home-race-empty,
+html body .fd-locked-copy,
+html body .notice-bar {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--tz-r-lg, 20px);
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.028) 0,
+    rgba(255, 255, 255, 0.006) 100%
+  );
+}
+
+html body .tz-empty-icon {
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.04);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.09);
+}
+
+
+
+
+@media (prefers-reduced-motion: reduce) {
+  html body .series-card,
+  html body .feature-card,
+  html body .shop-card,
+  html body .community-card,
+  html body .tg-card,
+  html body .standards-grid article,
+  html body .home-race {
+    transition: none;
+  }
+
+  html body .series-card:hover,
+  html body .feature-card:hover,
+  html body .shop-card:hover,
+  html body .community-card:hover,
+  html body .tg-card:hover,
+  html body .standards-grid article:hover,
+  html body .home-race:hover {
+    transform: none;
+  }
+}
+
+
+
+
+html body .footer-theme,
+html body .theme-toggle:not(.fullscreen-toggle),
+html body [data-theme-footer] {
+  display: none !important;
+}
+
+
+html body .sponsor-wall-item img,
+html body .hero-sponsor-logo,
+html body .series-cover--logo img {
+  outline: 0 !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+html[class][class][class][class] body .home-hero::before {
+  content: "";
+  display: block;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0.34;
+  background-image:
+    
+
+
+    radial-gradient(
+      42% 36% at 21% 36%,
+      rgba(232, 201, 135, 0.16) 0%,
+      rgba(232, 201, 135, 0) 72%
+    ),
+    
+    radial-gradient(
+      58% 52% at 74% 16%,
+      rgba(201, 164, 92, 0.26) 0%,
+      rgba(201, 164, 92, 0) 70%
+    ),
+    
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.07) 0,
+      rgba(255, 255, 255, 0.07) 1px,
+      rgba(255, 255, 255, 0) 1px,
+      rgba(255, 255, 255, 0) 64px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.07) 0,
+      rgba(255, 255, 255, 0.07) 1px,
+      rgba(255, 255, 255, 0) 1px,
+      rgba(255, 255, 255, 0) 64px
+    );
+  
+  animation: hero-breathe 8s ease-in-out infinite alternate;
+}
+
+
+@keyframes hero-breathe {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 0.45;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[class][class][class][class] body .home-hero::before {
+    animation: none;
+    opacity: 0.34;
+  }
+}
+

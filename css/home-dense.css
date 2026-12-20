@@ -1,0 +1,114 @@
+
+
+
+
+
+html body main > .intro.section,
+html body main > #standards,
+html body main > #partners {
+  padding-top: clamp(36px, 3.6vw, 56px);
+  padding-bottom: clamp(36px, 3.6vw, 56px);
+}
+
+
+html body main > .intro.section .section-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.78fr);
+  gap: clamp(24px, 3vw, 44px);
+  align-items: start;
+}
+
+html body main > .intro.section .intro-copy p {
+  margin: 0 0 10px;
+  line-height: 1.72;
+}
+
+html body main > .intro.section .intro-copy p:last-child {
+  margin-bottom: 0;
+}
+
+
+html body main > #standards .section-heading {
+  margin-bottom: 18px;
+}
+
+html body main > #standards .standards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+html body main > #standards .standards-grid article {
+  padding: 16px 16px 18px;
+}
+
+html body main > #standards .standards-grid h3 {
+  margin: 6px 0 6px;
+}
+
+html body main > #standards .standards-grid p {
+  margin: 0;
+  line-height: 1.65;
+}
+
+
+html body main > #partners .section-heading {
+  margin-bottom: 18px;
+}
+
+html body main > #partners .sponsor-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+html body main > #partners .sponsor-card {
+  padding: 16px;
+}
+
+@media (max-width: 1180px) {
+  html body main > #standards .standards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  html body main > #partners .sponsor-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  html body main > .intro.section .section-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  html body main > #standards .standards-grid,
+  html body main > #partners .sponsor-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+
+html[class][class][class][class] body main > section.intro .section-grid > div > h2 {
+  font-size: clamp(22px, 2.05vw, 32px) !important;
+  line-height: 1.4 !important;
+  letter-spacing: -0.006em !important;
+  
+  text-wrap: pretty;
+}
+
+html[class][class][class][class] body main > section.intro .section-grid > div > .eyebrow {
+  font-size: 12px !important;
+  letter-spacing: 0.2em !important;
+}
+
+@media (max-width: 760px) {
+  html[class][class][class][class] body main > section.intro .section-grid > div > h2 {
+    font-size: 22px !important;
+    line-height: 1.45 !important;
+  }
+}
+
+@media (max-width: 1180px) {
+  html[class][class][class][class] body main > section.intro .section-grid > div > h2 {
+    font-size: 24px !important;
+    text-wrap: balance;
+  }
+}

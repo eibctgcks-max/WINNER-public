@@ -1,0 +1,741 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+:root {
+  
+  --calm-bg: #0a0b0d;
+  --calm-surface: #101216;
+  --calm-surface-2: #15181d;
+  --calm-ink: #eef0f3;
+  --calm-ink-2: #9aa1aa;
+  --calm-ink-3: #6d737b;
+  --calm-gold: #c9a45c;
+  --calm-gold-hi: #d9b672;
+  --calm-gold-dim: rgba(201, 164, 92, 0.14);
+  --calm-on-gold: #14100a;
+  --calm-red: #c8102e; 
+  --calm-line: rgba(255, 255, 255, 0.07);
+  --calm-line-2: rgba(255, 255, 255, 0.12);
+
+  
+  --calm-fs-xs: 12px;
+  --calm-fs-sm: 14px;
+  --calm-fs-md: 16px;
+  --calm-fs-lg: 22px;
+  --calm-fs-xl: 48px;
+
+  
+  --calm-fw: 400;
+  --calm-fw-strong: 600;
+  --calm-ls: 0;
+  --calm-ls-caps: 0.04em;
+
+  
+  --calm-e1: var(--tz-sh-1);
+  --calm-e2: var(--tz-sh-3);
+
+  
+  --calm-r: 8px;
+
+  
+  --calm-dur: 180ms;
+  --calm-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  
+  --calm-section-y: var(--tz-s11);
+  --calm-section-y-md: var(--tz-s10);
+  --calm-section-y-sm: var(--tz-s9);
+}
+
+
+:root {
+  --pb-rhythm: var(--calm-section-y);
+}
+
+@media (max-width: 980px) {
+  :root {
+    --calm-section-y: var(--tz-s10);
+    --calm-section-y-md: var(--tz-s9);
+    --calm-section-y-sm: var(--tz-s8);
+  }
+}
+
+
+
+
+
+
+html[class][class][class][class] body * {
+  color: var(--calm-ink) !important;
+}
+
+
+html[class][class][class][class] body * {
+  box-shadow: none !important;
+}
+
+
+
+html[class][class][class][class] body * {
+  -webkit-text-fill-color: currentColor !important;
+}
+
+
+html[class][class][class][class] body .metric strong {
+  color: var(--calm-ink);
+}
+
+
+
+html[class][class][class][class] body *:not(select):not(.tz-select):not(.home-hero) {
+  background-image: none !important;
+}
+
+
+html[class][class][class][class] body :is(.nav-dropdown-menu, dialog, .modal, .toast, .drawer,
+    .popover, .fp-tools.is-ready, [role="dialog"]) {
+  box-shadow: var(--calm-e2);
+}
+
+
+
+
+
+
+html[class][class][class][class] body :is(p, li, dd, dt, small, time, cite, figcaption,
+    blockquote, label, .notice-text, .hero-copy, .intro-copy p, .race-row p,
+    .feature-card p, .standards-grid p, .sponsor-card p, .admin-help, .series-platform,
+    .metric span, .countdown-race, .theme-toggle-label, .fullscreen-label, .auth-user-name,
+    .footer-brand, .footer-col, .nav-dropdown-menu a, .nav-dropdown-group, .race-row span,
+    .status, .eyebrow:not(.accent)) {
+  color: var(--calm-ink-2) !important;
+}
+
+
+html[class][class][class][class] body :is(.eyebrow, .eyebrow.accent,
+    .calm-gold) {
+  color: var(--calm-gold) !important;
+}
+
+
+
+
+html[class][class][class][class] body :is(.tz-btn-gold, .nav-promo,
+    .nav-dropdown--promo > .nav-dropdown-toggle, .button.gold,
+    .tz-chip.is-active, .tz-chip[aria-pressed="true"],
+    .tz-chip.is-active:hover:not(:disabled), .tz-chip[aria-pressed="true"]:hover:not(:disabled),
+    .skip-to-main, .rt-lic--platinum, .rt-lic--gold, .rt-lic--silver) {
+  color: var(--calm-on-gold) !important;
+}
+
+
+html[class][class][class][class] body :is(.error, .is-error, .field-error, .form-error,
+    .alert-error, .danger, [aria-invalid="true"]) {
+  color: var(--calm-red) !important;
+}
+
+
+html[class][class][class][class] body {
+  background: var(--calm-bg);
+  color: var(--calm-ink);
+}
+
+html[class][class][class][class] body :is(.site-header, .topbar, .site-footer, .section.dark,
+    .hero, .home-hero) {
+  background-color: var(--calm-bg) !important;
+}
+
+html[class][class][class][class] body :is(.metric-band, .section.light, .schedule-preview,
+    .feature-card, .sponsor-card, .standards-grid article, .nav-dropdown-menu, .card, .panel,
+    .notice-bar) {
+  background-color: var(--calm-surface);
+}
+
+
+
+
+
+
+html[class][class][class][class] body *:not(h1) {
+  font-size: var(--calm-fs-sm) !important;
+}
+
+
+html[class][class][class][class] body :is(.eyebrow, small, time, legend, figcaption,
+    .topbar, .topbar *, .notice-tag, .countdown-label, .countdown-race, .countdown-unit em,
+    .countdown-sep, .sponsor-slot, .nav-dropdown-group, .series-platform, .metric span,
+    .fp-index-label, .fp-index-no, .auth-avatar-letter, .auth-user-name, .theme-toggle-label,
+    .fullscreen-label, .footer-bottom, .card-image span, .badge, .tag, .table-scroll-hint,
+    .dash-kpi-label, .admin-tab small, .calm-group-head) {
+  font-size: var(--calm-fs-xs) !important;
+}
+
+
+html[class][class][class][class] body :is(p, li, dd, dt, blockquote, textarea, h4, h5, h6,
+    .hero-copy, .intro-copy p, .notice-text, .race-row p, .feature-card p,
+    input[type="text"], input[type="search"], input[type="email"], input[type="password"]) {
+  font-size: var(--calm-fs-md) !important;
+}
+
+
+html[class][class][class][class] body :is(h2, h3, .section-heading h2, .cta-band h2,
+    .intro h2, .footer-col h3, .feature-card h3, .standards-grid h3, .race-row h3,
+    .admin-hero h1) {
+  font-size: var(--calm-fs-lg) !important;
+}
+
+
+
+html[class][class][class][class] body :is(.metric strong, .countdown-unit span),
+html[class][class][class][class] body main > section > .section-heading > h2,
+html[class][class][class][class] body h1:not(.home-hero h1) {
+  font-size: var(--calm-fs-xl) !important;
+}
+
+
+html[class][class][class][class] body :is(h2, h3, h4, h5, h6, p, li, span, a, small, time,
+    strong, em, label, button, .button, .eyebrow, .site-nav a, .nav-dropdown-group,
+    .countdown-label, .countdown-race, .sponsor-slot, .metric span, .topbar, .topbar *) {
+  letter-spacing: var(--calm-ls) !important;
+}
+
+
+html[class][class][class][class] body :is(h2, h3, h4, h5, h6, strong, b, .button,
+    .tz-btn-gold, .site-nav a, .site-nav .nav-dropdown-toggle, .calm-group-head,
+    .nav-dropdown-group, .metric strong, .nav-promo, .nav-strong, .eyebrow,
+    .auth-user-name, .auth-avatar-letter, .theme-toggle-label, .fullscreen-label,
+    .countdown-race),
+html[class][class][class][class] body h1:not(.home-hero h1) {
+  font-weight: var(--calm-fw-strong) !important;
+}
+
+html[class][class][class][class] body :is(p, li, dd, dt, .footer-col, .notice-text,
+    .hero-copy, .metric span) {
+  font-weight: var(--calm-fw);
+}
+
+
+
+
+
+
+
+
+
+html[class][class][class][class] body .home-hero {
+  background-color: var(--calm-bg);
+  
+  min-height: clamp(480px, 54vh, 580px) !important;
+}
+
+html[class][class][class][class] body .home-hero > img.hero-bg-layer {
+
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  --hero-layer-on: 1;
+  filter: opacity(var(--hero-layer-on));
+  transition: filter 320ms ease-out;
+  
+
+
+
+  object-position: 34% 34%;
+
+  
+}
+
+
+
+
+
+html[class][class][class][class] body .home-hero > img.hero-bg-layer:nth-of-type(2) {
+  animation: none;
+}
+
+html[class][class][class][class] body .home-hero > img.hero-bg-layer:not(.is-active) {
+  --hero-layer-on: 0;
+}
+
+@keyframes hero-drift {
+  from { transform: scale(1.015) translate3d(0, 0, 0); }
+  to   { transform: scale(1.065) translate3d(-1.1%, -0.7%, 0); }
+}
+
+
+
+
+html[class][class][class][class][class] body .home-hero .hero-overlay {
+  background-image:
+    linear-gradient(90deg,
+      rgba(6, 8, 11, 0.62) 0%,
+      rgba(6, 8, 11, 0.50) 26%,
+      rgba(6, 8, 11, 0.30) 46%,
+      rgba(6, 8, 11, 0.10) 66%,
+      rgba(6, 8, 11, 0.12) 100%),
+    linear-gradient(180deg,
+      rgba(6, 8, 11, 0.12) 0%,
+      rgba(6, 8, 11, 0.02) 20%,
+      rgba(6, 8, 11, 0.06) 58%,
+      rgba(6, 8, 11, 0.18) 100%)
+}
+
+
+html[class][class][class][class] body .home-hero {
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(90deg,
+    rgba(201, 164, 92, 0.42) 0%,
+    rgba(201, 164, 92, 0.1) 40%,
+    transparent 68%) 1;
+}
+
+
+html[class][class][class][class] body .home-hero .hero-actions :is(.button, .tz-btn-gold):hover {
+  filter: brightness(1.06);
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  html[class][class][class][class] body .home-hero > img.hero-bg-layer {
+    animation: none;
+    transform: none;
+    transition: none;
+  }
+}
+
+
+html[class][class][class][class] body :is(.px-hero-grid, .px-hero-glow, .px-progress, .fp-curb,
+    .fp-index, .hero-glow, .hero-grid, .hero-spot, .hero-texture, .noise, .grid-overlay) {
+  display: none;
+}
+
+
+
+
+html[class][class][class][class] body :is(.hero-actions, .countdown, .metric, .hero-content,
+    .hero-overlay, .fp-curb)::before,
+html[class][class][class][class] body :is(.hero-actions, .countdown, .metric, .hero-content,
+    .hero-overlay, .fp-curb)::after,
+html#fp-skin[class][class][class][class] body :is(.hero-actions, .countdown, .metric,
+    .hero-content, .hero-overlay, .fp-curb)::before,
+html#fp-skin[class][class][class][class] body :is(.hero-actions, .countdown, .metric,
+    .hero-content, .hero-overlay, .fp-curb)::after {
+  display: none;
+}
+
+
+html[class][class][class][class] body .metric,
+html#fp-skin[class][class][class][class] body .metric,
+html[class][class][class][class] body .metric:nth-child(2n),
+html#fp-skin[class][class][class][class] body .metric:nth-child(2n) {
+  border: 0;
+}
+
+
+html[class][class][class][class] body :is(.hero, .home-hero)::before,
+html[class][class][class][class] body :is(.hero, .home-hero)::after {
+  display: none;
+}
+
+
+html[class][class][class][class] body * {
+  -webkit-text-stroke-width: 0;
+}
+
+
+html[class][class][class][class] body :is(.button, .tz-btn-gold, .nav-promo, .nav-strong,
+    .badge, .tag, .button.primary, .admin-tab, .card, .panel) {
+  clip-path: none;
+}
+
+
+html[class][class][class][class] body :is(.site-nav a, .nav-dropdown-toggle, .nav-dropdown-group,
+    .nav-dropdown-menu, .eyebrow, .button, .tz-btn-gold, .season-card, .admin-panel,
+    .admin-tab, .feature-card, .sponsor-card, .standards-grid article, .metric, .race-row,
+    .card-image, .calm-textlink)::before,
+html[class][class][class][class] body :is(.site-nav a, .nav-dropdown-toggle, .nav-dropdown-group,
+    .nav-dropdown-menu, .eyebrow, .button, .tz-btn-gold, .season-card, .admin-panel,
+    .admin-tab, .feature-card, .sponsor-card, .standards-grid article, .metric, .race-row,
+    .card-image, .calm-textlink)::after {
+  content: none;
+  display: none;
+}
+
+
+
+
+
+
+html[class][class][class][class] body :is(.notice-tag, .countdown, .countdown-unit,
+    .home-hero img, .home-hero h1, .hero img, .status, .status-dot, .live-dot, .badge,
+    .tag, .site-nav a, .hero-overlay, .section.dark, .card-image, .sponsor-slot, .eyebrow) {
+  animation: none;
+}
+
+
+html[class][class][class][class] body :is(.button, .tz-btn-gold, .nav-promo, .nav-strong,
+    .feature-card, .season-card, .team-card, .gallery-card, .race-row, .sponsor-card,
+    .card-image, .admin-tab, .calm-textlink) {
+  transform: none;
+  transition: background-color var(--calm-dur) var(--calm-ease),
+    border-color var(--calm-dur) var(--calm-ease),
+    color var(--calm-dur) var(--calm-ease);
+}
+
+html[class][class][class][class] body :is(.button, .nav-promo, .nav-strong, .feature-card,
+    .season-card, .team-card, .gallery-card, .race-row, .sponsor-card, .admin-tab):hover,
+html[class][class][class][class] body :is(.button, .nav-promo, .nav-strong, .feature-card,
+    .season-card, .team-card, .gallery-card, .race-row, .sponsor-card, .admin-tab):focus-visible {
+  transform: none;
+  filter: none;
+}
+
+html[class][class][class][class] body :is(.feature-card, .season-card, .team-card, .gallery-card,
+    .sponsor-card):hover {
+  background-color: var(--calm-surface-2);
+  border-color: var(--calm-line-2);
+}
+
+html[class][class][class][class] body .race-row:hover {
+  background-color: var(--calm-surface-2);
+}
+
+
+
+
+html[class][class][class][class] body :is(.theme-toggle, .auth-btn, .nav-promo, .nav-strong,
+    .nav-dropdown-toggle, .button, .tz-btn-gold, .nav-dropdown-menu, .countdown,
+    .countdown.done, .countdown-unit, .feature-card, .race-row, .sponsor-card, .card-image,
+    .standards-grid article, .tz-ad-frame, .admin-tab, .card, .panel, .fp-tools, img.loaded,
+    .site-header, .topbar) {
+  border-radius: var(--calm-r) !important;
+}
+
+
+html[class][class][class][class] body .calm-fold-toggle {
+  border: 1px solid var(--calm-line);
+}
+
+
+html[class][class][class][class] body .countdown-unit {
+  border: 0;
+}
+
+
+
+
+
+
+
+[data-calm="off"],
+html[class][class][class][class] body main:has(.home-hero) > .tz-ad-frame--band,
+html[class][class][class][class] body main:has(.home-hero) > [data-ad-rail] {
+  display: none !important;
+}
+
+
+[data-calm="off"] .section-heading {
+  counter-increment: none;
+}
+
+
+html[class][class][class][class] body .fp-tools .fp-tool span {
+  display: none;
+}
+
+html[class][class][class][class] body .fp-tools .fp-tool {
+  justify-content: center;
+  padding: var(--tz-s2);
+}
+
+
+html[class][class][class][class] body .hero-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--tz-s6);
+  flex-wrap: wrap;
+}
+
+
+html[class][class][class][class] body .cta-band {
+  padding-top: var(--calm-section-y);
+  padding-bottom: var(--calm-section-y);
+}
+
+
+html[class][class][class][class] body .notice-bar {
+  margin: 0;
+  border-top: 1px solid var(--calm-line);
+  border-bottom: 1px solid var(--calm-line);
+  background: var(--calm-bg);
+}
+
+
+
+html[class][class][class][class] body :is(.button.primary, .button.light-on-red) {
+  background-color: transparent;
+  background-image: none;
+  border: 1px solid var(--calm-gold);
+  color: var(--calm-gold);
+}
+
+html[class][class][class][class] body :is(.button.primary, .button.light-on-red):hover,
+html[class][class][class][class] body :is(.button.primary, .button.light-on-red):focus-visible {
+  background-color: var(--calm-gold-dim);
+  border-color: var(--calm-gold);
+  color: var(--calm-ink);
+}
+
+html[class][class][class][class] body .tz-btn-gold {
+  background-color: var(--calm-gold);
+  background-image: none;
+  border: 1px solid var(--calm-gold);
+}
+
+html[class][class][class][class] body .tz-btn-gold:hover,
+html[class][class][class][class] body .tz-btn-gold:focus-visible {
+  background-color: var(--calm-gold-hi);
+}
+
+html[class][class][class][class] body .calm-textlink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--tz-s2);
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--calm-line-2);
+  background: none;
+  color: var(--calm-ink-2);
+  font-size: var(--calm-fs-sm);
+  font-weight: var(--calm-fw-strong);
+  text-decoration: none;
+  transition: color var(--calm-dur) var(--calm-ease),
+    border-color var(--calm-dur) var(--calm-ease);
+}
+
+html[class][class][class][class] body .calm-textlink:hover,
+html[class][class][class][class] body .calm-textlink:focus-visible {
+  color: var(--calm-gold);
+  border-bottom-color: var(--calm-gold);
+}
+
+
+
+
+
+
+html[class][class][class][class] body .site-nav .nav-dropdown--promo {
+  margin-left: var(--tz-s1);
+}
+
+html[class][class][class][class] body .site-nav .nav-dropdown--promo > .nav-dropdown-toggle {
+  margin-left: 0;
+  padding: 8px 16px;
+  border: 1px solid var(--calm-gold);
+  background-color: var(--calm-gold);
+  background-image: none;
+  font-weight: var(--calm-fw-strong);
+  letter-spacing: var(--calm-ls);
+}
+
+html[class][class][class][class] body .site-nav .nav-dropdown--promo > .nav-dropdown-toggle:hover,
+html[class][class][class][class] body .site-nav .nav-dropdown--promo.open > .nav-dropdown-toggle {
+  background-color: var(--calm-gold-hi);
+  border-color: var(--calm-gold-hi);
+}
+
+html[class][class][class][class] body .site-nav .nav-dropdown-menu--promo {
+  min-width: 168px;
+}
+
+html[class][class][class][class] body .nav-dropdown-menu {
+  border: 1px solid var(--calm-line);
+}
+
+html[class][class][class][class] body .nav-dropdown-menu a {
+  border: 0;
+  border-radius: 0;
+}
+
+html[class][class][class][class] body .nav-dropdown-menu a:hover,
+html[class][class][class][class] body .nav-dropdown-menu a:focus-visible {
+  background-color: var(--calm-surface-2);
+  color: var(--calm-gold);
+}
+
+html[class][class][class][class] body .nav-dropdown-group {
+  border: 0;
+  background: none;
+}
+
+
+
+
+html[class][class][class][class] body .admin-tabs {
+  display: block;
+}
+
+html[class][class][class][class] body .calm-group {
+  border-top: 1px solid var(--calm-line);
+  padding: var(--tz-s1) 0;
+}
+
+html[class][class][class][class] body .calm-group:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+html[class][class][class][class] body .calm-group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 0 0 var(--tz-s1);
+  padding: var(--tz-s2) var(--tz-s3);
+  border: 0;
+  border-radius: var(--calm-r);
+  background: none;
+  color: var(--calm-ink-3);
+  text-align: left;
+  cursor: pointer;
+  transition: color var(--calm-dur) var(--calm-ease),
+    background-color var(--calm-dur) var(--calm-ease);
+}
+
+html[class][class][class][class] body .calm-group-head:hover {
+  color: var(--calm-gold);
+  background-color: var(--calm-gold-dim);
+}
+
+html[class][class][class][class] body .calm-group-head::after {
+  content: "\25BE";
+  font-size: 10px;
+  opacity: 0.65;
+  transition: transform var(--calm-dur) var(--calm-ease);
+}
+
+html[class][class][class][class] body .calm-group[data-collapsed="1"] .calm-group-head::after {
+  transform: rotate(-90deg);
+}
+
+html[class][class][class][class] body .calm-group[data-collapsed="1"] .calm-group-body {
+  display: none;
+}
+
+html[class][class][class][class] body .admin-tabs .admin-tab {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: var(--tz-s2) var(--tz-s3);
+  border: 0;
+  border-radius: var(--calm-r);
+  background: none;
+  color: var(--calm-ink-2);
+  text-align: left;
+  transition: background-color var(--calm-dur) var(--calm-ease),
+    color var(--calm-dur) var(--calm-ease);
+}
+
+html[class][class][class][class] body .admin-tabs .admin-tab small {
+  display: none;
+}
+
+html[class][class][class][class] body .admin-tabs .admin-tab:hover {
+  background-color: var(--calm-surface-2);
+  color: var(--calm-ink);
+}
+
+html[class][class][class][class] body .admin-tabs .admin-tab.active {
+  background-color: var(--calm-gold-dim) !important;
+  color: var(--calm-gold);
+}
+
+
+html[class][class][class][class] body .calm-fold {
+  display: none;
+}
+
+html[class][class][class][class] body .calm-fold.is-open {
+  display: block;
+}
+
+html[class][class][class][class] body .calm-fold-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--tz-s2);
+  margin: var(--tz-s5) 0 var(--tz-s1);
+  padding: var(--tz-s2) var(--tz-s4);
+  border: 1px solid var(--calm-line);
+  border-radius: var(--calm-r);
+  background: none;
+  color: var(--calm-ink-2);
+  font-size: var(--calm-fs-sm);
+  font-weight: var(--calm-fw-strong);
+  cursor: pointer;
+  transition: color var(--calm-dur) var(--calm-ease),
+    border-color var(--calm-dur) var(--calm-ease);
+}
+
+html[class][class][class][class] body .calm-fold-toggle:hover {
+  color: var(--calm-gold);
+  border-color: var(--calm-gold);
+}
+
+
+
+
+@media (max-width: 980px) {
+  html[class][class][class][class] body .cta-band {
+    padding-top: var(--calm-section-y-md);
+    padding-bottom: var(--calm-section-y-md);
+  }
+}
+
+@media (max-width: 640px) {
+  html[class][class][class][class] body .cta-band {
+    padding-top: var(--calm-section-y-sm);
+    padding-bottom: var(--calm-section-y-sm);
+  }
+
+  
+  html[class][class][class][class] body .topbar-official {
+    display: none;
+  }
+
+  html[class][class][class][class] body .hero-actions {
+    gap: var(--tz-s4);
+  }
+
+  html[class][class][class][class] body .site-nav .nav-dropdown--promo > .nav-dropdown-toggle {
+    margin: var(--tz-s2) 0 0;
+    padding: 12px 16px;
+    width: 100%;
+    text-align: left;
+  }
+}
+
+
+html[class][class][class][class] body :is(.px-hero-grid, .px-hero-glow, .fp-curb) {
+  overflow: hidden;
+}

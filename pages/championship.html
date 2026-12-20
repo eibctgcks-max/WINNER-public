@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="zh-CN" id="fp-skin">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WINNER">
+    <meta property="og:title" content="WINNER 官方赛事报名 | WINNER">
+    <meta property="og:description" content="WINNER 官方赛事报名主入口：查看开放报名的场次、准入门槛与报名截止，登录后提交车手与车辆信息并查询审核状态。">
+    <meta property="og:image" content="https://tzccgt.cn/tzcc-logo.webp">
+    <meta property="og:url" content="https://tzccgt.cn/championship.html">
+    <meta name="twitter:card" content="summary">
+
+    <title>官方赛事报名 · WINNER</title>
+    <link rel="canonical" href="https://tzccgt.cn/championship.html">
+    <meta name="description" content="WINNER 官方赛事报名主入口：查看开放报名的场次、准入门槛与报名截止，登录后提交车手与车辆信息并查询审核状态。">
+    <link rel="icon" type="image/webp" href="favicon.webp?v=145366996">
+    <link rel="apple-touch-icon" href="apple-touch-icon.webp?v=273698203">
+    <link rel="preload" href="vendor/fonts/smiley-sans-zzz.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-sans-var.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-cond-600.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="_tz-page-championship.css?v=668429586">
+    <script>document.documentElement.classList.add("js-anim");</script>
+    <script>
+      (function () {
+        var t = "apple";
+        try { t = window.localStorage.getItem("tzcc.theme.v1") === "classic" ? "classic" : "apple"; } catch (e) {}
+        document.documentElement.classList.add(t === "classic" ? "theme-classic" : "theme-apple");
+        document.documentElement.classList.add("theme-dark");
+      })();
+    </script>
+    <script>
+      (function () {
+        
+        window.setTimeout(function () {
+          if (!document.body || !document.body.classList.contains("page-ready")) {
+            document.documentElement.classList.add("page-loading");
+          }
+        }, 350);
+      })();
+    </script>
+
+
+
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebPage","name":"WINNER 官方赛事报名","description":"WINNER 官方赛事报名主入口：查看开放报名的场次、准入门槛与报名截止，登录后提交车手与车辆信息并查询审核状态。","url":"https://tzccgt.cn/championship.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WINNER 模拟赛车赛事平台","url":"https://tzccgt.cn/"}}
+    </script>
+</head>
+  <body data-feature="registration" class="page-sub cp-body">
+    <noscript><div class="tz-noscript">本页的赛程、名单、成绩等数据由脚本加载，当前浏览器未启用 JavaScript，列表可能为空。请启用 JavaScript 后刷新，或直接联系组委会。</div></noscript>
+    <div class="page-loader" aria-hidden="true"><span class="page-loader-ring"></span></div>
+<div class="topbar">
+      <div class="topbar-inner">
+        <span class="topbar-official">WINNER 官方赛事网站</span>
+        <span class="topbar-meta">
+          赛事咨询：QQ:3515138405
+        </span>
+      </div>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="WINNER 首页">
+        <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER">
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="打开导航">
+      <label class="nav-button" for="nav-toggle"><span></span></label>
+            <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">赛事</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">赛程与直播</p>
+            <a data-feature="schedule" href="schedule.html">赛程</a>
+            <a data-feature="calendar" href="calendar.html">赛历</a>
+            <a data-feature="live" data-racing-link="live" href="live.html">赛事直播</a>
+            <p class="nav-dropdown-group">赛事与参与</p>
+            <a href="index.html#series">赛事体系</a>
+            <a href="series.html">赛事详情</a>
+            <a data-feature="driverTest" href="test.html">车手测试</a>
+            <a data-feature="registration" href="championship.html">车手报名</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">数据</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">榜单</p>
+            <a data-feature="seasons" href="seasons.html">车手积分榜</a>
+            <a data-feature="speedRanking" href="speed-ranking.html">圈速榜</a>
+            <a data-feature="ratings" href="ratings.html">车手评级</a>
+            <p class="nav-dropdown-group">比赛</p>
+            <a data-feature="speedRanking" href="timing.html">实时计时</a>
+            <a data-feature="entrylist" href="entrylist.html">参赛名单</a>
+            <a data-feature="teams" href="teams.html">车队</a>
+            <p class="nav-dropdown-group">档案</p>
+            <a data-feature="driverCareer" href="driver.html">车手生涯</a>
+            <a data-feature="tracks" data-racing-link="tracks" href="tracks.html">赛道资料</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">社区</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">社区</p>
+            <a data-feature="community" href="community-feed.html">社区动态</a>
+            <a data-feature="community" href="community-register.html">社区报名</a>
+            <a data-feature="community" href="community-create.html">社区比赛创建</a>
+            <p class="nav-dropdown-group">内容</p>
+            <a data-feature="news" href="news.html">新闻</a>
+            <a data-feature="gallery" href="gallery.html">赛事相册</a>
+            <a href="showcase.html">实机演示</a>
+          </div>
+        </div>
+<div class="nav-dropdown nav-dropdown--about">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">关于</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">关于</p>
+            <a href="about.html">关于我们</a>
+            <a data-feature="associations" href="associations.html">赛会</a>
+            <p class="nav-dropdown-group">规则与治理</p>
+            <a data-feature="rules" href="rules.html">线上竞赛规则</a>
+            <a data-feature="penalties" href="penalties.html">判罚公示</a>
+            <a data-feature="reports" href="reports.html">举报与申诉</a>
+            <a data-feature="bans" href="bans.html">封禁公示</a>
+            <p class="nav-dropdown-group">帮助</p>
+            <a data-feature="help" href="help.html">系统帮助</a>
+            <a data-feature="updates" href="updates.html">更新日志</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="cs-page cp-page">
+      
+      <section class="cs-hero cp-hero" aria-labelledby="page-title">
+        <div class="cs-hero-inner">
+          <div class="cs-hero-main">
+            <nav class="cp-crumbs" aria-label="面包屑">
+              <ol>
+                <li></li>
+                <li><a href="schedule.html">赛程</a></li>
+                <li aria-current="page">WINNER 官方赛事报名</li>
+              </ol>
+            </nav>
+            <p class="cs-kicker">OFFICIAL CHAMPIONSHIP · 官方赛事</p>
+            <h1 class="cs-hero-title" id="page-title">WINNER 官方赛事报名</h1>
+            <p class="cs-hero-lead">
+              WINNER 官方赛事的唯一报名入口。选择开放中的场次，提交车手与车辆信息；组委会审核后锁定席位。报名前请确认单场准入门槛与报名截止时间。
+            </p>
+            <div class="cs-hero-meta">
+              <span class="cp-badge cp-badge--solid">官方锦标赛</span>
+              <span class="cp-badge cp-badge--neutral">ACC 平台</span>
+              <span class="cp-badge cp-badge--neutral">登录后报名</span>
+            </div>
+            <div class="cp-hero-actions">
+              <a class="button ghost" href="schedule.html">查看完整赛程</a>
+              <a class="button ghost" href="rules.html">赛事规则</a>
+            </div>
+          </div>
+          <aside class="cp-hero-aside" aria-label="报名概览">
+            <p class="cp-hero-aside-title">ENTRY OVERVIEW</p>
+            <dl class="cp-facts">
+              <div><dt>开放场次</dt><dd><span id="stat-open">—</span> 场</dd></div>
+              <div><dt>我的报名</dt><dd><span id="stat-mine">—</span></dd></div>
+              <div><dt>比赛平台</dt><dd id="stat-platform">ACC</dd></div>
+            </dl>
+            <div class="cp-hero-actions">
+              <a class="button ghost" href="#my-entries">查看我的报名</a>
+            </div>
+            <p class="cp-hero-note">报名提交后状态为「待审核」；席位以组委会最终确认名单为准。</p>
+          </aside>
+        </div>
+      </section>
+
+      
+      <section class="cs-section" id="open-races" aria-labelledby="open-races-title">
+        <div class="cs-section-head">
+          <span class="cs-eyebrow">/ 01</span>
+          <h2 class="cs-title" id="open-races-title">开放报名场次</h2>
+          <i class="cs-rule" aria-hidden="true"></i>
+        </div>
+        <p class="cs-section-lead">
+          仅展示赛程中状态为「报名开放」或「即将开放」的场次。点击报名后会先校验登录状态，再进入车辆信息填写。
+        </p>
+        <div id="champ-races" aria-busy="true">
+          <div class="cp-skel-grid" aria-hidden="true">
+            <div class="cp-skel-card">
+              <span class="cp-skel cp-skel--date"></span>
+              <div class="cp-skel-stack"><span class="cp-skel cp-skel--title"></span><span class="cp-skel cp-skel--short"></span><span class="cp-skel" style="width:min(320px,84%)"></span></div>
+              <span class="cp-skel cp-skel--pill"></span>
+            </div>
+            <div class="cp-skel-card">
+              <span class="cp-skel cp-skel--date"></span>
+              <div class="cp-skel-stack"><span class="cp-skel cp-skel--title"></span><span class="cp-skel cp-skel--short"></span><span class="cp-skel" style="width:min(320px,84%)"></span></div>
+              <span class="cp-skel cp-skel--pill"></span>
+            </div>
+          </div>
+        </div>
+        <noscript><p class="cs-note">启用 JavaScript 后可读取官方赛程并提交报名。</p></noscript>
+      </section>
+
+      
+      <section class="cs-section" id="how" aria-labelledby="how-title">
+        <div class="cs-section-head">
+          <span class="cs-eyebrow">/ 02</span>
+          <h2 class="cs-title" id="how-title">报名流程与准入</h2>
+          <i class="cs-rule" aria-hidden="true"></i>
+        </div>
+        <ol class="cp-steps">
+          <li class="cp-step">
+            <span class="cp-step-no">01 / ACCOUNT</span>
+            <h3 class="cp-step-title">登录账号</h3>
+            <p class="cp-step-text">使用 WINNER 官方账号登录；没有账号可在弹窗内注册。</p>
+          </li>
+          <li class="cp-step">
+            <span class="cp-step-no">02 / RACE</span>
+            <h3 class="cp-step-title">选择场次</h3>
+            <p class="cp-step-text">在开放场次中确认日期、赛道、组别与赛制，注意报名截止时间。</p>
+          </li>
+          <li class="cp-step">
+            <span class="cp-step-no">03 / CAR</span>
+            <h3 class="cp-step-title">填写车辆</h3>
+            <p class="cp-step-text">提交姓名、SteamID、车队与车型；车号与车手简称按赛事要求填写。</p>
+          </li>
+          <li class="cp-step">
+            <span class="cp-step-no">04 / REVIEW</span>
+            <h3 class="cp-step-title">等待审核</h3>
+            <p class="cp-step-text">组委会核对准入与车辆信息，通过后锁定席位并在名单页公示。</p>
+          </li>
+        </ol>
+        <p class="cs-note">
+          单场准入门槛以赛事卡标注为准，可能包含圈速百分比、车手测试分或驾照分；未达门槛的报名会被系统拒绝并给出具体原因。准入门槛与判罚标准详见
+          <a href="rules.html">线上竞赛规则</a>。
+        </p>
+      </section>
+
+      
+      <section class="cs-section" id="my-entries" aria-labelledby="my-entries-title">
+        <div class="cs-section-head">
+          <span class="cs-eyebrow">/ 03</span>
+          <h2 class="cs-title" id="my-entries-title">我的官方报名</h2>
+          <i class="cs-rule" aria-hidden="true"></i>
+        </div>
+        <p class="cs-section-lead">登录后查看本账号提交的官方赛事报名与审核状态。状态更新以组委会审核为准。</p>
+        <div id="champ-mine" aria-busy="true">
+          <div class="cp-skel-stack" aria-hidden="true">
+            <span class="cp-skel cp-skel--title"></span>
+            <span class="cp-skel cp-skel--short"></span>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="cs-section" id="faq" aria-labelledby="faq-title">
+        <div class="cs-section-head">
+          <span class="cs-eyebrow">/ 04</span>
+          <h2 class="cs-title" id="faq-title">报名常见问题</h2>
+          <i class="cs-rule" aria-hidden="true"></i>
+        </div>
+        <details class="cs-details">
+          <summary class="cs-summary">提交报名后多久能确认席位？</summary>
+          <div class="cs-details-body">
+            <p>组委会通常在报名截止后统一审核，并在参赛名单页公示。若报名信息不完整或未达准入门槛，会通过账号通知或在后台备注原因。</p>
+          </div>
+        </details>
+        <details class="cs-details">
+          <summary class="cs-summary">报名后可以修改车型或车号吗？</summary>
+          <div class="cs-details-body">
+            <p>报名截止前可联系组委会修改；截止后车辆信息用于服务器与赛事文件，原则上不再变更。请提交前再次核对。</p>
+          </div>
+        </details>
+        <details class="cs-details">
+          <summary class="cs-summary">社区赛事和官方赛事的区别是什么？</summary>
+          <div class="cs-details-body">
+            <p>官方赛事由 WINNER 组委会制定规则、审核报名并公示成绩；社区赛事由社区或个人主办，规则、判罚与奖品由主办方负责。社区报名入口见
+              <a href="community-register.html">社区赛事报名</a>。</p>
+          </div>
+        </details>
+      </section>
+
+      
+      <div class="cp-modal-overlay" id="champ-modal" hidden>
+        <div class="cp-dialog" role="dialog" aria-modal="true" aria-labelledby="champ-modal-title" tabindex="-1">
+          <div class="cp-dialog-head">
+            <div>
+              <p class="cp-dialog-kicker">OFFICIAL ENTRY</p>
+              <h2 class="cp-dialog-title" id="champ-modal-title">提交官方赛事报名</h2>
+            </div>
+            <button class="cp-dialog-close" type="button" data-modal-close aria-label="关闭报名弹窗">×</button>
+          </div>
+          <div class="cp-dialog-body">
+            <div class="cp-dialog-race" id="champ-modal-race"></div>
+
+            <div class="cp-success" id="champ-modal-success" role="status" hidden>
+              <div class="cp-success-head">
+                <span class="cp-success-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+                <h3 class="cp-success-title">报名已提交，等待审核</h3>
+              </div>
+              <p class="cp-success-text" id="champ-success-text">你的官方报名已进入待审核状态。</p>
+              <div class="cp-success-actions">
+                <button class="button ghost" type="button" id="champ-success-view">查看我的报名</button>
+                <button class="button ghost" type="button" data-modal-close>完成</button>
+              </div>
+            </div>
+
+            <div class="cp-form-error-summary" id="champ-modal-error" role="alert" hidden>
+              <p id="champ-modal-error-text">提交失败，请稍后重试。</p>
+            </div>
+
+            <form class="cp-form is-wide" id="champ-form" novalidate>
+              <div class="cp-form-grid">
+                <div class="cp-field" data-field="lastName">
+                  <label for="champ-last-name">姓 <span class="cp-required" aria-hidden="true">*</span></label>
+                  <input id="champ-last-name" name="lastName" type="text" maxlength="20" autocomplete="family-name" required
+                    aria-describedby="champ-last-hint" data-describedby="champ-last-hint" placeholder="如：张">
+                  <p class="cp-field-hint" id="champ-last-hint">与账号实名或常用称呼一致。</p>
+                  <p class="cp-field-error" id="champ-last-error" hidden></p>
+                </div>
+                <div class="cp-field" data-field="firstName">
+                  <label for="champ-first-name">名 <span class="cp-required" aria-hidden="true">*</span></label>
+                  <input id="champ-first-name" name="firstName" type="text" maxlength="20" autocomplete="given-name" required
+                    aria-describedby="champ-first-hint" data-describedby="champ-first-hint" placeholder="如：伟">
+                  <p class="cp-field-hint" id="champ-first-hint">用于报名名单与赛后成绩公示。</p>
+                  <p class="cp-field-error" id="champ-first-error" hidden></p>
+                </div>
+              </div>
+              <div class="cp-form-grid">
+                <div class="cp-field" data-field="steamId">
+                  <label for="champ-steam">SteamID <span class="cp-optional">（选填）</span></label>
+                  <input id="champ-steam" name="steamId" type="text" inputmode="numeric" maxlength="20"
+                    aria-describedby="champ-steam-hint" data-describedby="champ-steam-hint" placeholder="76561198xxxxxxxxx">
+                  <p class="cp-field-hint" id="champ-steam-hint">纯数字 6–20 位；用于服务器与赛事文件核对。</p>
+                  <p class="cp-field-error" id="champ-steam-error" hidden></p>
+                </div>
+                <div class="cp-field" data-field="carNumber">
+                  <label for="champ-car-number">车号 <span class="cp-optional">（选填）</span></label>
+                  <input id="champ-car-number" name="carNumber" type="text" maxlength="10"
+                    aria-describedby="champ-car-hint" data-describedby="champ-car-hint" placeholder="如：77">
+                  <p class="cp-field-hint" id="champ-car-hint">1–10 位字母或数字，需与游戏内一致。</p>
+                  <p class="cp-field-error" id="champ-car-error" hidden></p>
+                </div>
+              </div>
+              <div class="cp-form-grid">
+                <div class="cp-field" data-field="teamName">
+                  <label for="champ-team">车队 <span class="cp-optional">（选填）</span></label>
+                  <input id="champ-team" name="teamName" type="text" maxlength="60"
+                    aria-describedby="champ-team-hint" data-describedby="champ-team-hint" placeholder="如：湾岸赛车">
+                  <p class="cp-field-hint" id="champ-team-hint">独立车手可留空。</p>
+                  <p class="cp-field-error" id="champ-team-error" hidden></p>
+                </div>
+                <div class="cp-field" data-field="carModel">
+                  <label for="champ-car-model">车型 <span class="cp-optional">（选填）</span></label>
+                  <input id="champ-car-model" name="carModel" type="text" maxlength="60"
+                    aria-describedby="champ-model-hint" data-describedby="champ-model-hint" placeholder="如：Ferrari 488 GT3">
+                  <p class="cp-field-hint" id="champ-model-hint">请填写与赛事组别一致的车型。</p>
+                  <p class="cp-field-error" id="champ-model-error" hidden></p>
+                </div>
+              </div>
+              <div class="cp-field" data-field="driverCode">
+                <label for="champ-driver-code">车手简称 <span class="cp-optional">（选填）</span></label>
+                <input id="champ-driver-code" name="driverCode" type="text" maxlength="3" autocomplete="off"
+                  aria-describedby="champ-code-hint" data-describedby="champ-code-hint" placeholder="如：ZWJ">
+                <p class="cp-field-hint" id="champ-code-hint">3 位大写英文字母，用于转播与计时屏显示。</p>
+                <p class="cp-field-error" id="champ-code-error" hidden></p>
+              </div>
+              <p class="cp-form-aside-note">提交即表示你已阅读并同意赛事规则；组委会将按准入条件审核，未通过时会说明原因。</p>
+            </form>
+          </div>
+          <div class="cp-dialog-foot" id="champ-dialog-foot">
+            <button class="button ghost" type="button" data-modal-close>取消</button>
+            <button class="button primary" type="submit" form="champ-form" id="champ-submit">提交报名</button>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+<footer class="site-footer">
+      <div class="footer-grid hd-footer-grid">
+        <div class="footer-brand">
+          <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER" width="800" height="427">
+          <p class="footer-en">WINNER</p>
+          <p>WINNER 赛会 · 模拟赛车官方赛事组织。赛历、报名、成绩与判罚信息以此网站及官方社群发布为准。</p>
+        </div>
+        <div class="footer-col">
+          <h3>关于赛事</h3>
+          <a href="about.html">关于 WINNER</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+          <a href="index.html#series">赛事体系</a>
+          <a data-feature="help" href="help.html">帮助中心</a>
+        </div>
+        <div class="footer-col">
+          <h3>快速导航</h3>
+          <a href="index.html">网站主页</a>
+          <a data-feature="schedule" href="schedule.html">赛季赛程</a>
+          <a data-feature="teams" href="teams.html">参赛车队</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">车手报名</a>
+          <a href="about.html">关于我们</a>
+          <a href="privacy.html">隐私政策</a>
+          <a href="terms.html">用户协议</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a data-feature="seasons" href="seasons.html">赛季积分</a>
+          <a data-feature="associations" href="associations.html">赛会</a>
+          <a data-feature="driverTest" href="test.html">车手测试</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+          <a data-feature="bans" href="bans.html">封禁公示</a>
+        </div>
+        <div class="footer-col">
+          <h3>赛事体系</h3>
+          <a href="index.html#series">ACC 官方联赛</a>
+          <a href="index.html#series">LMU 耐力挑战</a>
+          <a href="index.html#series">F1 系列赛</a>
+          <a href="index.html#series">Everything 综合赛</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+        </div>
+        <div class="footer-col">
+          <h3>媒体</h3>
+          <a data-feature="news" href="news.html">新闻动态</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a href="showcase.html">实机演示</a>
+          <a data-feature="live" href="live.html">赛事直播</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+        </div>
+        <div class="footer-col">
+          <h3>联系与社交</h3>
+          <span class="footer-quiet">赛事咨询：QQ:3515138405</span>
+          <a href="https://space.bilibili.com/3632314183584402" target="_blank" rel="noopener">B 站官方账号</a>
+          <a href="index.html#contact">商务与赞助合作</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">报名咨询</a>
+          <a data-feature="help" href="help.html#contact">联系赛会</a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-links-label">友情链接</span>
+        <a href="https://acc.hh17.top/" target="_blank" rel="noopener">争锋小助手</a>
+      </div>
+      <div class="footer-bottom">
+        <span data-c="footer.bottom.copy">© 2026 WINNER · 保留所有权利</span>
+        <a class="footer-icp" data-icp href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" hidden></a>
+        <span class="footer-disclaimer">本网站为模拟赛车爱好者赛事平台，赛事内容不涉及真实道路驾驶。</span>
+      </div>
+    </footer>
+
+    <script src="auth.js?v=838317316"></script>
+    <script src="page-content-store.js?v=521898372"></script>
+    <script src="page-content.js?v=847775730"></script>
+    <script src="utils.js?v=125908213"></script>
+    <script src="table-scroll-hint.js?v=771967446"></script>
+    <script src="theme.js?v=300060242"></script>
+    <script src="curve-loader.js?v=253747300"></script>
+    <script src="page-transition.js?v=687601082"></script>
+    <script src="registration-link.js?v=280371306"></script>
+    <script src="report-float.js?v=126472250"></script>
+    <script src="ban-guard.js?v=930459178"></script>
+    <script src="nav-dropdown.js?v=819544953"></script>
+    <script src="nav-auth.js?v=609365097"></script>
+    <script src="error-guard.js?v=25492885"></script>
+    <script src="smooth-nav.js?v=318450896" defer></script>
+    <script src="premium-ui.js?v=652847986" defer></script>
+    <script src="fullpush-skin.js?v=582642224" defer></script>
+    <script src="stage-guard.js?v=72230442"></script>
+    <script src="content-text.js?v=303659755"></script>
+    <script src="feature-guard.js?v=227088604"></script>
+    <script src="pages-common.js?v=344467086"></script>
+    <script src="championship.js?v=643575511"></script>
+    <script src="error-collector.js?v=99269756" defer></script>
+      <script src="calm.js?v=275812598" defer></script>
+  <script src="enterprise.js?v=682103605" defer></script>
+  <script defer src="haute.js?v=139600524"></script>
+  <script src="spa-router.js?v=486763048"></script>
+</body>
+</html>

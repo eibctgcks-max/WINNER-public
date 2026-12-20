@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="zh-CN" id="fp-skin">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>功能开发中 | WINNER</title>
+    <meta name="description" content="该功能正在开发中，敬请期待。">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WINNER">
+    <meta property="og:title" content="功能开发中 | WINNER">
+    <meta property="og:description" content="该功能正在开发中，敬请期待。">
+    <meta property="og:image" content="https://tzccgt.cn/assets/img/winner-wordmark.webp">
+    <link rel="icon" type="image/webp" href="favicon.webp?v=145366996">
+    <link rel="apple-touch-icon" href="apple-touch-icon.webp?v=273698203">
+    <link rel="preload" href="vendor/fonts/smiley-sans-zzz.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-sans-var.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-cond-600.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css?v=292139470">
+    <script>document.documentElement.classList.add("js-anim");</script>
+    <script>
+      (function () {
+        var t = "apple";
+        try { t = window.localStorage.getItem("tzcc.theme.v1") === "classic" ? "classic" : "apple"; } catch (e) {}
+        document.documentElement.classList.add(t === "classic" ? "theme-classic" : "theme-apple");
+        try {
+          if (window.localStorage.getItem("tzcc.darkmode.v1") === "dark") {
+            document.documentElement.classList.add("theme-dark");
+          } else if (window.localStorage.getItem("tzcc.darkmode.v1") === null) {
+            document.documentElement.classList.add("theme-dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="tz-tokens.css?v=300249014">
+    <link rel="stylesheet" href="premium-ui.css?v=178792651">
+    <link rel="stylesheet" href="polish-a.css?v=341561037">
+    <link rel="stylesheet" href="polish-b.css?v=424521560">
+    <link rel="stylesheet" href="polish-c.css?v=786630006">
+    <link rel="stylesheet" href="polish-d.css?v=387793677">
+    <link rel="stylesheet" href="polish-e.css?v=260108781">
+    <link rel="stylesheet" href="polish-f.css?v=433975471">
+    <link rel="stylesheet" href="fullpush-skin.css?v=959635626">
+    <link rel="stylesheet" href="craft.css?v=611845216">
+      <link rel="stylesheet" href="nav-extra.css?v=192678178">
+      <link rel="stylesheet" href="radius-restore.css?v=890933955">
+      <link rel="stylesheet" href="mobile-fix.css?v=830756167">
+  <link rel="stylesheet" href="ux-fix.css?v=726510904">
+  <link rel="stylesheet" href="calm.css?v=900190989">
+
+  <link rel="stylesheet" href="nav-visibility.css?v=687570604">
+
+  <link rel="stylesheet" href="polish-subtle.css?v=677845699">
+
+  <link rel="stylesheet" href="richness.css?v=526992070">
+  <link rel="stylesheet" href="typography.css?v=735372700">
+  <link rel="stylesheet" href="enterprise.css?v=537104347">
+</head>
+  <body class="page-sub status-page-body">
+    <div class="topbar">
+      <div class="topbar-inner">
+        <span class="topbar-official">WINNER 官方赛事网站</span>
+        <span class="topbar-meta"><span id="status-topbar-meta">STATUS</span></span>
+      </div>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="WINNER 首页">
+        <img src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER">
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="打开导航">
+      <label class="nav-button" for="nav-toggle"><span></span></label>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">赛事</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">赛程与直播</p>
+            <a data-feature="schedule" href="schedule.html">赛程</a>
+            <a data-feature="calendar" href="calendar.html">赛历</a>
+            <a data-feature="live" data-racing-link="live" href="live.html">赛事直播</a>
+            <p class="nav-dropdown-group">赛事与参与</p>
+            <a href="index.html#series">赛事体系</a>
+            <a href="series.html">赛事详情</a>
+            <a data-feature="driverTest" href="test.html">车手测试</a>
+            <a data-feature="registration" href="championship.html">车手报名</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">数据</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">榜单</p>
+            <a data-feature="seasons" href="seasons.html">车手积分榜</a>
+            <a data-feature="speedRanking" href="speed-ranking.html">圈速榜</a>
+            <a data-feature="ratings" href="ratings.html">车手评级</a>
+            <p class="nav-dropdown-group">比赛</p>
+            <a data-feature="speedRanking" href="timing.html">实时计时</a>
+            <a data-feature="entrylist" href="entrylist.html">参赛名单</a>
+            <a data-feature="teams" href="teams.html">车队</a>
+            <p class="nav-dropdown-group">档案</p>
+            <a data-feature="driverCareer" href="driver.html">车手生涯</a>
+            <a data-feature="tracks" data-racing-link="tracks" href="tracks.html">赛道资料</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">社区</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">社区</p>
+            <a data-feature="community" href="community-feed.html">社区动态</a>
+            <a data-feature="community" href="community-register.html">社区报名</a>
+            <a data-feature="community" href="community-create.html">社区比赛创建</a>
+            <p class="nav-dropdown-group">内容</p>
+            <a data-feature="news" href="news.html">新闻</a>
+            <a data-feature="gallery" href="gallery.html">赛事相册</a>
+            <a href="showcase.html">实机演示</a>
+          </div>
+        </div>
+<div class="nav-dropdown nav-dropdown--about">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">关于</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">关于</p>
+            <a href="about.html">关于我们</a>
+            <a data-feature="associations" href="associations.html">赛会</a>
+            <p class="nav-dropdown-group">规则与治理</p>
+            <a data-feature="rules" href="rules.html">线上竞赛规则</a>
+            <a data-feature="penalties" href="penalties.html">判罚公示</a>
+            <a data-feature="reports" href="reports.html">举报与申诉</a>
+            <a data-feature="bans" href="bans.html">封禁公示</a>
+            <p class="nav-dropdown-group">帮助</p>
+            <a data-feature="help" href="help.html">系统帮助</a>
+            <a data-feature="updates" href="updates.html">更新日志</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="status-page" data-status-kind="soon">
+        <div class="status-visual">
+          <span class="status-code">WIP</span>
+          <span class="status-label">WORK IN PROGRESS</span>
+        </div>
+        <div class="status-content">
+          <p class="eyebrow accent">[ 功能开发中 ]</p>
+          <h1 id="status-title">这个功能正在开发中</h1>
+          <p class="status-desc" id="status-desc">我们正在打磨这个模块，上线后会第一时间在更新日志中公布。感谢你的耐心等待。</p>
+
+          <div class="status-meta">
+            <span class="meta-item"><em>功能</em><strong id="status-feature">即将上线</strong></span>
+            <span class="meta-item"><em>进度</em><strong id="status-progress">开发中</strong></span>
+          </div>
+
+          <div class="status-progress-bar" aria-hidden="true">
+            <span class="status-progress-fill" id="status-progress-fill"></span>
+          </div>
+
+          <div class="status-actions">
+            <a data-feature="schedule" class="button primary" href="schedule.html">先看看赛程</a>
+            <a class="button ghost" href="index.html">返回首页</a>
+            <a data-feature="updates" class="button ghost" href="updates.html">更新日志</a>
+          </div>
+
+          <p class="status-hint">
+            想优先了解或催更？联系组委会：赛事咨询：QQ:3515138405
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid hd-footer-grid">
+        <div class="footer-brand">
+          <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER" width="800" height="427">
+          <p class="footer-en">WINNER</p>
+          <p>WINNER 赛会 · 模拟赛车官方赛事组织。赛历、报名、成绩与判罚信息以此网站及官方社群发布为准。</p>
+        </div>
+        <div class="footer-col">
+          <h3>关于赛事</h3>
+          <a href="about.html">关于 WINNER</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+          <a href="index.html#series">赛事体系</a>
+          <a data-feature="help" href="help.html">帮助中心</a>
+        </div>
+        <div class="footer-col">
+          <h3>快速导航</h3>
+          <a href="index.html">网站主页</a>
+          <a data-feature="schedule" href="schedule.html">赛季赛程</a>
+          <a data-feature="teams" href="teams.html">参赛车队</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">车手报名</a>
+          <a href="about.html">关于我们</a>
+          <a href="privacy.html">隐私政策</a>
+          <a href="terms.html">用户协议</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a data-feature="seasons" href="seasons.html">赛季积分</a>
+          <a data-feature="associations" href="associations.html">赛会</a>
+          <a data-feature="driverTest" href="test.html">车手测试</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+          <a data-feature="bans" href="bans.html">封禁公示</a>
+        </div>
+        <div class="footer-col">
+          <h3>赛事体系</h3>
+          <a href="index.html#series">ACC 官方联赛</a>
+          <a href="index.html#series">LMU 耐力挑战</a>
+          <a href="index.html#series">F1 系列赛</a>
+          <a href="index.html#series">Everything 综合赛</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+        </div>
+        <div class="footer-col">
+          <h3>媒体</h3>
+          <a data-feature="news" href="news.html">新闻动态</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a href="showcase.html">实机演示</a>
+          <a data-feature="live" href="live.html">赛事直播</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+        </div>
+        <div class="footer-col">
+          <h3>联系与社交</h3>
+          <span class="footer-quiet">赛事咨询：QQ:3515138405</span>
+          <a href="https://space.bilibili.com/3632314183584402" target="_blank" rel="noopener">B 站官方账号</a>
+          <a href="index.html#contact">商务与赞助合作</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">报名咨询</a>
+          <a data-feature="help" href="help.html#contact">联系赛会</a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-links-label">友情链接</span>
+        <a href="https://acc.hh17.top/" target="_blank" rel="noopener">争锋小助手</a>
+      </div>
+      <div class="footer-bottom">
+        <span data-c="footer.bottom.copy">© 2026 WINNER · 保留所有权利</span>
+        <a class="footer-icp" data-icp href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" hidden></a>
+        <span class="footer-disclaimer">本网站为模拟赛车爱好者赛事平台，赛事内容不涉及真实道路驾驶。</span>
+      </div>
+    </footer>
+
+    <script src="theme.js?v=300060242"></script>
+    <script src="nav-auth.js?v=609365097"></script>
+    <script src="nav-dropdown.js?v=819544953"></script>
+    <script src="status-page.js?v=667177516"></script>
+    <script src="table-scroll-hint.js?v=771967446"></script>
+      <script src="premium-ui.js?v=652847986" defer></script>
+      <script src="fullpush-skin.js?v=582642224" defer></script>
+    <script>
+      
+
+      (function () {
+        function ready() {
+          if (!document.body) return;
+          document.body.classList.add("page-ready");
+          document.documentElement.classList.remove("page-loading");
+        }
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", ready, { once: true });
+        } else {
+          ready();
+        }
+        window.setTimeout(ready, 600);
+      })();
+    </script>
+    <script src="stage-guard.js?v=72230442"></script>
+      <script src="feature-guard.js?v=227088604"></script>
+    <script src="vendor/gsap.min.js?v=999972741"></script>
+    <script src="motion.js?v=307992252"></script>
+      <script src="registration-link.js?v=280371306"></script>
+    <script src="error-collector.js?v=99269756" defer></script>
+      <script src="calm.js?v=275812598" defer></script>
+  <script src="enterprise.js?v=682103605" defer></script>
+  </body>
+</html>

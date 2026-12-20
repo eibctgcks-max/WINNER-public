@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="zh-CN" id="fp-skin">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WINNER">
+    <meta property="og:title" content="赛事规则 | WINNER">
+    <meta property="og:description" content="WINNER 赛事规则：赛事定位、准入条件、判罚标准（参照 LFM）、重启规则分档、安全分体系与积分礼品兑换机制。">
+    <meta property="og:image" content="https://tzccgt.cn/tzcc-logo.webp">
+    <meta property="og:url" content="https://tzccgt.cn/rules.html">
+    <meta name="twitter:card" content="summary">
+    <title>赛事规则 · WINNER</title>
+    <link rel="canonical" href="https://tzccgt.cn/rules.html">
+    <meta name="description" content="WINNER 赛事规则：赛事定位、准入条件、判罚标准（参照 LFM）、重启规则分档、安全分体系与积分礼品兑换机制。">
+    <link rel="icon" type="image/webp" href="favicon.webp?v=145366996">
+    <link rel="apple-touch-icon" href="apple-touch-icon.webp?v=273698203">
+    <link rel="preload" href="vendor/fonts/smiley-sans-zzz.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-sans-var.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-cond-600.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="_tz-page-rules.css?v=927765146">
+    <script>document.documentElement.classList.add("js-anim");</script>
+    <script>
+      (function () {
+        var t = "apple";
+        try { t = window.localStorage.getItem("tzcc.theme.v1") === "classic" ? "classic" : "apple"; } catch (e) {}
+        document.documentElement.classList.add(t === "classic" ? "theme-classic" : "theme-apple");
+        document.documentElement.classList.add("theme-dark");
+      })();
+    </script>
+    <script>
+      (function () {
+        
+        window.setTimeout(function () {
+          if (!document.body || !document.body.classList.contains("page-ready")) {
+            document.documentElement.classList.add("page-loading");
+          }
+        }, 350);
+      })();
+    </script>
+  <style>
+        .rule-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .rule-card { border: 1px solid var(--glass-border, var(--line-light)); background: var(--glass-bg, var(--paper-strong)); padding: 22px 24px; }
+        .rule-card h3 { margin: 0 0 12px; font-size: 17px; }
+        .rule-list { margin: 0 0 10px; padding-left: 18px; display: grid; gap: 8px; font-size: 14px; line-height: 1.7; color: var(--body-light); }
+        .rule-list strong { color: var(--ink); }
+        .rule-note { margin: 12px 0 0; font-size: 12.5px; color: var(--muted-light); line-height: 1.7; }
+        .rule-body { margin: 0; font-size: 14px; line-height: 1.8; color: var(--body-light); }
+        .rule-body strong { color: var(--ink); }
+        html.theme-dark .rule-card { border-color: var(--line-dark); background: var(--navy-card); }
+        html.theme-dark .rule-list { color: var(--body-dark); }
+        html.theme-dark .rule-list strong { color: var(--text-dark); }
+        .rule-grid-4 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+      </style>
+
+
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebPage","name":"赛事规则","description":"WINNER 赛事规则：赛事定位、准入条件、判罚标准（参照 LFM）、重启规则分档、安全分体系与积分礼品兑换机制。","url":"https://tzccgt.cn/rules.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WINNER 模拟赛车赛事平台","url":"https://tzccgt.cn/"}}
+    </script>
+</head>
+  <body data-feature="rules" class="page-sub">
+    <div class="tz-readbar" aria-hidden="true"></div>
+    <div class="page-loader" aria-hidden="true"><span class="page-loader-ring"></span></div>
+    <div class="topbar">
+      <div class="topbar-inner">
+        <span class="topbar-official">WINNER 官方赛事网站</span>
+        <span class="topbar-meta">
+          赛事咨询：QQ:3515138405
+        </span>
+      </div>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="WINNER 首页">
+        <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER" width="800" height="427">
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="打开导航">
+      <label class="nav-button" for="nav-toggle"><span></span></label>
+            <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">赛事</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">赛程与直播</p>
+            <a data-feature="schedule" href="schedule.html">赛程</a>
+            <a data-feature="calendar" href="calendar.html">赛历</a>
+            <a data-feature="live" data-racing-link="live" href="live.html">赛事直播</a>
+            <p class="nav-dropdown-group">赛事与参与</p>
+            <a href="index.html#series">赛事体系</a>
+            <a href="series.html">赛事详情</a>
+            <a data-feature="driverTest" href="test.html">车手测试</a>
+            <a data-feature="registration" href="championship.html">车手报名</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">数据</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">榜单</p>
+            <a data-feature="seasons" href="seasons.html">车手积分榜</a>
+            <a data-feature="speedRanking" href="speed-ranking.html">圈速榜</a>
+            <a data-feature="ratings" href="ratings.html">车手评级</a>
+            <p class="nav-dropdown-group">比赛</p>
+            <a data-feature="speedRanking" href="timing.html">实时计时</a>
+            <a data-feature="entrylist" href="entrylist.html">参赛名单</a>
+            <a data-feature="teams" href="teams.html">车队</a>
+            <p class="nav-dropdown-group">档案</p>
+            <a data-feature="driverCareer" href="driver.html">车手生涯</a>
+            <a data-feature="tracks" data-racing-link="tracks" href="tracks.html">赛道资料</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">社区</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">社区</p>
+            <a data-feature="community" href="community-feed.html">社区动态</a>
+            <a data-feature="community" href="community-register.html">社区报名</a>
+            <a data-feature="community" href="community-create.html">社区比赛创建</a>
+            <p class="nav-dropdown-group">内容</p>
+            <a data-feature="news" href="news.html">新闻</a>
+            <a data-feature="gallery" href="gallery.html">赛事相册</a>
+            <a href="showcase.html">实机演示</a>
+          </div>
+        </div>
+<div class="nav-dropdown nav-dropdown--about">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">关于</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">关于</p>
+            <a href="about.html">关于我们</a>
+            <a data-feature="associations" href="associations.html">赛会</a>
+            <p class="nav-dropdown-group">规则与治理</p>
+            <a data-feature="rules" href="rules.html">线上竞赛规则</a>
+            <a data-feature="penalties" href="penalties.html">判罚公示</a>
+            <a data-feature="reports" href="reports.html">举报与申诉</a>
+            <a data-feature="bans" href="bans.html">封禁公示</a>
+            <p class="nav-dropdown-group">帮助</p>
+            <a data-feature="help" href="help.html">系统帮助</a>
+            <a data-feature="updates" href="updates.html">更新日志</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="admin-hero admin-hero-compact">
+        <div>
+          <p class="eyebrow accent">RULES &amp; REGULATIONS</p>
+          <h1>赛事规则</h1>
+          <p>WINNER 线上竞技规则 V1.0.2（2026-10-24 修订版）。竞赛组织 / 驾驶行为 / 处罚体系 / 赛后仲裁，共十一章。赛事特殊规程与本规则冲突时，以经公示的特殊规程为准。</p>
+        </div>
+        <a data-feature="schedule" class="button ghost" href="schedule.html">查看赛程</a>
+      </section>
+
+      <section class="section light">
+        <div class="section-heading">
+          <p class="eyebrow accent">DOCUMENT</p>
+          <h2>文件信息</h2>
+        </div>
+        <div class="rule-grid rule-grid-4">
+          <article class="rule-card">
+            <h3>规则版本</h3>
+            <p class="rule-body"><strong>V1.0.2</strong></p>
+            <p class="rule-note">修订版，依据 2026-10-23 赛会会议决议</p>
+          </article>
+          <article class="rule-card">
+            <h3>落款日期</h3>
+            <p class="rule-body">2026 年 10 月 24 日</p>
+            <p class="rule-note">发布后提前 7 天公示生效</p>
+          </article>
+          <article class="rule-card">
+            <h3>发布机构</h3>
+            <p class="rule-body">WINNER 赛事委员会</p>
+            <p class="rule-note">下设仲裁委员会与技术代表</p>
+          </article>
+          <article class="rule-card">
+            <h3>适用范围</h3>
+            <p class="rule-body">平台内由赛会组织的线上模拟赛车赛事</p>
+            <p class="rule-note">练习赛 / 娱乐赛另见第 7.5 条豁免</p>
+          </article>
+        </div>
+        <p class="rule-note" style="margin-top:22px">V1.0.2 主要修订：新增赛道标志物判罚、主动自首减罚、主动调查、举报受理、赛事观察员；重启规则改为按参赛车数分档并限第一圈；准入条件提高至安全评级 ≥ 70、当站赛道奖牌 ≥ 3；驾照分明确基础分 100 且仅适用联赛；修正旗语章节编号与处罚等级扣分不一致问题。</p>
+      </section>
+
+      <section class="section dark">
+        <div class="section-heading">
+          <p class="eyebrow accent">CHAPTER 01</p>
+          <h2>第一章 · 总则</h2>
+        </div>
+        <div class="rule-grid rule-grid-4">
+          <article class="rule-card">
+            <h3>1.1 规则目的</h3>
+            <p class="rule-body">为保障线上模拟赛车赛事公平、安全、有序进行，规范车手竞赛行为，明确判罚标准与申诉程序，特制定本规则。</p>
+          </article>
+          <article class="rule-card">
+            <h3>1.2 赛会组织</h3>
+            <p class="rule-body">赛事设赛事委员会（赛会）统一组织竞赛、执行判罚、受理申诉。赛会下设仲裁委员会与技术代表，负责成绩裁定与争议仲裁。</p>
+          </article>
+          <article class="rule-card">
+            <h3>1.3 效力与范围</h3>
+            <p class="rule-body">适用于平台内全部由赛会组织的线上赛事。违反者依据第六章接受相应处理。赛事特殊规程与本规则冲突时，以经公示的特殊规程为准。</p>
+          </article>
+          <article class="rule-card">
+            <h3>1.4 更新与完善</h3>
+            <p class="rule-body">本规则为动态文档，赛会保留最终解释权与修订权。修订流程：赛会内部讨论确认 → 形成修订稿 → 群内与官网公示至少 7 天 → 生效并登记版本记录。</p>
+          </article>
+        </div>
+        <div class="rule-grid" style="margin-top:20px">
+          <article class="rule-card">
+            <h3>1.5 公平竞赛原则</h3>
+            <p class="rule-body">严禁作弊、使用外挂、修改车辆性能参数、代打、利用规则漏洞牟利等破坏公平的行为，一经查实按最高等级处罚。所有车手须秉持体育精神，以友好、耐心、体育竞赛的方式参与赛事，无论赛场内外。任何严重违反本规则的个人，将被暂时或永久禁止参与联赛，赛会将对所有禁赛决定做出完整解释。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section light">
+        <div class="section-heading">
+          <p class="eyebrow accent">CHAPTER 02</p>
+          <h2>第二章 · 参赛准入</h2>
+        </div>
+        <div class="rule-grid">
+          <article class="rule-card">
+            <h3>2.1 车手注册</h3>
+            <p class="rule-body">参赛车手须为平台注册车手，参赛 ID 与账号 ID 保持一致，禁止一人多号或代打。</p>
+          </article>
+          <article class="rule-card">
+            <h3>2.2 准入条件</h3>
+            <p class="rule-body">参赛须<strong>同时</strong>满足以下条件：</p>
+            <ul class="rule-list">
+              <li>安全评级（SA）≥ <strong>70</strong>，且近 3 场赛事安全分 ≥ 6.0；</li>
+              <li>当站赛道奖牌数 ≥ <strong>3</strong>（新赛道或数据缺失时由赛会按圈速与完赛记录认定）；</li>
+              <li>指定服务器有效圈速不超过最快圈速的 105%；</li>
+              <li>记分周期内虚拟驾照扣分未超过 6 分。</li>
+            </ul>
+          </article>
+          <article class="rule-card">
+            <h3>2.3 外卡车手</h3>
+            <p class="rule-body">外卡或特邀车手需由俱乐部推荐，经赛事委员会投票通过后方可参赛。</p>
+          </article>
+          <article class="rule-card">
+            <h3>2.4 名单公示</h3>
+            <p class="rule-body">准入名单于比赛日 <strong>18:30</strong> 公示，公示 30 分钟后锁定，不再接受补录申请。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section dark">
+        <div class="section-heading">
+          <p class="eyebrow accent">CHAPTER 03</p>
+          <h2>第三章 · 旗语系统</h2>
+        </div>
+        <div class="rule-grid rule-grid-4">
+          <article class="rule-card">
+            <h3>3.1 绿旗</h3>
+            <p class="rule-body">赛道安全，前方障碍已清除，比赛正常进行，可全速行驶并允许超车。通常在发车信号、危险解除后出示。</p>
+          </article>
+          <article class="rule-card">
+            <h3>3.2 黄旗</h3>
+            <p class="rule-body">单黄（静止）：某区域存在潜在危险，须立即减速、禁止超车、做好避让。<br>单黄（挥动）：严重事故，谨慎行驶、禁止超车。<br>双黄：十分严重事故，须大幅减速、做好随时停车准备、严禁超车。</p>
+            <p class="rule-note">黄旗区域禁止超车，除非前车明显停止或驶出赛道。以比赛速度通过事故地段者将受严厉处罚，可能被取消资格。</p>
+          </article>
+          <article class="rule-card">
+            <h3>3.3 红旗</h3>
+            <p class="rule-body">因天气、重大事故、赛道损坏或安全原因，比赛暂停或提前结束。车手须立即减速返回维修区或按赛事总监指令停靠在指定位置。</p>
+          </article>
+          <article class="rule-card">
+            <h3>3.4 蓝旗</h3>
+            <p class="rule-body">提示后方有更快车辆即将套圈，须在安全前提下让行。<strong>三次未让路</strong>将被判罚。</p>
+          </article>
+          <article class="rule-card">
+            <h3>3.5 黑白旗</h3>
+            <p class="rule-body">对不当驾驶行为（如违反体育道德）出示警告，车手须立即改正。</p>
+          </article>
+          <article class="rule-card">
+            <h3>3.6 黑旗</h3>
+            <p class="rule-body">车手须依比赛指令返回维修区，取消继续参赛资格。</p>
+          </article>
+          <article class="rule-card">
+            <h3>3.7 黑底橙圆旗</h3>
+            <p class="rule-body">机械故障旗：车辆存在机械故障（如车体部件松动），须立即返回维修区。</p>
+          </article>
+          <article class="rule-card">
+            <h3>3.8 白旗</h3>
+            <p class="rule-body">赛道上有低速行驶的工作车辆（救护车、拖车等），须提前预判并保持安全距离。</p>
+          </article>
+          <article class="rule-card">
+            <h3>3.9 方格旗</h3>
+            <p class="rule-body">比赛结束。率先冲线者为冠军，所有车手通过方格旗后比赛正式结束。</p>
+          </article>
+          <article class="rule-card">
+            <h3>3.10 高低组别让车</h3>
+            <p class="rule-body">混组别赛事中，快车须在安全可控条件下超车，不得借让车之机强行碰撞；慢车须在直道末端右侧或宽阔弯道外侧主动让道，推荐使用转向灯示意；视野受限弯道或连续路段，高组别不得强行超车。夜间可用灯光闪烁提醒，禁止高频率、长时间闪烁。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section light">
+        <div class="section-heading">
+          <p class="eyebrow accent">CHAPTER 04</p>
+          <h2>第四章 · 比赛控制</h2>
+        </div>
+        <div class="rule-grid">
+          <article class="rule-card">
+            <h3>4.1 赛程结构</h3>
+            <p class="rule-body">标准赛事由练习、排位赛、（冲刺赛）、正赛组成，具体以当站规程为准：</p>
+            <ul class="rule-list">
+              <li><strong>01 练习赛</strong>（若设）：规定时长自由练习，适应赛道与车辆设定；</li>
+              <li><strong>02 排位赛</strong>：设定时长，决定发车顺序；</li>
+              <li><strong>03 编队圈 / 暖胎圈</strong>（如适用）：按发车位顺序编队行驶，预热轮胎与刹车；</li>
+              <li><strong>04 发车程序</strong>：正赛开始；</li>
+              <li><strong>05 正赛</strong>：发车程序完成后比赛正式开始。</li>
+            </ul>
+          </article>
+          <article class="rule-card">
+            <h3>4.2 排位赛方式</h3>
+            <p class="rule-body">采用自由飞行圈模式，每位车手可在规定时间内做出最快单圈，成绩决定正赛发车顺序。</p>
+          </article>
+          <article class="rule-card">
+            <h3>4.3 发车方式</h3>
+            <p class="rule-body"><strong>静态发车</strong>：按排位名次在发车格停稳，五盏红灯依次亮起后同时熄灭方可起步；抢跑触发游戏内自动处罚。<br><strong>双排滚动发车</strong>：暖胎圈后按名次排成双列纵队（奇数位左、偶数位右），编队车速与发车信号以游戏内系统为准，不得提前加速或违规超越。<br>发车阶段判罚以游戏内自动处罚为准，赛会不再追加。</p>
+          </article>
+          <article class="rule-card">
+            <h3>4.4 抢跑处罚</h3>
+            <p class="rule-body">起步抢跑或编队违例者，处以<strong>通过维修区（Drive Through）</strong>处罚。</p>
+          </article>
+        </div>
+
+        <div class="rule-grid" style="margin-top:20px">
+          <article class="rule-card">
+            <h3>4.5 比赛取消</h3>
+            <p class="rule-body">适用情形：服务器故障、暖胎圈开始前出现重大技术问题、其他不可抗力。</p>
+            <p class="rule-note">处理：须由赛事总监正式宣布；取消的比赛不计入赛季积分；已进行 25%～75% 可按「比赛中止」授予一半积分，达到 75% 以上按终止时排名授予完整积分。</p>
+          </article>
+          <article class="rule-card">
+            <h3>4.7 赛事观察员</h3>
+            <p class="rule-body">每场须在赛前公告指定 1 名赛事观察员，优先由不参赛或已退赛的赛会成员担任：</p>
+            <ul class="rule-list">
+              <li>全程观察发车圈，判定是否触发 4.6 重启条件；</li>
+              <li>重大事故时即时向赛事总监报请出示红旗；</li>
+              <li>赛后 30 分钟内提交当圈事故记录，作为判罚、申诉与主动调查证据；</li>
+              <li>观察员不得同时驾驶参赛车辆；无人可派时由赛事总监兼任并公告说明。</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="section-heading" style="margin-top:44px">
+          <p class="eyebrow accent">4.6 RESTART</p>
+          <h2>比赛重启（按参赛车数分档）</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr><th>参赛车辆数</th><th>触发重启的严重事故车辆数</th><th>说明</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>≤ 10 台</td><td>≥ 5 台</td><td>车少但不豁免，保证发车安全</td></tr>
+              <tr><td>11 – 20 台</td><td>≥ 8 台</td><td>常规规模，按比例略高于半数</td></tr>
+              <tr><td>&gt; 20 台</td><td>≥ 10 台</td><td>大型场次，绝对数量封顶</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="rule-list" style="margin-top:18px">
+          <li>暖胎圈重启：编队 / 暖胎圈期间发生事故，赛会可终止并重新开始暖胎圈；</li>
+          <li>发车圈重启：仅限发车后<strong>第一圈</strong>（或赛会赛前公示的第一赛段，如摩纳哥 T1–T2 等危险弯段）；</li>
+          <li>仅 2–3 台车辆退赛、轻微接触或单车事故，不得据此重启；</li>
+          <li>第一圈（第一赛段）之后发生的事故，无论规模，原则上不再重启，按红旗中止或继续比赛处理；</li>
+          <li>重启判定以当值观察员的现场记录为准；阈值如需调整，须在赛前公告中说明。</li>
+        </ul>
+      </section>
+
+      <section class="section dark">
+        <div class="section-heading">
+          <p class="eyebrow accent">CHAPTER 05</p>
+          <h2>第五章 · 驾驶行为准则</h2>
+        </div>
+        <div class="rule-grid rule-grid-4">
+          <article class="rule-card">
+            <h3>5.1 并排定义</h3>
+            <p class="rule-body">后车车头至少与前车平齐并有部分车身重叠时构成并排；并排状态下前车不得将后车挤向赛道外或护栏。</p>
+          </article>
+          <article class="rule-card">
+            <h3>5.2 恶意驾驶</h3>
+            <p class="rule-body">故意撞击、别车、急刹报复、将对手推出赛道等行为构成恶意驾驶，按最高等级处罚并可禁赛。</p>
+          </article>
+          <article class="rule-card">
+            <h3>5.3 超车规则</h3>
+            <p class="rule-body">超车方对超车动作负主要责任，须在完成超车前有足够空间并能安全控制车辆时发起。</p>
+          </article>
+          <article class="rule-card">
+            <h3>5.4 防守变线</h3>
+            <p class="rule-body">进入一个刹车区至该弯道完成前，防守方以<strong>一次变线</strong>封堵为限；变线后须留出至少一个车身宽度的空间。</p>
+          </article>
+          <article class="rule-card">
+            <h3>5.5 赛道限制</h3>
+            <p class="rule-body">四轮超出白线即为超出赛道限制；利用切弯获利须在下一弯前交还位置，否则系统或赛会将予判罚；以超出赛道限制方式完成超车，超车成绩无效。</p>
+          </article>
+          <article class="rule-card">
+            <h3>5.6 责任比例</h3>
+            <p class="rule-body">按车手行为、相对位置、刹车时机、车辆控制情况及事故可避免性综合认定。裁判可判定单方责任、双方责任或竞赛事故。</p>
+          </article>
+          <article class="rule-card" style="grid-column: span 2">
+            <h3>5.7 赛道标志物与设施碰撞</h3>
+            <p class="rule-body">碰撞、撞倒米牌、锥桶、广告牌、指示牌等赛道标志物或重要设施，<strong>无论是否故意均属违规</strong>：</p>
+            <ul class="rule-list">
+              <li><strong>主动申报</strong>：赛后 30 分钟内在指定频道主动申报并说明原因的，可减轻一档处罚（原则上警告）；</li>
+              <li><strong>未申报</strong>：经回放或主动调查发现的，按 6.3 一般违规处罚；</li>
+              <li>造成严重车损、影响其他车手成绩或赛道安全的，按 6.4 严重违规从重；</li>
+              <li>因车辆技术故障（非车手操作）导致的，可酌情减轻；</li>
+              <li>赛会须在赛前公告中列明当站「重要标志物」位置与判定口径。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section light">
+        <div class="section-heading">
+          <p class="eyebrow accent">CHAPTER 06</p>
+          <h2>第六章 · 处罚体系</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr><th>等级</th><th>违规性质</th><th>典型情形</th><th>主要处罚</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>等级一</td><td>轻微违规</td><td>切弯获利、轻微超出赛道限制等</td><td>警告或赛后罚时 5–30 秒；扣除 2–4 分驾照分</td></tr>
+              <tr><td>等级二</td><td>一般违规</td><td>导致碰撞但非恶意、未及时让行、防守变线违规等</td><td>通过维修区、Stop &amp; Go 或罚时 30–90 秒；扣除 2–3 分驾照分</td></tr>
+              <tr><td>等级三</td><td>严重违规</td><td>恶意撞击、危险驾驶、报复性驾驶、作弊等</td><td>取消比赛资格、扣除 6–12 分驾照分，可并处 1–3 场短期禁赛</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="rule-note" style="margin-top:12px">具体以第 6.2—6.4 条为准。</p>
+
+        <div class="rule-grid rule-grid-4" style="margin-top:24px">
+          <article class="rule-card">
+            <h3>6.2 等级一（轻微）</h3>
+            <p class="rule-body">轻微接触、轻微超出赛道限制、切弯获利、主动申报的撞倒标志物等，处以警告或赛后罚时 5–30 秒，并扣除 2–4 分驾照分。</p>
+          </article>
+          <article class="rule-card">
+            <h3>6.3 等级二（一般）</h3>
+            <p class="rule-body">导致车损但非恶意的碰撞、未及时让行、防守变线违规、未申报的撞倒标志物等，处以通过维修区、Stop &amp; Go 或罚时 30–90 秒，并扣除 2–3 分驾照分。非故意且未造成车损的轻微接触可按等级一处理。</p>
+          </article>
+          <article class="rule-card">
+            <h3>6.4 等级三（严重）</h3>
+            <p class="rule-body">故意撞击、报复性驾驶、危险驾驶、作弊等，处以取消比赛资格、扣除 6–12 分驾照分，可并处 1–3 场短期禁赛；故意撞击赛道标志物或设施同样适用。</p>
+          </article>
+          <article class="rule-card">
+            <h3>6.5 游戏内自动处罚</h3>
+            <p class="rule-body">连续每累计 <strong>6 次</strong>切弯判罚一次 Drive Through，须在 3 圈内执行否则取消资格；未及时让行同样处以通过维修区；危险驾驶经认定可实时处罚直至取消资格。</p>
+          </article>
+          <article class="rule-card">
+            <h3>6.6 多处罚合并</h3>
+            <p class="rule-body">同一车手多项违规并存时，原则上取最重处罚执行；性质独立且互不吸收的罚时、罚站可叠加。</p>
+          </article>
+          <article class="rule-card">
+            <h3>6.7 判罚原则</h3>
+            <p class="rule-body">以系统判罚为主体、赛会判罚为补充；遵循可复核、证据可追溯原则。</p>
+          </article>
+          <article class="rule-card">
+            <h3>6.8 主动自首与减罚</h3>
+            <p class="rule-body">赛后 <strong>30 分钟内</strong>主动申报本人违规并说明原因，处罚减轻一档；未申报被举报或主动调查发现的，不予减轻，情节严重按 6.4 从重。主动申报不影响他人举报与申诉权利；同一记分周期累计 3 次以上主动申报的，减罚幅度由赛会另行裁定。</p>
+          </article>
+          <article class="rule-card">
+            <h3>6.9 主动调查</h3>
+            <p class="rule-body">赛会可对重大事故（尤其第一圈、多车事故、涉及赛道标志物）主动发起调查，无需当事人举报；须调取官方回放、计时数据或遥测，结论在赛后 <strong>48 小时</strong>内公告；对无人举报但证据充分的违规仍应判罚。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section dark">
+        <div class="section-heading">
+          <p class="eyebrow accent">CHAPTER 07 · 08</p>
+          <h2>第七章 · 驾照分与赛季积分</h2>
+        </div>
+        <div class="rule-grid">
+          <article class="rule-card">
+            <h3>7.1 驾照分账户</h3>
+            <p class="rule-body">每位车手持有独立虚拟驾照分账户，作为准入与处罚依据。基础分为 <strong>100 分</strong>，随违规逐级扣除。本制度<strong>仅适用于联赛体系</strong>；练习赛、娱乐赛及特殊赛事不适用（见 7.5）。</p>
+          </article>
+          <article class="rule-card">
+            <h3>7.2 – 7.4 扣分与清零</h3>
+            <p class="rule-body">驾照分随违规逐级扣除，记分周期届满按规则清零；周期内累计扣分达到阈值的车手将受参赛限制。</p>
+            <p class="rule-note">累计扣分超过 <strong>12 分</strong>者暂停高组别或全部赛事参赛资格，直至分值恢复。记分周期正常结束、完成指定安全学习或申诉成功撤销判罚时，可触发对应分值清零或恢复。</p>
+          </article>
+          <article class="rule-card">
+            <h3>7.5 豁免条款</h3>
+            <p class="rule-body">当赛事选择「仅罚时不扣分」模式时，除情节特别严重导致平台禁赛外，不扣除虚拟驾照分，其余按本规则执行。</p>
+          </article>
+          <article class="rule-card">
+            <h3>8.1 – 8.2 积分</h3>
+            <p class="rule-body">正赛按最终名次分配积分，前三名通常额外授予领奖台积分；冲刺赛按较短赛程分配递减积分，排位赛最快单圈可按规程授予额外积分。具体分值以赛季规程为准。</p>
+          </article>
+          <article class="rule-card">
+            <h3>8.3 – 8.5 累计与同分</h3>
+            <p class="rule-body">赛季总积分由各分站有效积分累计，可按规程去掉若干个最低有效分站成绩。积分相同时依次比较冠军数、亚军数、最快圈数、事故率（越低越优）决定名次。因违规被取消成绩或判罚影响名次者，按最终裁定成绩重新计分。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section light">
+        <div class="section-heading">
+          <p class="eyebrow accent">CHAPTER 09</p>
+          <h2>第九章 · 涂装与车辆规范</h2>
+        </div>
+        <div class="rule-grid">
+          <article class="rule-card">
+            <h3>9.1 涂装提交</h3>
+            <p class="rule-body">涂装须按赛事模板提交，不得覆盖赞助商 Logo、车窗贴纸及号码牌，须保证车号清晰可辨。</p>
+          </article>
+          <article class="rule-card">
+            <h3>9.2 内容规范</h3>
+            <p class="rule-body">禁止包含暴力、反动、色情等不适宜内容，赛会有权否决存在争议的涂装。</p>
+          </article>
+          <article class="rule-card">
+            <h3>9.3 车辆与辅助设置</h3>
+            <p class="rule-body">正赛必须使用报名车型；牵引力控制、自动离合、ABS 等辅助设置须按当站赛事要求统一开启或关闭，<strong>违者成绩无效</strong>。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section dark">
+        <div class="section-heading">
+          <p class="eyebrow accent">CHAPTER 10</p>
+          <h2>第十章 · 赛后申诉与仲裁</h2>
+        </div>
+        <div class="rule-grid rule-grid-4">
+          <article class="rule-card">
+            <h3>10.1 申诉窗口</h3>
+            <p class="rule-body">成绩公示后设 <strong>12 小时</strong>申诉窗口期，须在指定频道按模板提交，逾期不予受理。</p>
+          </article>
+          <article class="rule-card">
+            <h3>10.2 仲裁委员会</h3>
+            <p class="rule-body">由裁判、技术代表及数据专家组成，独立于当事各方进行审理。</p>
+          </article>
+          <article class="rule-card">
+            <h3>10.3 证据标准</h3>
+            <p class="rule-body">仅以官方视频回放、官方计时数据及遥测作为判罚依据；申诉方应提供时间点、弯角及涉事车手。</p>
+          </article>
+          <article class="rule-card">
+            <h3>10.4 审理与结果</h3>
+            <p class="rule-body">一般应在申诉窗口关闭后 <strong>24 小时</strong>内出具裁定及最终成绩；事故成立可处以罚时 10/30/90 秒、扣除圈数或取消成绩；违反运动精神的行为视情节予以警告、取消资格或扣除圈数。</p>
+          </article>
+          <article class="rule-card">
+            <h3>10.5 二次申诉</h3>
+            <p class="rule-body">对裁定有异议的，可在结果公布后规定时间内提交一次性二次申诉，二次申诉结果为<strong>终局裁定</strong>。</p>
+          </article>
+          <article class="rule-card">
+            <h3>10.6 恶意申诉</h3>
+            <p class="rule-body">对捏造事实、重复骚扰式申诉者，赛会可予以警告直至处罚。</p>
+          </article>
+          <article class="rule-card" style="grid-column: span 2">
+            <h3>10.7 举报受理</h3>
+            <ul class="rule-list">
+              <li>车手可通过指定频道（群内 @ 赛会、私聊裁判或官网表单）提交举报，须附时间点、弯角与涉事车手；</li>
+              <li>赛会须在收到举报后 <strong>24 小时</strong>内答复是否受理；受理即启动调查，并在赛后公告中公示结果；</li>
+              <li>明显违规但无人举报的，赛会仍应主动调查（见 6.9）；</li>
+              <li>举报人信息可作匿名化处理，但处理结果须公开，以建立选手对赛会的信任。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section light">
+        <div class="section-heading">
+          <p class="eyebrow accent">CHAPTER 11</p>
+          <h2>第十一章 · 附则与生效</h2>
+        </div>
+        <div class="rule-grid">
+          <article class="rule-card">
+            <h3>11.1 规则生效</h3>
+            <p class="rule-body">本规则自发布之日起生效，原有规则与本规则冲突的，以本规则为准。</p>
+          </article>
+          <article class="rule-card">
+            <h3>11.2 规则修改</h3>
+            <p class="rule-body">赛会有权根据赛事运行情况动态调整，调整内容提前至少 <strong>7 天</strong>公示。</p>
+          </article>
+          <article class="rule-card">
+            <h3>11.3 最终解释权</h3>
+            <p class="rule-body">本规则最终解释权归 WINNER 赛事委员会所有。</p>
+          </article>
+        </div>
+        <p class="rule-note" style="margin-top:26px;text-align:right">WINNER 赛事委员会 · 二〇二六年十月二十四日</p>
+      </section>
+
+      <section class="cta-band">
+        <div>
+          <p class="eyebrow">QUESTIONS</p>
+          <h2>对规则有疑问？</h2>
+          <p>报名、判罚与准入相关问题可通过官方渠道联系组委会，或在比赛后按申诉流程提交。</p>
+        </div>
+        <a data-feature="registration" class="button primary light-on-red" href="race.html?register=1" data-reg-action="general">报名参赛</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid hd-footer-grid">
+        <div class="footer-brand">
+          <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER" width="800" height="427">
+          <p class="footer-en">WINNER</p>
+          <p>WINNER 赛会 · 模拟赛车官方赛事组织。赛历、报名、成绩与判罚信息以此网站及官方社群发布为准。</p>
+        </div>
+        <div class="footer-col">
+          <h3>关于赛事</h3>
+          <a href="about.html">关于 WINNER</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+          <a href="index.html#series">赛事体系</a>
+          <a data-feature="help" href="help.html">帮助中心</a>
+        </div>
+        <div class="footer-col">
+          <h3>快速导航</h3>
+          <a href="index.html">网站主页</a>
+          <a data-feature="schedule" href="schedule.html">赛季赛程</a>
+          <a data-feature="teams" href="teams.html">参赛车队</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">车手报名</a>
+          <a href="about.html">关于我们</a>
+          <a href="privacy.html">隐私政策</a>
+          <a href="terms.html">用户协议</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a data-feature="seasons" href="seasons.html">赛季积分</a>
+          <a data-feature="associations" href="associations.html">赛会</a>
+          <a data-feature="driverTest" href="test.html">车手测试</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+          <a data-feature="bans" href="bans.html">封禁公示</a>
+        </div>
+        <div class="footer-col">
+          <h3>赛事体系</h3>
+          <a href="index.html#series">ACC 官方联赛</a>
+          <a href="index.html#series">LMU 耐力挑战</a>
+          <a href="index.html#series">F1 系列赛</a>
+          <a href="index.html#series">Everything 综合赛</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+        </div>
+        <div class="footer-col">
+          <h3>媒体</h3>
+          <a data-feature="news" href="news.html">新闻动态</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a href="showcase.html">实机演示</a>
+          <a data-feature="live" href="live.html">赛事直播</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+        </div>
+        <div class="footer-col">
+          <h3>联系与社交</h3>
+          <span class="footer-quiet">赛事咨询：QQ:3515138405</span>
+          <a href="https://space.bilibili.com/3632314183584402" target="_blank" rel="noopener">B 站官方账号</a>
+          <a href="index.html#contact">商务与赞助合作</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">报名咨询</a>
+          <a data-feature="help" href="help.html#contact">联系赛会</a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-links-label">友情链接</span>
+        <a href="https://acc.hh17.top/" target="_blank" rel="noopener">争锋小助手</a>
+      </div>
+      <div class="footer-bottom">
+        <span data-c="footer.bottom.copy">© 2026 WINNER · 保留所有权利</span>
+        <a class="footer-icp" data-icp href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" hidden></a>
+        <span class="footer-disclaimer">本网站为模拟赛车爱好者赛事平台，赛事内容不涉及真实道路驾驶。</span>
+      </div>
+    </footer>
+
+    <script src="auth.js?v=838317316"></script>
+    <script src="page-content-store.js?v=521898372"></script>
+    <script src="page-content.js?v=847775730"></script>
+    <script src="utils.js?v=125908213"></script>
+    <script src="table-scroll-hint.js?v=771967446"></script>
+    <script src="theme.js?v=300060242"></script>
+    <script src="curve-loader.js?v=253747300"></script>
+    <script src="page-transition.js?v=687601082"></script>
+    <script src="registration-link.js?v=280371306"></script>
+    <script src="report-float.js?v=126472250"></script>
+    <script src="ban-guard.js?v=930459178"></script>
+    <script src="nav-dropdown.js?v=819544953"></script>
+    <script src="nav-auth.js?v=609365097"></script>
+    <script src="error-guard.js?v=25492885"></script>
+    <script src="smooth-nav.js?v=318450896" defer></script>      <script src="premium-ui.js?v=652847986" defer></script>
+      <script src="fullpush-skin.js?v=582642224" defer></script>
+    <script src="stage-guard.js?v=72230442"></script>
+      <script src="feature-guard.js?v=227088604"></script>
+    <script src="vendor/gsap.min.js?v=999972741"></script>
+    <script src="motion.js?v=307992252"></script>
+    <script src="error-collector.js?v=99269756" defer></script>
+      <script src="calm.js?v=275812598" defer></script>
+  <script src="enterprise.js?v=682103605" defer></script>
+  <script defer src="haute.js?v=139600524"></script>
+  <script src="reading-progress.js?v=805078632"></script>
+  <script src="spa-router.js?v=486763048"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+:root {
+  --font-sans: var(--tz-font-stack-sans);
+  --font-display: var(--tz-font-stack-display);
+  --font-serif: var(--tz-font-stack-display);
+  --font-mono: var(--tz-font-stack-mono);
+}
+
+
+:root,
+html.theme-apple,
+html.theme-classic,
+html.theme-dark {
+  --ef-mono: var(--font-mono);
+  --hud-mono: var(--font-mono);
+  --fp-mono: var(--font-mono);
+  --ef-sans: var(--font-sans);
+}
+.sr-hero { --sr-mono: var(--font-mono); }
+.rt-hero,
+.dh-ratings { --rt-mono: var(--font-mono); }
+.dh-hero { --dh-mono: var(--font-mono); }
+.assoc-profile { --assoc-mono: var(--font-mono); }
+.promo-page { --promo-mono: var(--font-mono); }
+.tg-hero { --tg-mono: var(--font-mono); }
+.tm-section { --tm-mono: var(--font-mono); }
+
+
+body {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  font-synthesis-weight: none;
+}
+button,
+input,
+select,
+textarea,
+optgroup {
+  font-family: var(--font-sans);
+  font-synthesis-weight: none;
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+}
+
+
+html[class][class][class][class] body :is(h1, h2, h3) {
+  -webkit-text-stroke: 0.55px currentColor;
+  paint-order: stroke fill;
+}
+html[class][class][class][class] body :is(h4, h5, h6) {
+  -webkit-text-stroke: 0.3px currentColor;
+  paint-order: stroke fill;
+}
+
+
+.button,
+.compact-button,
+.auth-btn,
+.auth-tab,
+.admin-tab,
+.pill,
+.chip,
+.tag,
+.badge {
+  font-family: var(--font-sans);
+}
+.eyebrow {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+table th,
+table td {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+
+.lap-value,
+.lap-theoretical,
+.lap-count,
+.lap-col,
+.timeline-time,
+.sr-lap,
+.sr-pos-num,
+.rt-num,
+.rt-elo,
+.metric strong,
+.stat strong,
+.season-progress strong,
+.countdown-unit span,
+.countdown-value,
+td time {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+.sr-table td,
+.sr-table th,
+.rt-table td,
+.rt-table th,
+.entrylist-table td,
+.entrylist-table th,
+.schedule-table td time {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+
+h1,
+h2,
+.page-title,
+.section-heading h2,
+.page-hero h1,
+.admin-hero h1 {
+  text-wrap: balance;
+}

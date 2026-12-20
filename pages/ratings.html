@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="zh-CN" id="fp-skin">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WINNER">
+    <meta property="og:title" content="车手评级 | WINNER">
+    <meta property="og:description" content="WINNER 车手评级：ELO 竞技分 + SR 安全分驱动的竞技分层，附 LFM 风格驾照等级（新秀 / 铜 / 银 / 金 / 白金）与榜单。">
+    <meta property="og:image" content="https://tzccgt.cn/tzcc-logo.webp">
+    <meta property="og:url" content="https://tzccgt.cn/ratings.html">
+    <meta name="twitter:card" content="summary">
+    <title>车手评级 · WINNER</title>
+    <link rel="canonical" href="https://tzccgt.cn/ratings.html">
+    <meta name="description" content="WINNER 车手评级：ELO 竞技分 + SR 安全分驱动的竞技分层，附 LFM 风格驾照等级（新秀 / 铜 / 银 / 金 / 白金）与榜单。">
+    <link rel="icon" type="image/webp" href="favicon.webp?v=145366996">
+    <link rel="apple-touch-icon" href="apple-touch-icon.webp?v=273698203">
+    <link rel="preload" href="vendor/fonts/smiley-sans-zzz.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-sans-var.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-cond-600.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="_tz-page-ratings.css?v=905812752">
+    <script>document.documentElement.classList.add("js-anim");</script>
+    <script>
+      (function () {
+        var t = "apple";
+        try { t = window.localStorage.getItem("tzcc.theme.v1") === "classic" ? "classic" : "apple"; } catch (e) {}
+        document.documentElement.classList.add(t === "classic" ? "theme-classic" : "theme-apple");
+        document.documentElement.classList.add("theme-dark");
+      })();
+    </script>
+    <script>
+      (function () {
+        
+        window.setTimeout(function () {
+          if (!document.body || !document.body.classList.contains("page-ready")) {
+            document.documentElement.classList.add("page-loading");
+          }
+        }, 350);
+      })();
+    </script>
+
+
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebPage","name":"车手评级","description":"WINNER 车手评级：ELO 竞技分 + SR 安全分驱动的竞技分层，附 LFM 风格驾照等级（新秀 / 铜 / 银 / 金 / 白金）与榜单。","url":"https://tzccgt.cn/ratings.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WINNER 模拟赛车赛事平台","url":"https://tzccgt.cn/"}}
+    </script>
+</head>
+  <body class="page-sub">
+    <noscript><div class="tz-noscript">本页的赛程、名单、成绩等数据由脚本加载，当前浏览器未启用 JavaScript，列表可能为空。请启用 JavaScript 后刷新，或直接联系组委会。</div></noscript>
+    <div class="page-loader" aria-hidden="true"><span class="page-loader-ring"></span></div>
+    <div class="topbar">
+      <div class="topbar-inner">
+        <span class="topbar-official">WINNER 官方赛事网站</span>
+        <span class="topbar-meta">
+          赛事咨询：QQ:3515138405
+        </span>
+      </div>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="WINNER 首页">
+        <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER" width="800" height="427">
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="打开导航">
+      <label class="nav-button" for="nav-toggle"><span></span></label>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">赛事</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">赛程与直播</p>
+            <a data-feature="schedule" href="schedule.html">赛程</a>
+            <a data-feature="calendar" href="calendar.html">赛历</a>
+            <a data-feature="live" data-racing-link="live" href="live.html">赛事直播</a>
+            <p class="nav-dropdown-group">赛事与参与</p>
+            <a href="index.html#series">赛事体系</a>
+            <a href="series.html">赛事详情</a>
+            <a data-feature="driverTest" href="test.html">车手测试</a>
+            <a data-feature="registration" href="championship.html">车手报名</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">数据</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">榜单</p>
+            <a data-feature="seasons" href="seasons.html">车手积分榜</a>
+            <a data-feature="speedRanking" href="speed-ranking.html">圈速榜</a>
+            <a data-feature="ratings" href="ratings.html">车手评级</a>
+            <p class="nav-dropdown-group">比赛</p>
+            <a data-feature="speedRanking" href="timing.html">实时计时</a>
+            <a data-feature="entrylist" href="entrylist.html">参赛名单</a>
+            <a data-feature="teams" href="teams.html">车队</a>
+            <p class="nav-dropdown-group">档案</p>
+            <a data-feature="driverCareer" href="driver.html">车手生涯</a>
+            <a data-feature="tracks" data-racing-link="tracks" href="tracks.html">赛道资料</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">社区</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">社区</p>
+            <a data-feature="community" href="community-feed.html">社区动态</a>
+            <a data-feature="community" href="community-register.html">社区报名</a>
+            <a data-feature="community" href="community-create.html">社区比赛创建</a>
+            <p class="nav-dropdown-group">内容</p>
+            <a data-feature="news" href="news.html">新闻</a>
+            <a data-feature="gallery" href="gallery.html">赛事相册</a>
+            <a href="showcase.html">实机演示</a>
+          </div>
+        </div>
+<div class="nav-dropdown nav-dropdown--about">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">关于</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">关于</p>
+            <a href="about.html">关于我们</a>
+            <a data-feature="associations" href="associations.html">赛会</a>
+            <p class="nav-dropdown-group">规则与治理</p>
+            <a data-feature="rules" href="rules.html">线上竞赛规则</a>
+            <a data-feature="penalties" href="penalties.html">判罚公示</a>
+            <a data-feature="reports" href="reports.html">举报与申诉</a>
+            <a data-feature="bans" href="bans.html">封禁公示</a>
+            <p class="nav-dropdown-group">帮助</p>
+            <a data-feature="help" href="help.html">系统帮助</a>
+            <a data-feature="updates" href="updates.html">更新日志</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-sub shell-main">
+      <section class="section dark rt-hero">
+        <div class="section-heading">
+          <p class="eyebrow accent">DRIVER RATINGS</p>
+          <h1>车手评级</h1>
+          <p class="section-lead">
+            对标 LFM 的评分驱动分层：用 <strong>ELO 竞技分</strong>衡量速度与稳定性、用 <strong>SR 安全分</strong>衡量干净程度，
+            再把两者合成 <strong>驾照等级</strong>。当前统计 <strong id="rt-races">--</strong> 场比赛、<strong id="rt-drivers">--</strong> 名车手；
+            同一场比赛里 GT3 与 GT4 分开计算，不做跨组比较。
+          </p>
+        </div>
+
+        <div class="rt-stats" id="rt-stats" aria-label="评级总览">
+          <div class="tz-stat rt-stat">
+            <span class="tz-stat-label">总车手数</span>
+            <span class="tz-stat-value" id="rt-total">--<span class="tz-stat-unit">人</span></span>
+            <span class="tz-stat-delta" id="rt-total-note">已完成评级</span>
+          </div>
+          <div class="tz-stat rt-stat">
+            <span class="tz-stat-label">平均 ELO</span>
+            <span class="tz-stat-value" id="rt-avg">--</span>
+            <span class="tz-stat-delta" id="rt-avg-note">初始 1500</span>
+          </div>
+          <div class="tz-stat rt-stat">
+            <span class="tz-stat-label">中位 ELO</span>
+            <span class="tz-stat-value" id="rt-median">--</span>
+            <span class="tz-stat-delta" id="rt-median-note">全部车手</span>
+          </div>
+          <div class="tz-stat rt-stat">
+            <span class="tz-stat-label">最高 ELO</span>
+            <span class="tz-stat-value" id="rt-top">--</span>
+            <span class="tz-stat-delta" id="rt-top-note">—</span>
+          </div>
+          <div class="tz-stat rt-stat">
+            <span class="tz-stat-label">统计场次</span>
+            <span class="tz-stat-value" id="rt-total-races">--<span class="tz-stat-unit">场</span></span>
+            <span class="tz-stat-delta" id="rt-races-note">仅含已出成绩</span>
+          </div>
+        </div>
+
+        <div class="rt-license">
+          <div class="rt-license-bar" id="rt-license-bar" role="img" aria-label="驾照等级人数分布"></div>
+          <ul class="rt-license-legend" id="rt-license-legend"></ul>
+        </div>
+
+        <div class="rt-filters">
+          <div class="rt-chips" id="rt-class-chips" role="group" aria-label="组别筛选">
+            <button class="tz-chip is-active" type="button" data-class="all" aria-pressed="true">全部组别</button>
+            <button class="tz-chip" type="button" data-class="GT3" aria-pressed="false">GT3</button>
+            <button class="tz-chip" type="button" data-class="GT4" aria-pressed="false">GT4</button>
+          </div>
+          <label class="rt-field" for="rt-license-select">
+            驾照等级
+            <select class="tz-select" id="rt-license-select" autocomplete="off">
+              <option value="all">全部等级</option>
+            </select>
+          </label>
+          <label class="rt-field" for="rt-sort">
+            排序
+            <select class="tz-select" id="rt-sort" autocomplete="off">
+              <option value="elo">按 ELO</option>
+              <option value="sr">按 SR</option>
+              <option value="races">按场次</option>
+            </select>
+          </label>
+          <label class="tz-input-search rt-search" for="rt-q">
+            <svg class="tz-input-search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="9" cy="9" r="5.5" stroke="currentColor" stroke-width="1.5"></circle>
+              <path d="M13 13l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+            <input id="rt-q" type="search" placeholder="搜索车手（支持曾用名）" aria-label="搜索车手" autocomplete="off" spellcheck="false">
+          </label>
+        </div>
+
+        <p class="rt-summary" id="rt-summary" role="status" aria-live="polite">正在载入评级数据…</p>
+
+        <div class="table-wrap rt-wrap" id="rt-wrap" hidden>
+          <table class="schedule-table rt-table" id="rt-table" aria-label="车手评级榜单">
+            <thead>
+              <tr>
+                <th scope="col">名次</th>
+                <th scope="col">车手</th>
+                <th scope="col">驾照</th>
+                <th scope="col">ELO</th>
+                <th scope="col">SR</th>
+                <th scope="col">场次</th>
+                <th scope="col">胜场</th>
+                <th scope="col">领奖台</th>
+                <th scope="col">胜率</th>
+              </tr>
+            </thead>
+            <tbody id="rt-body"></tbody>
+          </table>
+        </div>
+
+        <div class="tz-empty rt-state" id="rt-state" hidden>
+          <span class="tz-empty-icon" aria-hidden="true" id="rt-state-icon"></span>
+          <h3 class="tz-empty-title" id="rt-state-title">—</h3>
+          <p class="tz-empty-desc" id="rt-state-desc">—</p>
+          <div class="tz-empty-actions" id="rt-state-actions"></div>
+        </div>
+
+        <nav class="tz-pagination rt-pager" id="rt-pager" aria-label="榜单分页" hidden></nav>
+
+        <p class="rt-foot">
+          数据来源：<code>/api/ratings</code>（服务端按 <code>app_data.driverRatings</code> 聚合，60 秒缓存）·
+          车手身份按 ACC 成绩里的 <code>playerId</code> 归并（改名不会拆成两个人），展示名取出现次数最多的名字；
+          同一场同一车手的重复行按「完赛优先 → 名次最好」去重 ·
+          胜场 / 领奖台 / 垫底比例均按<strong>组别内位次</strong>统计，与 ELO 的同组比较口径一致。
+          <span class="rt-foot-note">
+            <strong>SR 目前是代理指标</strong>：赛事成绩里没有事故 / 接触 / 判罚明细，暂用「退赛 −0.15、组内垫底 20% −0.05、组内前三 +0.03，单场封顶 +0.05 / −0.30」估算；
+            接入事故数据（或判罚记录）后会更准，届时只需改算法参数并重新计算，页面与接口不变。
+          </span>
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid hd-footer-grid">
+        <div class="footer-brand">
+          <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER" width="800" height="427">
+          <p class="footer-en">WINNER</p>
+          <p>WINNER 赛会 · 模拟赛车官方赛事组织。赛历、报名、成绩与判罚信息以此网站及官方社群发布为准。</p>
+        </div>
+        <div class="footer-col">
+          <h3>关于赛事</h3>
+          <a href="about.html">关于 WINNER</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+          <a href="index.html#series">赛事体系</a>
+          <a data-feature="help" href="help.html">帮助中心</a>
+        </div>
+        <div class="footer-col">
+          <h3>快速导航</h3>
+          <a href="index.html">网站主页</a>
+          <a data-feature="schedule" href="schedule.html">赛季赛程</a>
+          <a data-feature="teams" href="teams.html">参赛车队</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">车手报名</a>
+          <a href="about.html">关于我们</a>
+          <a href="privacy.html">隐私政策</a>
+          <a href="terms.html">用户协议</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a data-feature="seasons" href="seasons.html">赛季积分</a>
+          <a data-feature="associations" href="associations.html">赛会</a>
+          <a data-feature="driverTest" href="test.html">车手测试</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+          <a data-feature="bans" href="bans.html">封禁公示</a>
+        </div>
+        <div class="footer-col">
+          <h3>赛事体系</h3>
+          <a href="index.html#series">ACC 官方联赛</a>
+          <a href="index.html#series">LMU 耐力挑战</a>
+          <a href="index.html#series">F1 系列赛</a>
+          <a href="index.html#series">Everything 综合赛</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+        </div>
+        <div class="footer-col">
+          <h3>媒体</h3>
+          <a data-feature="news" href="news.html">新闻动态</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a href="showcase.html">实机演示</a>
+          <a data-feature="live" href="live.html">赛事直播</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+        </div>
+        <div class="footer-col">
+          <h3>联系与社交</h3>
+          <span class="footer-quiet">赛事咨询：QQ:3515138405</span>
+          <a href="https://space.bilibili.com/3632314183584402" target="_blank" rel="noopener">B 站官方账号</a>
+          <a href="index.html#contact">商务与赞助合作</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">报名咨询</a>
+          <a data-feature="help" href="help.html#contact">联系赛会</a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-links-label">友情链接</span>
+        <a href="https://acc.hh17.top/" target="_blank" rel="noopener">争锋小助手</a>
+      </div>
+      <div class="footer-bottom">
+        <span data-c="footer.bottom.copy">© 2026 WINNER · 保留所有权利</span>
+        <a class="footer-icp" data-icp href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" hidden></a>
+        <span class="footer-disclaimer">本网站为模拟赛车爱好者赛事平台，赛事内容不涉及真实道路驾驶。</span>
+      </div>
+    </footer>
+
+    <script src="auth.js?v=838317316"></script>
+    <script src="page-content-store.js?v=521898372"></script>
+    <script src="page-content.js?v=847775730"></script>
+    <script src="utils.js?v=125908213"></script>
+    <script src="theme.js?v=300060242"></script>
+    <script src="curve-loader.js?v=253747300"></script>
+    <script src="page-transition.js?v=687601082"></script>
+    <script src="registration-link.js?v=280371306"></script>
+    <script src="report-float.js?v=126472250"></script>
+    <script src="ban-guard.js?v=930459178"></script>
+    <script src="nav-dropdown.js?v=819544953"></script>
+    <script src="nav-auth.js?v=609365097"></script>
+    <script src="error-guard.js?v=25492885"></script>
+    <script src="smooth-nav.js?v=318450896" defer></script>      <script src="premium-ui.js?v=652847986" defer></script>
+      <script src="fullpush-skin.js?v=582642224" defer></script>
+    <script src="ratings-view.js?v=534001531" defer></script>
+      <script src="stage-guard.js?v=72230442"></script>
+      <script src="feature-guard.js?v=227088604"></script>
+    <script src="vendor/gsap.min.js?v=999972741"></script>
+    <script src="motion.js?v=307992252"></script>
+    <script src="ui-rules.js?v=811048003" defer></script>
+  <script src="error-collector.js?v=99269756" defer></script>
+      <script src="calm.js?v=275812598" defer></script>
+  <script src="table-scroll-hint.js?v=771967446" defer></script>
+  <script src="enterprise.js?v=682103605" defer></script>
+  <script defer src="haute.js?v=139600524"></script>
+  <script src="spa-router.js?v=486763048"></script>
+</body>
+</html>

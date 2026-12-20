@@ -1,0 +1,1491 @@
+<!doctype html>
+<html lang="zh-CN" class="theme-dark" id="fp-skin">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>广告位系统预览 · WINNER</title>
+    <meta name="description" content="WINNER 广告位系统 v1：首页 hero 轮播、首页中部细条、赛程页竖版、新闻正文底通栏、比赛页赞助商条五种槽位的可嵌入组件预览、数据形态与接入说明。">
+    <link rel="preload" href="vendor/fonts/smiley-sans-zzz.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-sans-var.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-cond-600.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="tz-tokens.css?v=300249014">
+    <link rel="stylesheet" href="ad-zone.css?v=303489752">
+    <style>
+      
+
+
+
+      :root {
+        color-scheme: dark;
+        --pv-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+        --pv-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, "Segoe UI", sans-serif;
+        --pv-gutter: 48px;
+        --pv-max: 1440px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        background-color: #08090b;
+        scroll-behavior: smooth;
+      }
+
+      body {
+        min-width: 320px;
+        margin: 0;
+        background-color: #08090b;
+        color: var(--tz-text, rgba(255, 255, 255, 0.94));
+        font-family: var(--pv-sans);
+        font-size: 15px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        background-image:
+          radial-gradient(900px 460px at 6% -10%, rgba(201, 164, 92, 0.1), transparent 62%),
+          linear-gradient(180deg, rgba(255, 255, 255, 0.015), transparent 26%);
+        pointer-events: none;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      [hidden] {
+        display: none;
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--tz-gold-hi, #e8c987);
+        outline-offset: 2px;
+      }
+
+      .wrap {
+        width: min(1240px, calc(100% - 96px));
+        margin: 0 auto;
+      }
+
+      .pv-main,
+      .pv-head,
+      .pv-toolbar,
+      .pv-doc,
+      .pv-foot {
+        position: relative;
+        z-index: 1;
+      }
+
+      
+
+      .pv-head {
+        padding: 56px 0 24px;
+        border-bottom: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+      }
+
+      .pv-kicker {
+        margin: 0;
+        color: var(--tz-gold, #c9a45c);
+        font-family: var(--pv-mono);
+        font-size: 11px;
+        letter-spacing: 0.18em;
+      }
+
+      .pv-head h1 {
+        margin: 8px 0;
+        font-size: clamp(26px, 3.2vw, 38px);
+        font-weight: 600;
+        line-height: 1.15;
+        letter-spacing: 0;
+      }
+
+      .pv-lead {
+        max-width: 64ch;
+        margin: 0;
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-size: 14px;
+        line-height: 1.75;
+      }
+
+      .pv-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 16px;
+        padding: 0;
+        list-style: none;
+      }
+
+      .pv-chip {
+        padding: 4px 8px;
+        border: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+        border-radius: var(--tz-r-xs, 2px);
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-family: var(--pv-mono);
+        font-size: 11px;
+        line-height: 1.4;
+      }
+
+      
+
+      .pv-toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 6;
+        border-bottom: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+        background-color: rgba(8, 9, 11, 0.94);
+        -webkit-backdrop-filter: blur(8px);
+        backdrop-filter: blur(8px);
+      }
+
+      .pv-toolbar-inner {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 0;
+      }
+
+      .pv-tool-label {
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-family: var(--pv-mono);
+        font-size: 10.5px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .seg {
+        display: inline-flex;
+        overflow: hidden;
+        border: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+        border-radius: var(--tz-r-xs, 2px);
+      }
+
+      .btn {
+        height: 32px;
+        padding: 0 12px;
+        border: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+        border-radius: var(--tz-r-xs, 2px);
+        background-color: transparent;
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-family: var(--pv-sans);
+        font-size: 12px;
+        line-height: 1;
+        white-space: nowrap;
+        cursor: pointer;
+        transition:
+          border-color 140ms var(--tz-ease, ease),
+          color 140ms var(--tz-ease, ease),
+          background-color 140ms var(--tz-ease, ease);
+      }
+
+      .btn:hover {
+        border-color: var(--tz-line-strong, rgba(255, 255, 255, 0.14));
+        color: var(--tz-text, rgba(255, 255, 255, 0.94));
+      }
+
+      .btn[aria-pressed="true"] {
+        border-color: var(--tz-line-gold-strong, rgba(201, 164, 92, 0.55));
+        background-color: var(--tz-gold-10, rgba(201, 164, 92, 0.1));
+        color: var(--tz-gold-hi, #e8c987);
+      }
+
+      .seg .btn {
+        border: 0;
+        border-radius: 0;
+      }
+
+      .seg .btn + .btn {
+        border-left: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+      }
+
+      .seg .btn[aria-pressed="true"] {
+        background-color: var(--tz-gold-10, rgba(201, 164, 92, 0.1));
+      }
+
+      .pv-status {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 16px;
+        margin-left: auto;
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-size: 11.5px;
+      }
+
+      .pv-status b {
+        color: var(--tz-gold-hi, #e8c987);
+        font-weight: 500;
+      }
+
+      
+
+      .pv-demo {
+        margin: 24px 0 40px;
+        overflow: hidden;
+        border: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+        border-radius: var(--tz-r-sm, 3px);
+        background-color: var(--tz-surface, #0e1117);
+      }
+
+      .pv-demo-head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px 24px;
+        padding: 16px 20px;
+        border-bottom: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+      }
+
+      .pv-demo-key {
+        margin: 0;
+        color: var(--tz-gold, #c9a45c);
+        font-family: var(--pv-mono);
+        font-size: 11px;
+        letter-spacing: 0.14em;
+      }
+
+      .pv-demo-head h2 {
+        margin: 6px 0 0;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 1.4;
+      }
+
+      .pv-demo-note {
+        margin: 4px 0 0;
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-size: 12px;
+      }
+
+      .pv-demo-stage {
+        padding: 0;
+        background-color: #0a0c10;
+      }
+
+      .pv-demo-meta {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1px;
+        margin: 0;
+        border-top: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+        background-color: var(--tz-line, rgba(255, 255, 255, 0.08));
+      }
+
+      .pv-demo-meta > div {
+        padding: 10px 16px;
+        background-color: var(--tz-surface, #0e1117);
+      }
+
+      .pv-demo-meta dt {
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-family: var(--pv-mono);
+        font-size: 10px;
+        letter-spacing: 0.12em;
+      }
+
+      .pv-demo-meta dd {
+        margin: 6px 0 0;
+        font-size: 12px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+      }
+
+      .pv-hidden-note {
+        margin: 0;
+        padding: 8px 12px;
+        border: 1px dashed var(--tz-line-gold, rgba(201, 164, 92, 0.28));
+        border-radius: var(--tz-r-xs, 2px);
+        color: var(--tz-gold-hi, #e8c987);
+        font-size: 11.5px;
+        line-height: 1.5;
+      }
+
+      
+
+      .mk {
+        padding: 16px var(--pv-gutter) 24px;
+        background-color: #08090b;
+      }
+
+      .mk-col {
+        width: min(var(--pv-max), 100%);
+        margin: 0 auto;
+      }
+
+      .mk-nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        height: 44px;
+        border-bottom: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+      }
+
+      .mk-logo {
+        display: block;
+        width: 72px;
+        height: 10px;
+        border-radius: 1px;
+        background-color: rgba(255, 255, 255, 0.5);
+      }
+
+      .mk-nav-links {
+        display: flex;
+        gap: 16px;
+      }
+
+      .mk-nav-links i {
+        display: block;
+        width: 40px;
+        height: 6px;
+        border-radius: 1px;
+        background-color: rgba(255, 255, 255, 0.16);
+      }
+
+      .mk-nav-cta {
+        display: block;
+        width: 56px;
+        height: 24px;
+        border: 1px solid var(--tz-line-gold, rgba(201, 164, 92, 0.28));
+        border-radius: 2px;
+      }
+
+      .mk-hero {
+        display: grid;
+        gap: 12px;
+        padding: 32px 0 24px;
+      }
+
+      .mk-eyebrow {
+        display: block;
+        color: var(--tz-gold, #c9a45c);
+        font-family: var(--pv-mono);
+        font-size: 10.5px;
+        letter-spacing: 0.18em;
+      }
+
+      .mk-h1 {
+        display: block;
+        max-width: 22ch;
+        margin: 0;
+        font-size: clamp(22px, 2.6vw, 34px);
+        font-weight: 600;
+        line-height: 1.18;
+        letter-spacing: 0;
+      }
+
+      .mk-h2 {
+        display: block;
+        margin: 8px 0 0;
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 1.3;
+      }
+
+      .mk-p {
+        max-width: 46em;
+        margin: 0;
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-size: 13px;
+        line-height: 1.7;
+      }
+
+      .mk-actions {
+        display: flex;
+        gap: 12px;
+        margin-top: 4px;
+      }
+
+      .mk-btn {
+        display: block;
+        width: 88px;
+        height: 32px;
+        border: 1px solid var(--tz-line-strong, rgba(255, 255, 255, 0.14));
+        border-radius: 2px;
+      }
+
+      .mk-btn-red {
+        border-color: rgba(200, 16, 46, 0.6);
+        background-color: rgba(200, 16, 46, 0.32);
+      }
+
+      .mk-sec {
+        padding: 24px 0 8px;
+      }
+
+      .mk-cards {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+        margin-top: 16px;
+      }
+
+      .mk-card {
+        padding: 16px;
+        border: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+        border-radius: 3px;
+        background-color: var(--tz-surface, #0e1117);
+      }
+
+      .mk-card b {
+        display: block;
+        font-size: 13px;
+        font-weight: 600;
+      }
+
+      .mk-card i {
+        display: block;
+        height: 6px;
+        margin-top: 10px;
+        border-radius: 1px;
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+
+      .mk-card i.short {
+        width: 62%;
+      }
+
+      .mk-rows {
+        margin-top: 12px;
+      }
+
+      .mk-row {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+      }
+
+      .mk-row time {
+        color: var(--tz-gold, #c9a45c);
+        font-family: var(--pv-mono);
+        font-size: 11px;
+      }
+
+      .mk-row span {
+        font-size: 13px;
+      }
+
+      .mk-row em {
+        margin-left: auto;
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-size: 11px;
+        font-style: normal;
+      }
+
+      .mk-2col {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 300px;
+        gap: 32px;
+        align-items: start;
+      }
+
+      .mk-rail {
+        display: grid;
+        gap: 12px;
+      }
+
+      .mk-rail-title {
+        margin: 0;
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-family: var(--pv-mono);
+        font-size: 10.5px;
+        letter-spacing: 0.14em;
+      }
+
+      .mk-rail-note {
+        margin: 0;
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-size: 11px;
+        line-height: 1.6;
+      }
+
+      .mk-article h1 {
+        margin: 8px 0 0;
+        font-size: clamp(20px, 2.4vw, 30px);
+        font-weight: 600;
+        line-height: 1.25;
+        letter-spacing: 0;
+      }
+
+      .mk-article p {
+        max-width: 46em;
+        margin: 12px 0 0;
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-size: 13px;
+        line-height: 1.75;
+      }
+
+      .mk-comments {
+        display: grid;
+        gap: 12px;
+        padding: 24px 0 8px;
+      }
+
+      .mk-comments i {
+        display: block;
+        height: 36px;
+        border: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+        border-radius: 3px;
+      }
+
+      .mk-race-head {
+        padding: 24px 0 16px;
+      }
+
+      .mk-race-head h1 {
+        margin: 8px 0 0;
+        font-size: clamp(22px, 2.8vw, 34px);
+        font-weight: 600;
+        line-height: 1.2;
+        letter-spacing: 0;
+      }
+
+      .mk-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 12px;
+      }
+
+      .mk-meta span {
+        padding: 4px 8px;
+        border: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+        border-radius: 2px;
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-size: 11px;
+        line-height: 1.4;
+      }
+
+      .mk-tabs {
+        display: flex;
+        gap: 24px;
+        margin-top: 24px;
+        border-bottom: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+      }
+
+      .mk-tabs span {
+        padding-bottom: 10px;
+        border-bottom: 1px solid transparent;
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-size: 12px;
+      }
+
+      .mk-tabs span.is-on {
+        border-color: var(--tz-gold, #c9a45c);
+        color: var(--tz-gold-hi, #e8c987);
+      }
+
+      
+
+      .pv-doc {
+        padding: 48px 0 24px;
+        border-top: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+      }
+
+      .pv-doc h2 {
+        margin: 0 0 8px;
+        font-size: 22px;
+        font-weight: 600;
+        line-height: 1.3;
+      }
+
+      .pv-doc h3 {
+        margin: 32px 0 12px;
+        font-size: 15px;
+        font-weight: 600;
+      }
+
+      .pv-doc p {
+        max-width: 74ch;
+        margin: 0 0 12px;
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-size: 13px;
+        line-height: 1.75;
+      }
+
+      .pv-doc code {
+        padding: 1px 4px;
+        border-radius: 2px;
+        background-color: rgba(255, 255, 255, 0.06);
+        color: var(--tz-gold-hi, #e8c987);
+        font-family: var(--pv-mono);
+        font-size: 12px;
+      }
+
+      pre {
+        margin: 12px 0;
+        padding: 16px;
+        overflow-x: auto;
+        border: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+        border-radius: var(--tz-r-sm, 3px);
+        background-color: #0a0c10;
+        color: rgba(255, 255, 255, 0.8);
+        font-family: var(--pv-mono);
+        font-size: 12px;
+        line-height: 1.7;
+        tab-size: 2;
+      }
+
+      pre code {
+        padding: 0;
+        background: none;
+        color: inherit;
+        font-size: 12px;
+      }
+
+      .pv-table-wrap {
+        overflow-x: auto;
+        border: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+        border-radius: var(--tz-r-sm, 3px);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 12px;
+        line-height: 1.6;
+      }
+
+      th,
+      td {
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+        text-align: left;
+        vertical-align: top;
+      }
+
+      th {
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-family: var(--pv-mono);
+        font-size: 10.5px;
+        font-weight: 500;
+        letter-spacing: 0.1em;
+        white-space: nowrap;
+      }
+
+      tbody tr:last-child td {
+        border-bottom: 0;
+      }
+
+      td code {
+        white-space: nowrap;
+      }
+
+      .pv-foot {
+        padding: 24px 0 48px;
+        border-top: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-size: 12px;
+      }
+
+      .pv-foot .wrap {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 8px 24px;
+      }
+
+      
+
+      .only-bar,
+      .only-spec {
+        display: none;
+      }
+
+      body.is-only {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+
+      body.is-only .pv-head,
+      body.is-only .pv-toolbar,
+      body.is-only .pv-doc,
+      body.is-only .pv-foot,
+      body.is-only .pv-demo:not(.is-target),
+      body.is-only .pv-demo:not(.is-target) * {
+        display: none;
+      }
+
+      body.is-only .only-bar {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px 12px;
+        padding: 12px var(--pv-gutter);
+        border-bottom: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+        background-color: #0a0c10;
+        font-size: 12px;
+      }
+
+      body.is-only .only-key {
+        padding: 4px 8px;
+        border: 1px solid var(--tz-line-gold, rgba(201, 164, 92, 0.28));
+        border-radius: 2px;
+        color: var(--tz-gold, #c9a45c);
+        font-family: var(--pv-mono);
+        font-size: 11px;
+        letter-spacing: 0.12em;
+      }
+
+      body.is-only .only-name {
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+      }
+
+      body.is-only .only-state {
+        color: var(--tz-gold-hi, #e8c987);
+        font-family: var(--pv-mono);
+        font-size: 11px;
+      }
+
+      body.is-only .only-measure {
+        margin-left: auto;
+        color: var(--tz-text, rgba(255, 255, 255, 0.94));
+        font-family: var(--pv-mono);
+        font-size: 11px;
+      }
+
+      body.is-only .pv-main {
+        flex: 1 1 auto;
+        width: 100%;
+        max-width: none;
+        margin: 0;
+      }
+
+      body.is-only .pv-demo.is-target {
+        margin: 0;
+        border: 0;
+        border-radius: 0;
+        background-color: transparent;
+      }
+
+      body.is-only .pv-demo.is-target .pv-demo-head,
+      body.is-only .pv-demo.is-target .pv-demo-meta {
+        display: none;
+      }
+
+      body.is-only .pv-demo.is-target .pv-demo-stage {
+        background-color: transparent;
+      }
+
+      body.is-only .pv-demo.is-target .mk {
+        padding: 24px var(--pv-gutter) 40px;
+      }
+
+      body.is-only .only-spec {
+        display: block;
+        padding: 12px var(--pv-gutter);
+        border-top: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+        background-color: #0a0c10;
+        color: var(--tz-text-2, rgba(255, 255, 255, 0.66));
+        font-family: var(--pv-mono);
+        font-size: 11px;
+        line-height: 1.6;
+      }
+
+      
+
+      @media (max-width: 1100px) {
+        .mk-2col {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+
+      @media (max-width: 980px) {
+        :root {
+          --pv-gutter: 24px;
+        }
+
+        .wrap {
+          width: calc(100% - 48px);
+        }
+
+        .pv-demo-meta {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .mk-cards {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .wrap {
+          width: calc(100% - 32px);
+        }
+
+        .pv-head {
+          padding: 32px 0 20px;
+        }
+
+        .pv-toolbar-inner {
+          gap: 8px;
+        }
+
+        .pv-status {
+          margin-left: 0;
+        }
+
+        .mk-cards {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .pv-demo-head {
+          padding: 12px 16px;
+        }
+
+        .pv-demo-meta > div {
+          padding: 8px 12px;
+        }
+
+        .mk-nav-links {
+          display: none;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        .btn {
+          transition: none;
+        }
+      }
+    </style>
+      <link rel="stylesheet" href="radius-restore.css?v=890933955">
+    <link rel="stylesheet" href="ux-fix.css?v=726510904">
+    <link rel="stylesheet" href="calm.css?v=900190989">
+
+    <link rel="stylesheet" href="nav-visibility.css?v=687570604">
+
+    <link rel="stylesheet" href="polish-subtle.css?v=677845699">
+
+    <link rel="stylesheet" href="richness.css?v=526992070">
+    <link rel="stylesheet" href="typography.css?v=735372700">
+  <link rel="stylesheet" href="enterprise.css?v=537104347">
+  </head>
+  <body>
+    <div class="only-bar">
+      <span class="only-key" data-only-key>home-hero</span>
+      <span class="only-name" data-only-name>首页 hero 下方 · 通栏轮播</span>
+      <span class="only-state" data-only-state>—</span>
+      <span class="only-measure" data-only-measure>—</span>
+    </div>
+
+    <header class="pv-head">
+      <div class="wrap">
+        <p class="pv-kicker">WINNER · AD SYSTEM v1</p>
+        <h1>广告位系统 · 五槽位预览</h1>
+        <p class="pv-lead">
+          给后期赞助商预留的成套广告位：首页 hero 轮播、首页中部细条、赛程/赛季页竖版、
+          新闻正文底部通栏、比赛页赞助商滚动条。全部由
+          <code>data-ad-zone="&lt;key&gt;"</code> 自动渲染——无数据不占位、加载有固定高度占位、
+          曝光与点击自带埋点（接口未实现时降级 localStorage 计数）。
+        </p>
+        <ul class="pv-chips">
+          <li class="pv-chip">5 个槽位</li>
+          <li class="pv-chip">0 处 !important</li>
+          <li class="pv-chip">3px 圆角 / 发丝线</li>
+          <li class="pv-chip">文案对比度 ≥ 4.5:1</li>
+          <li class="pv-chip">8s 轮播 · 悬停暂停</li>
+          <li class="pv-chip">关闭 7 天</li>
+        </ul>
+      </div>
+    </header>
+
+    <div class="pv-toolbar">
+      <div class="wrap pv-toolbar-inner">
+        <span class="pv-tool-label">数据源</span>
+        <div class="seg" role="group" aria-label="数据源">
+          <button class="btn" type="button" data-source="override" aria-pressed="true">示例覆盖</button>
+          <button class="btn" type="button" data-source="sponsors" aria-pressed="false">真实赞助商</button>
+          <button class="btn" type="button" data-source="api" aria-pressed="false">广告接口</button>
+          <button class="btn" type="button" data-source="none" aria-pressed="false">空态</button>
+        </div>
+        <span class="pv-tool-label">批量</span>
+        <div class="seg" role="group" aria-label="批量状态">
+          <button class="btn" type="button" data-bulk="ready">全部有数据</button>
+          <button class="btn" type="button" data-bulk="empty">全部无数据</button>
+        </div>
+        <span class="pv-tool-label">维护</span>
+        <div class="seg" role="group" aria-label="维护">
+          <button class="btn" type="button" data-reset="closed">重置关闭</button>
+          <button class="btn" type="button" data-reset="stats">重置计数</button>
+          <button class="btn" type="button" data-reset="seed">恢复示例数据</button>
+        </div>
+        <div class="pv-status">
+          <span data-status-api>埋点接口：未探测</span>
+          <span>已渲染槽位 <b data-status-slots>0/5</b></span>
+          <span>曝光 / 点击 <b data-status-stats>0 / 0</b></span>
+        </div>
+      </div>
+    </div>
+
+    <main class="pv-main wrap" id="demos"></main>
+
+    <section class="pv-doc wrap">
+      <h2>数据形态与接入</h2>
+      <p>
+        广告数据先取 <code>GET /api/pages</code> 的 <code>sponsors[]</code>（现有字段，不改后端），
+        再用 <code>localStorage["winner.ads.v1"]</code> 覆盖。后端接入后，把
+        <code>TZCC_ADS_CONFIG.source</code> 设为 <code>"api"</code> 即改读
+        <code>GET /api/ads</code>，失败自动回落 sponsors。
+      </p>
+
+      <h3>1. 覆盖数据 / 后端返回的统一形态（creative）</h3>
+      <pre><code>{
+  "version": 1,
+  "slots": {
+    "home-hero": [
+      {
+        "id": "acc-2026",                      // 唯一 id，用于曝光去重与点击统计
+        "brand": "ACC",                        // 品牌名（必填）
+        "title": "Assetto Corsa Competizione", // 主文案（缺省 = brand）
+        "sub": "2026 全赛季官方指定模拟平台",   // 副文案
+        "cta": "了解平台",                     // 按钮文案（缺省「了解详情」）
+        "url": "about.html#partners",          // 落地页（必填，http(s) 或站内相对路径）
+        "logo": "assets/img/ACC.640.webp",     // 品牌标（浅底方块，object-fit: contain）
+        "image": "",                           // 创意图：仅 sidebar 使用（300×250 / 160×600）
+        "imageAlt": "",                        // 创意图 alt（默认「品牌名 广告」）
+        "bgColor": "#ffffff",                  // logo 方块底色（默认 #fff）
+        "size": "300x250",                     // 仅 sidebar 读取：300x250 | 160x600
+        "weight": 0,                           // 排序权重（降序）
+        "startAt": "2026-01-01T00:00:00+08:00",// 排期开始（可选）
+        "endAt": "2026-12-31T23:59:59+08:00"   // 排期结束（可选）
+      }
+    ]
+  }
+}</code></pre>
+
+      <h3>2. 现有 sponsors 字段映射（零后端改动）</h3>
+      <div class="pv-table-wrap">
+        <table>
+          <thead>
+            <tr><th>sponsors 字段</th><th>creative 字段</th><th>说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>name</code></td><td><code>brand</code> / <code>title</code></td><td>品牌名；title 缺省时等同 brand</td></tr>
+            <tr><td><code>sub</code></td><td><code>sub</code></td><td>副文案</td></tr>
+            <tr><td><code>logo</code></td><td><code>logo</code></td><td>品牌标，浅色方块内等比缩放</td></tr>
+            <tr><td><code>url</code></td><td><code>url</code></td><td>为空时回落 <code>about.html#partners</code></td></tr>
+            <tr><td><code>bgColor</code></td><td><code>bgColor</code></td><td>logo 方块底色</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>3. 待后端接入的接口形态（当前 404，已降级）</h3>
+      <pre><code>GET  /api/ads?slots=home-hero,home-mid,sidebar,article-bottom,race-header
+  → 200 { "slots": { "home-hero": [creative, …] }, "updatedAt": "2026-11-05T12:00:00+08:00", "ttl": 300 }
+
+POST /api/ads/impression
+POST /api/ads/click
+  body: { "type": "impression|click", "slot": "home-hero", "adId": "acc-2026",
+          "ts": 1762345678901, "path": "/news.html", "viewport": 1440 }
+  → 202 { "ok": true }</code></pre>
+      <p>
+        上面三个端点现在都是 <b>404</b>：组件只在首次埋点请求时探测一次，失败后本次会话不再重试，
+        自动把曝光/点击记到 <code>localStorage["winner.ads.stats.v1"]</code>，
+        并在 <code>&lt;html&gt;</code> 上写 <code>data-ads-api="missing"</code> 供联调确认。
+        关闭状态存在 <code>winner.ads.closed.v1</code>（7 天 TTL，过期自动清理）。
+      </p>
+
+      <h3>4. 接入步骤（每个页面 3 行）</h3>
+      <pre><code>&lt;link rel="stylesheet" href="ad-zone.css?v8"&gt;                     &lt;!-- head 里，排在 tz-tokens.css 之后 --&gt;
+&lt;div data-ad-zone="home-hero"&gt;&lt;/div&gt;                             &lt;!-- 放在目标位置的容器内 --&gt;
+&lt;script src="ad-zone.js?v6" defer&gt;&lt;/script&gt;                      &lt;!-- body 末尾 --&gt;</code></pre>
+
+      <h3>5. 槽位一览</h3>
+      <div class="pv-table-wrap">
+        <table>
+          <thead>
+            <tr><th>槽位 key</th><th>位置</th><th>尺寸</th><th>行为</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>home-hero</code></td><td>首页 hero 下方</td><td>内容列全宽 · 高 clamp(90, 7.5vw, 120)，≤640 → 84</td><td>≤3 张轮播 · 8s 自动 · 悬停/聚焦暂停 · ≤640 单张</td></tr>
+            <tr><td><code>home-mid</code></td><td>首页中部区块之间</td><td>通栏 · 高 64，≤640 → 60</td><td>单条</td></tr>
+            <tr><td><code>sidebar</code></td><td>赛程/赛季页右侧</td><td>300×250（160×600 变体）</td><td>≤1100 隐藏 · 支持创意图</td></tr>
+            <tr><td><code>article-bottom</code></td><td>新闻详情正文底部</td><td>通栏 · 高 90</td><td>金色发丝线 + 广告角标</td></tr>
+            <tr><td><code>race-header</code></td><td>比赛详情标题下方</td><td>通栏 · 高 56</td><td>多 logo 无限滚动 · 悬停暂停 · reduced-motion 静止可横滑</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        详细接入位置（哪一页插哪一行）、事件与验收清单见
+        <a href="ADS.md">ADS.md</a>；组件源码 <a href="ad-zone.js?v6">ad-zone.js</a> /
+        <a href="ad-zone.css?v8">ad-zone.css</a>。
+      </p>
+    </section>
+
+    <footer class="pv-foot">
+      <div class="wrap">
+        <span>WINNER 广告位系统 v1 · ad-zone.js / ad-zone.css / ad-preview.html</span>
+        <span>数据：/api/pages.sponsors + winner.ads.v1 · 埋点：/api/ads/*（404 时 localStorage）</span>
+      </div>
+    </footer>
+
+    <div class="only-spec" aria-hidden="true">
+      规格：内容列全宽 · 悬停/聚焦暂停 · 关闭 7 天 · 无数据不占位 · 曝光/点击埋点（本地降级）
+    </div>
+
+    <script>
+      
+
+      (function () {
+        var KEY = "winner.ads.v1";
+        var SEED = {
+          __seed: "ad-preview-v1",
+          version: 1,
+          updatedAt: "2026-11-05",
+          slots: {
+            "home-hero": [
+              {
+                id: "acc-2026",
+                brand: "ACC",
+                title: "Assetto Corsa Competizione",
+                sub: "2026 全赛季官方指定模拟平台",
+                cta: "了解平台",
+                url: "about.html#partners",
+                logo: "assets/img/ASSETTO%20CORSA%20COMPETIZIONE.640.webp",
+                bgColor: "#ffffff"
+              },
+              {
+                id: "juepaint-2026",
+                brand: "绝PAINT",
+                title: "2026 赛季官方涂装合作",
+                sub: "车身涂装 · 赛事视觉 · 车队定制",
+                cta: "查看合作",
+                url: "about.html#partners",
+                logo: "/api/files/sp-mw1xbonz-d952c0",
+                bgColor: "#ffffff"
+              },
+              {
+                id: "itv-live",
+                brand: "Inspiration_TV",
+                title: "每场正赛 · 全程直播",
+                sub: "B 站官方赛事直播合作频道",
+                cta: "前往直播间",
+                url: "https://space.bilibili.com/3632314183584402",
+                logo: "/api/files/sp-mw1wvjea-dc9d94",
+                bgColor: "#ffffff"
+              }
+            ],
+            "home-mid": [
+              {
+                id: "mid-itv",
+                brand: "Inspiration_TV",
+                title: "B 站直播合作 · 每场正赛全程直播",
+                sub: "直播时间以赛程页公告为准",
+                cta: "查看赛程",
+                url: "schedule.html",
+                logo: "/api/files/sp-mw1wvjea-dc9d94",
+                bgColor: "#ffffff"
+              }
+            ],
+            "sidebar": [
+              {
+                id: "house-gt",
+                brand: "WINNER",
+                title: "WINNER GT 锦标赛 · 报名进行中",
+                sub: "席位有限 · 详见赛事报名页",
+                cta: "立即报名",
+                url: "championship.html",
+                image: "assets/img/TZCC3.640.webp",
+                imageAlt: "WINNER GT 锦标赛赛事主视觉",
+                size: "300x250"
+              }
+            ],
+            "article-bottom": [
+              {
+                id: "bottom-acc",
+                brand: "ACC",
+                title: "官方指定模拟平台 · Assetto Corsa Competizione",
+                sub: "全赛季赛事统一使用 · 公平竞技",
+                cta: "了解平台",
+                url: "about.html#partners",
+                logo: "assets/img/ASSETTO%20CORSA%20COMPETIZIONE.640.webp",
+                bgColor: "#ffffff"
+              }
+            ],
+            "race-header": [
+              { id: "rh-acc", brand: "ACC", title: "ACC", url: "about.html#partners", logo: "assets/img/ASSETTO%20CORSA%20COMPETIZIONE.640.webp", bgColor: "#ffffff" },
+              { id: "rh-jue", brand: "绝PAINT", title: "绝PAINT", url: "about.html#partners", logo: "/api/files/sp-mw1xbonz-d952c0", bgColor: "#ffffff" },
+              { id: "rh-itv", brand: "Inspiration_TV", title: "Inspiration_TV", url: "https://space.bilibili.com/3632314183584402", logo: "/api/files/sp-mw1wvjea-dc9d94", bgColor: "#ffffff" },
+              { id: "rh-gold", brand: "GOLDEN GEAR", title: "GOLDEN GEAR", url: "about.html#partners", bgColor: "#191307" }
+            ]
+          }
+        };
+        try {
+          var current = JSON.parse(window.localStorage.getItem(KEY) || "null");
+          if (!current || current.__seed === "ad-preview-v1") {
+            window.localStorage.setItem(KEY, JSON.stringify(SEED));
+          }
+        } catch (err) {
+          try { window.localStorage.setItem(KEY, JSON.stringify(SEED)); } catch (err2) {}
+        }
+        window.__ADS_SEED__ = SEED;
+        window.TZCC_ADS_CONFIG = {
+          source: "override",
+          telemetry: true,
+          closable: true,
+          closeTtlDays: 7,
+          rotateMs: 8000
+        };
+      })();
+    </script>
+    <script src="ad-zone.js?v=534433678"></script>
+    <script>
+      (function () {
+        "use strict";
+
+        var SLOT_META = {
+          "home-hero": {
+            name: "首页 hero 下方 · 通栏轮播",
+            note: "3 张 · 8s 自动 · 悬停/聚焦暂停 · 键盘 ←/→ · ≤640 单张",
+            spec: "内容列全宽 · 高 clamp(90, 7.5vw, 120) · ≤640 → 84"
+          },
+          "home-mid": {
+            name: "首页中部区块之间 · 通栏细条",
+            note: "单条 · 高 64（≤640 → 60）· 无数据不占位",
+            spec: "通栏 · 高 60–72"
+          },
+          "sidebar": {
+            name: "赛程 / 赛季页右侧 · 竖版",
+            note: "300×250（支持 160×600 变体）· ≤1100 由组件自身隐藏",
+            spec: "300×250 / 160×600 · 桌面显示"
+          },
+          "article-bottom": {
+            name: "新闻详情正文底部 · 通栏",
+            note: "金色发丝线 + 广告角标 · 高 90",
+            spec: "通栏 · 高 90"
+          },
+          "race-header": {
+            name: "比赛详情页标题下方 · 赞助商条",
+            note: "多 logo 无限滚动 · 悬停暂停 · reduced-motion 静止可横滑",
+            spec: "通栏 · 高 56"
+          }
+        };
+
+        var SLOT_ORDER = ["home-hero", "home-mid", "sidebar", "article-bottom", "race-header"];
+        var params = new URLSearchParams(window.location.search);
+        var only = params.get("only");
+        var source = "override";
+
+        function each(list, fn) {
+          Array.prototype.forEach.call(list || [], fn);
+        }
+
+        function mockHtml(key) {
+          var anchor = '<div data-slot-anchor></div>';
+          if (key === "home-hero") {
+            return '<div class="mk-col">' +
+              '<div class="mk-nav" aria-hidden="true"><span class="mk-logo"></span>' +
+              '<span class="mk-nav-links"><i></i><i></i><i></i><i></i></span>' +
+              '<span class="mk-nav-cta"></span></div>' +
+              '<div class="mk-hero" aria-hidden="true">' +
+              '<span class="mk-eyebrow">WINNER · 2026 赛季</span>' +
+              '<span class="mk-h1">把每一场比赛，办成值得准备的赛事。</span>' +
+              '<p class="mk-p">赛事组织方：赛程、报名、成绩与判罚统一在官网发布。</p>' +
+              '<span class="mk-actions"><i class="mk-btn mk-btn-red"></i><i class="mk-btn"></i></span>' +
+              '</div>' + anchor +
+              '<div class="mk-sec" aria-hidden="true"><span class="mk-eyebrow">SERIES</span>' +
+              '<span class="mk-h2">赛事体系</span>' +
+              '<div class="mk-cards">' +
+              '<div class="mk-card"><b>GT 锦标</b><i></i><i class="short"></i></div>' +
+              '<div class="mk-card"><b>耐力挑战</b><i></i><i class="short"></i></div>' +
+              '<div class="mk-card"><b>新秀训练营</b><i></i><i class="short"></i></div>' +
+              '</div></div></div>';
+          }
+          if (key === "home-mid") {
+            return '<div class="mk-col">' +
+              '<div class="mk-sec" aria-hidden="true"><span class="mk-eyebrow">SERIES</span>' +
+              '<span class="mk-h2">赛事体系</span>' +
+              '<div class="mk-cards">' +
+              '<div class="mk-card"><b>GT 锦标</b><i></i><i class="short"></i></div>' +
+              '<div class="mk-card"><b>耐力挑战</b><i></i><i class="short"></i></div>' +
+              '<div class="mk-card"><b>新秀训练营</b><i></i><i class="short"></i></div>' +
+              '</div></div>' + anchor +
+              '<div class="mk-sec" aria-hidden="true"><span class="mk-eyebrow">CALENDAR</span>' +
+              '<span class="mk-h2">近期赛程</span>' +
+              '<div class="mk-rows">' +
+              '<div class="mk-row"><time>10.30</time><span>华金谷一小时冲刺赛</span><em>报名开放</em></div>' +
+              '<div class="mk-row"><time>11.13</time><span>蒙扎 GT3 耐力赛</span><em>待开放</em></div>' +
+              '</div></div></div>';
+          }
+          if (key === "sidebar") {
+            return '<div class="mk-col">' +
+              '<div class="mk-sec" aria-hidden="true"><span class="mk-eyebrow">2026 SEASON</span>' +
+              '<span class="mk-h1">赛程与赛季</span></div>' +
+              '<div class="mk-2col">' +
+              '<div class="mk-main" aria-hidden="true"><div class="mk-rows">' +
+              '<div class="mk-row"><time>R06</time><span>华金谷 · 1H Sprint</span><em>10-30</em></div>' +
+              '<div class="mk-row"><time>R07</time><span>蒙扎 · GT3 耐力赛</span><em>11-13</em></div>' +
+              '<div class="mk-row"><time>R08</time><span>银石 · 冲刺赛</span><em>11-27</em></div>' +
+              '<div class="mk-row"><time>R09</time><span>斯帕 · 6H 耐力</span><em>12-11</em></div>' +
+              '</div></div>' +
+              '<aside class="mk-rail"><p class="mk-rail-title" aria-hidden="true">赛程信息</p>' +
+              anchor +
+              '<p class="mk-rail-note" aria-hidden="true">桌面端右侧信息栏；≤1100 由广告组件自身隐藏。</p>' +
+              '</aside></div></div>';
+          }
+          if (key === "article-bottom") {
+            return '<div class="mk-col">' +
+              '<div class="mk-article" aria-hidden="true">' +
+              '<span class="mk-eyebrow">赛事公告 · 2026-10-30</span>' +
+              '<h1>华金谷一小时冲刺赛报名开放</h1>' +
+              '<p>2026 赛季第 6 站将在华金谷赛道举行，本站采用 GT3 组别一小时冲刺赛制，报名通道现已开放。</p>' +
+              '<p>车手可在赛程页查看完整安排；报名截止后统一发布分组与发车顺序。</p>' +
+              '</div>' + anchor +
+              '<div class="mk-comments" aria-hidden="true"><span class="mk-h2">评论</span><i></i><i></i></div>' +
+              '</div>';
+          }
+          return '<div class="mk-col">' +
+            '<div class="mk-race-head" aria-hidden="true"><span class="mk-eyebrow">ROUND 06 · WATKINS GLEN</span>' +
+            '<h1>华金谷一小时冲刺赛</h1>' +
+            '<div class="mk-meta"><span>GT3</span><span>1H Sprint</span><span>2026-10-30</span></div></div>' +
+            anchor +
+            '<div class="mk-tabs" aria-hidden="true"><span class="is-on">赛况</span><span>报名</span>' +
+            '<span>成绩</span><span>判罚</span></div></div>';
+        }
+
+        function buildDemo(key) {
+          var meta = SLOT_META[key];
+          var article = document.createElement("article");
+          article.className = "pv-demo" + (only === key ? " is-target" : "");
+          article.setAttribute("data-demo", key);
+          article.innerHTML =
+            '<header class="pv-demo-head">' +
+            '<div><p class="pv-demo-key">' + key + "</p>" +
+            "<h2>" + meta.name + "</h2>" +
+            '<p class="pv-demo-note">' + meta.note + "</p></div>" +
+            '<div class="seg" role="group" aria-label="槽位状态">' +
+            '<button class="btn" type="button" data-state="ready" aria-pressed="true">有数据</button>' +
+            '<button class="btn" type="button" data-state="empty" aria-pressed="false">无数据</button>' +
+            '<button class="btn" type="button" data-state="loading" aria-pressed="false">占位</button>' +
+            "</div></header>" +
+            '<div class="pv-demo-stage"><div class="mk">' + mockHtml(key) + "</div></div>" +
+            '<dl class="pv-demo-meta">' +
+            '<div><dt>实测尺寸</dt><dd data-m="size">—</dd></div>' +
+            '<div><dt>DOM 状态</dt><dd data-m="state">—</dd></div>' +
+            '<div><dt>曝光 / 点击</dt><dd data-m="stats">0 / 0</dd></div>' +
+            '<div><dt>规格</dt><dd>' + meta.spec + "</dd></div>" +
+            "</dl>";
+
+          var stage = article.querySelector(".pv-demo-stage .mk");
+          var host = document.createElement("div");
+          host.setAttribute("data-ad-zone", key);
+          var anchor = stage.querySelector("[data-slot-anchor]");
+          if (anchor) anchor.parentNode.replaceChild(host, anchor);
+
+          each(article.querySelectorAll("[data-state]"), function (btn) {
+            btn.addEventListener("click", function () {
+              var state = btn.getAttribute("data-state");
+              if (state === "ready" && source === "none") setSource("override");
+              if (state === "empty") host.setAttribute("data-ad-empty", "1");
+              else host.removeAttribute("data-ad-empty");
+              if (state === "loading") window.TZAdZone.loading(article);
+              else window.TZAdZone.render(article);
+              each(article.querySelectorAll("[data-state]"), function (other) {
+                other.setAttribute("aria-pressed", other === btn ? "true" : "false");
+              });
+              window.setTimeout(updateAll, 30);
+            });
+          });
+          return article;
+        }
+
+        function setSource(name) {
+          source = name;
+          each(document.querySelectorAll("[data-source]"), function (btn) {
+            btn.setAttribute("aria-pressed", btn.getAttribute("data-source") === name ? "true" : "false");
+          });
+          window.TZAdZone.source(name);
+          window.setTimeout(updateAll, 30);
+        }
+
+        function stateLabel(state) {
+          return {
+            ready: "已渲染",
+            empty: "无数据 → 隐藏",
+            closed: "已关闭（7 天）",
+            loading: "加载占位",
+            unknown: "未知槽位"
+          }[state] || (state || "—");
+        }
+
+        function updateDemo(key) {
+          var article = document.querySelector('[data-demo="' + key + '"]');
+          if (!article) return;
+          var host = article.querySelector("[data-ad-zone]");
+          var section = host ? host.querySelector(".tz-ad") : null;
+          var state = host ? host.getAttribute("data-ad-state") : "unknown";
+          var measureNode = section || host;
+          var rect = measureNode ? measureNode.getBoundingClientRect() : null;
+          var width = rect ? Math.round(rect.width) : 0;
+          var height = rect ? Math.round(rect.height) : 0;
+          var hasBox = height > 0;
+          var stats = (window.TZAdZone.stats() || {})[key] || { impressions: 0, clicks: 0 };
+          var sizeEl = article.querySelector('[data-m="size"]');
+          var stateEl = article.querySelector('[data-m="state"]');
+          var statsEl = article.querySelector('[data-m="stats"]');
+          if (sizeEl) {
+            sizeEl.textContent = hasBox
+              ? width + " × " + height + " px"
+              : "0 × 0（不占位）";
+          }
+          if (stateEl) stateEl.textContent = stateLabel(state);
+          if (statsEl) {
+            statsEl.textContent = (stats.impressions || 0) + " / " + (stats.clicks || 0);
+          }
+        }
+
+        function updateStatus() {
+          var api = document.documentElement.getAttribute("data-ads-api") || "unknown";
+          var apiEl = document.querySelector("[data-status-api]");
+          if (apiEl) {
+            apiEl.textContent = api === "missing"
+              ? "埋点接口：404 → 已降级 localStorage"
+              : api === "ok"
+                ? "埋点接口：在线（服务端计数）"
+                : "埋点接口：未探测（首屏曝光后自动检测）";
+          }
+          var rendered = 0;
+          each(document.querySelectorAll(".pv-demo [data-ad-zone]"), function (host) {
+            if (host.getAttribute("data-ad-state") === "ready") rendered += 1;
+          });
+          var slotsEl = document.querySelector("[data-status-slots]");
+          if (slotsEl) slotsEl.textContent = rendered + "/" + window.TZAdZone.slots.length;
+
+          var stats = window.TZAdZone.stats() || {};
+          var impressions = 0;
+          var clicks = 0;
+          Object.keys(stats).forEach(function (key) {
+            impressions += Number(stats[key].impressions) || 0;
+            clicks += Number(stats[key].clicks) || 0;
+          });
+          var totalEl = document.querySelector("[data-status-stats]");
+          if (totalEl) totalEl.textContent = impressions + " / " + clicks;
+        }
+
+        function updateOnly() {
+          if (!only) return;
+          var article = document.querySelector('[data-demo="' + only + '"]');
+          if (!article) return;
+          var host = article.querySelector("[data-ad-zone]");
+          var section = host ? host.querySelector(".tz-ad") : null;
+          var measureNode = section || host;
+          var rect = measureNode ? measureNode.getBoundingClientRect() : null;
+          var visible = !!rect && rect.height > 0;
+          var measure = visible
+            ? Math.round(rect.width) + " × " + Math.round(rect.height) + " px"
+            : "0 × 0 px（不占位）";
+          var measureEl = document.querySelector("[data-only-measure]");
+          var stateEl = document.querySelector("[data-only-state]");
+          var keyEl = document.querySelector("[data-only-key]");
+          var nameEl = document.querySelector("[data-only-name]");
+          var state = host ? host.getAttribute("data-ad-state") : "";
+          if (measureEl) measureEl.textContent = measure;
+          if (stateEl) {
+            stateEl.textContent = visible
+              ? stateLabel(state)
+              : state === "ready"
+                ? "已隐藏（组件 display:none）"
+                : stateLabel(state);
+          }
+          if (keyEl) keyEl.textContent = only;
+          if (nameEl) nameEl.textContent = SLOT_META[only] ? SLOT_META[only].name : "";
+        }
+
+        function updateAll() {
+          SLOT_ORDER.forEach(updateDemo);
+          updateStatus();
+          updateOnly();
+        }
+
+        function init() {
+          var root = document.getElementById("demos");
+          SLOT_ORDER.forEach(function (key) {
+            root.appendChild(buildDemo(key));
+          });
+
+          each(document.querySelectorAll("[data-source]"), function (btn) {
+            btn.addEventListener("click", function () {
+              setSource(btn.getAttribute("data-source"));
+            });
+          });
+          each(document.querySelectorAll("[data-bulk]"), function (btn) {
+            btn.addEventListener("click", function () {
+              var empty = btn.getAttribute("data-bulk") === "empty";
+              each(document.querySelectorAll("[data-ad-zone]"), function (host) {
+                if (empty) host.setAttribute("data-ad-empty", "1");
+                else host.removeAttribute("data-ad-empty");
+              });
+              window.TZAdZone.refresh();
+              window.setTimeout(updateAll, 30);
+            });
+          });
+          each(document.querySelectorAll("[data-reset]"), function (btn) {
+            btn.addEventListener("click", function () {
+              var kind = btn.getAttribute("data-reset");
+              if (kind === "closed") window.TZAdZone.resetClosed();
+              else if (kind === "stats") window.TZAdZone.resetStats();
+              else if (kind === "seed") {
+                try {
+                  window.localStorage.setItem("winner.ads.v1", JSON.stringify(window.__ADS_SEED__));
+                } catch (err) {}
+                window.TZAdZone.resetClosed();
+                window.TZAdZone.source(source);
+              }
+              window.setTimeout(updateAll, 30);
+            });
+          });
+
+          if (only) {
+            document.body.classList.add("is-only");
+            document.title = "广告位预览 · " + only + " · WINNER";
+            var meta = SLOT_META[only];
+            var spec = document.querySelector(".only-spec");
+            if (spec && meta) {
+              spec.textContent = only + " · " + meta.spec + " · " + meta.note +
+                " · 无数据不占位 · 曝光/点击埋点（本地降级）";
+            }
+          }
+
+          window.TZAdZone.render(document);
+          window.setTimeout(updateAll, 60);
+
+          ["tzcc:ads-rendered", "tzcc:ads-empty", "tzcc:ads-closed", "tzcc:ads-loading",
+            "tzcc:ads-telemetry", "tzcc:ads-api", "tzcc:ads-stats-reset"].forEach(function (name) {
+            window.addEventListener(name, function () {
+              window.requestAnimationFrame(updateAll);
+            });
+          });
+          window.addEventListener("resize", updateAll);
+          window.setInterval(updateAll, 2000);
+        }
+
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", init);
+        } else {
+          init();
+        }
+      })();
+    </script>
+    <script src="error-collector.js?v=99269756" defer></script>
+      <script src="calm.js?v=275812598" defer></script>
+  <script src="enterprise.js?v=682103605" defer></script>
+  </body>
+</html>

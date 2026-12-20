@@ -1,0 +1,375 @@
+
+
+
+
+
+
+
+
+html body .section .sponsor-card.sponsor-cta {
+  --c-surface-cta: #201c17;
+  background-color: #201c17 !important;
+  background-image: radial-gradient(120% 100% at 50% 0%, rgba(200, 16, 46, 0.08), transparent 62%) !important;
+  border-color: rgba(201, 164, 92, 0.34) !important;
+}
+
+
+html body .section .sponsor-card .sponsor-logo {
+  filter: none !important;
+  opacity: 1;
+  transition: filter var(--tz-dur) var(--tz-ease), opacity var(--tz-dur) var(--tz-ease);
+}
+
+html body .section .sponsor-card:hover .sponsor-logo {
+  filter: brightness(1.08) !important;
+}
+
+
+
+
+html .hero.home-hero .px-hero-grid {
+  opacity: 0.24 !important;
+}
+
+html .hero .px-hero-glow {
+  opacity: 0.55 !important;
+}
+
+
+html body .hero.home-hero .hero-overlay::before {
+  display: none !important;
+}
+
+
+html body .hero.home-hero .hero-content::before {
+  display: none !important;
+}
+
+
+
+html.theme-dark body .hero::after,
+html.theme-dark body .home-hero::after {
+  display: none !important;
+  content: none !important;
+  background: none !important;
+}
+
+
+
+
+html body .site-header {
+  background-color: rgba(10, 13, 19, 0.72) !important;
+}
+
+html body .site-header.scrolled,
+html body .site-header.is-scrolled {
+  background-color: rgba(10, 13, 19, 0.86) !important;
+}
+
+
+
+
+html body .feature-card:hover,
+html body .team-card:hover,
+html body .season-card:hover,
+html body .gallery-card:hover,
+html body .sponsor-card:hover {
+  translate: 0 -4px;
+  transition: translate 0.28s var(--tz-ease),
+    box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+
+
+
+html body .eyebrow::after {
+  content: none !important;
+}
+
+html body .hero.home-hero .eyebrow::after {
+  content: "" !important;
+}
+
+
+
+
+html body .countdown::before {
+  border-radius: var(--tz-r-lg, 20px) 0 0 var(--tz-r-lg, 20px) !important;
+}
+
+
+
+
+html body #schedule-preview-list {
+  margin-top: var(--tz-s4) !important;
+}
+
+html body article h3 {
+  margin-bottom: var(--tz-s3) !important;
+}
+
+
+
+
+html body .site-footer .footer-brand::before {
+  display: none !important;
+}
+
+html body .site-footer .footer-brand img {
+  filter: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+}
+
+
+
+
+@media (min-width: 981px) {
+  html body .site-header .nav-dropdown-menu {
+    display: flex !important;
+    flex-direction: column;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-8px) scale(0.985);
+    transform-origin: top right;
+    will-change: opacity, transform;
+    transition: opacity 180ms ease, transform var(--tz-dur-220) var(--tz-ease),
+      visibility 0s var(--tz-ease) var(--tz-dur-220);
+  }
+
+  html body .site-header .nav-dropdown.open .nav-dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0) scale(1);
+    transition: opacity var(--tz-dur) ease, transform var(--tz-dur-slow) var(--tz-ease),
+      visibility 0s;
+  }
+
+  html body .site-header .nav-dropdown-toggle::after {
+    transition: transform var(--tz-dur-200) var(--tz-ease), opacity 180ms ease;
+  }
+}
+
+@media (min-width: 981px) and (prefers-reduced-motion: reduce) {
+  html body .site-header .nav-dropdown-menu,
+  html body .site-header .nav-dropdown.open .nav-dropdown-menu {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+
+
+
+html body .race-time {
+  display: block;
+  margin-top: 3px;
+  font-family: var(--hud-mono, ui-monospace, "SF Mono", monospace);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--hud-gold, var(--tz-gold));
+  opacity: 0.9;
+}
+
+
+
+
+@media (max-width: 640px) {
+  html body .site-header .site-nav.nav-return {
+    position: static !important;
+    inset: auto !important;
+    transform: none !important;
+    width: auto !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    margin: 0 0 0 auto !important;
+    display: inline-flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+  }
+}
+
+@media (max-width: 980px) {
+  html body .site-header .site-nav.nav-return a.nav-extra {
+    display: none !important;
+  }
+}
+
+
+
+
+
+
+html::before {
+  content: "";
+  display: block !important;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 180px;
+  z-index: 19;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    var(--tz-bg) 0%,
+    var(--tz-bg) 38%,
+    rgba(8, 9, 11, 0.94) 62%,
+    rgba(8, 9, 11, 0.62) 80%,
+    rgba(8, 9, 11, 0) 100%
+  );
+}
+
+
+
+
+
+
+
+
+html body.page-sub .site-header {
+  left: 50%;
+  right: auto;
+  width: min(1400px, calc(100% - 40px));
+  min-width: 0;
+  max-width: none;
+  padding: 0 32px;
+  transform: translateX(-50%);
+  border-radius: var(--tz-r-xl);
+}
+
+html body.page-sub .site-header .brand {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 980px) {
+  html body.page-sub .site-header {
+    left: 50%;
+    right: auto;
+    width: calc(100% - 24px);
+    padding: 0 16px;
+    transform: translateX(-50%);
+  }
+}
+
+
+
+
+
+
+
+
+
+#standings-section .table-wrap {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+
+#standings-section .schedule-table {
+  width: 100%;
+  min-width: 560px;
+  table-layout: auto;
+}
+
+#standings-section .schedule-table th,
+#standings-section .schedule-table td {
+  text-align: left;
+  white-space: nowrap;
+  padding: var(--tz-s3) var(--tz-s4);
+}
+
+
+#standings-section .schedule-table th:nth-child(n + 3),
+#standings-section .schedule-table td:nth-child(n + 3) {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+
+#standings-section .schedule-table th:nth-child(1),
+#standings-section .schedule-table td:nth-child(1) {
+  width: 56px;
+  text-align: right;
+}
+
+#standings-section .schedule-table th:nth-child(2),
+#standings-section .schedule-table td:nth-child(2) {
+  width: auto;
+  text-align: left;
+}
+
+@media (max-width: 767px) {
+  #standings-section .schedule-table th,
+  #standings-section .schedule-table td {
+    padding: var(--tz-s2) var(--tz-s3);
+  }
+}
+
+
+.season-top3-list { display: flex; flex-direction: column; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.season-top3-list li { display: flex; align-items: baseline; gap: 10px; }
+.season-top3-list .top3-rank { flex: none; width: 18px; text-align: right; font-variant-numeric: tabular-nums; color: var(--tz-gold); }
+.season-top3-list strong { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.season-top3-list em { flex: none; font-style: normal; font-variant-numeric: tabular-nums; color: var(--tz-text-2); }
+
+
+html body .season-card > .season-card-head { padding-left: 38px; }
+html body .season-card > .season-card-head h3 { margin: 0; line-height: 1.25; }
+html body .season-card > .season-meta { padding-left: 38px; }
+
+
+@media (max-width: 980px) {
+  html body .site-nav .nav-dropdown-menu {
+    max-height: 52vh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+
+
+.result-provenance {
+  margin: var(--tz-s2) 0 0;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--tz-text-3);
+  overflow-wrap: anywhere;
+}
+
+
+.appeal-window {
+  margin: var(--tz-s2) 0 var(--tz-s4);
+  padding: var(--tz-s2) var(--tz-s3);
+  border-left: 2px solid var(--tz-line-gold);
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--tz-text-2);
+}
+
+
+
+
+html body .schedule-table tbody tr::before {
+  content: none !important;
+  display: none !important;
+}
+
+html body .schedule-table tbody tr:hover > td:first-child {
+  box-shadow: inset 2px 0 0 0 var(--tz-red);
+}

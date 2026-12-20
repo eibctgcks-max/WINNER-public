@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="zh-CN" id="fp-skin">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WINNER">
+    <meta property="og:title" content="赛事房间 · WINNER">
+    <meta property="og:description" content="WINNER 模拟赛车赛事房间：ACC 服务器状态、本场报名车手、实时圈速与赛后成绩。">
+    <meta property="og:image" content="https://tzccgt.cn/tzcc-logo.webp">
+    <meta property="og:url" content="https://tzccgt.cn/room.html">
+    <meta name="twitter:card" content="summary">
+  <title>赛事房间 · WINNER</title>
+    <link rel="canonical" href="https://tzccgt.cn/room.html">
+  <meta name="description" content="WINNER 模拟赛车赛事房间：ACC 服务器状态、本场报名车手、实时圈速与赛后成绩。">
+  <link rel="icon" type="image/webp" href="favicon.webp?v=145366996">
+  <link rel="apple-touch-icon" href="apple-touch-icon.webp?v=273698203">
+  <style>
+    :root {
+      --bg: #08090c;
+      --panel: rgba(255, 255, 255, 0.022);
+      --line: rgba(255, 255, 255, 0.085);
+      --line-gold: rgba(201, 164, 92, 0.34);
+      --gold: #c9a45c;
+      --gold-hi: #e8c987;
+      --text: rgba(255, 255, 255, 0.94);
+      --text-2: rgba(255, 255, 255, 0.66);
+      --text-3: rgba(255, 255, 255, 0.56);
+      --ok: #7ed3a0;
+      --warn: #ffc98a;
+      --bad: #ff8a9b;
+      --r: 14px;
+      --r-sm: 9px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(900px 480px at 50% -10%, rgba(201, 164, 92, 0.10), transparent 70%),
+        radial-gradient(700px 380px at 90% 0%, rgba(210, 26, 51, 0.07), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      font-size: 14px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--gold-hi); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 26px 20px 56px; }
+
+    header.top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand img { width: 168px; height: auto; display: block; }
+    .brand .kicker { margin: 0; color: var(--gold); font-size: 11px; letter-spacing: 0.24em; }
+    .brand h1 { margin: 2px 0 0; font-size: 22px; font-weight: 700; letter-spacing: 0.01em; }
+
+    .top-actions { display: flex; align-items: center; gap: 10px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 36px;
+      padding: 0 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text-2);
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 160ms ease, color 160ms ease, background-color 160ms ease;
+    }
+    .btn:hover { border-color: var(--line-gold); color: var(--gold-hi); }
+    .btn.is-gold { border-color: var(--line-gold); background: rgba(201, 164, 92, 0.12); color: var(--gold-hi); }
+
+    .statusbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 20px;
+      margin-bottom: 18px;
+      padding: 12px 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      background: var(--panel);
+    }
+
+    .dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      margin-right: 7px;
+      border-radius: 50%;
+      background: var(--text-3);
+      vertical-align: middle;
+    }
+    .dot.on { background: var(--ok); box-shadow: 0 0 0 4px rgba(126, 211, 160, 0.14); }
+    .dot.off { background: var(--bad); box-shadow: 0 0 0 4px rgba(255, 138, 155, 0.12); }
+
+    .statusbar strong { font-weight: 600; }
+    .statusbar .muted { color: var(--text-3); font-size: 12.5px; }
+    .statusbar .spacer { flex: 1 1 40px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+    .col { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+
+    .card {
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      background: var(--panel);
+    }
+    .card > h2 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 0 0 12px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--text-2);
+    }
+    .card > h2 .tag {
+      padding: 2px 9px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--text-3);
+      font-size: 11px;
+      letter-spacing: 0.02em;
+    }
+
+    dl.kv { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 8px 12px; margin: 0; }
+    dl.kv dt { color: var(--text-3); font-size: 12.5px; }
+    dl.kv dd { margin: 0; color: var(--text); font-size: 13px; word-break: break-all; }
+    dl.kv dd.mono { font-variant-numeric: tabular-nums; letter-spacing: 0.01em; }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 2px 10px;
+      border: 1px solid var(--line-gold);
+      border-radius: 999px;
+      background: rgba(201, 164, 92, 0.1);
+      color: var(--gold-hi);
+      font-size: 11.5px;
+    }
+    .pill.plain { border-color: var(--line); background: rgba(255, 255, 255, 0.03); color: var(--text-2); }
+    .pill.ok { border-color: rgba(126, 211, 160, 0.4); background: rgba(126, 211, 160, 0.1); color: var(--ok); }
+    .pill.warn { border-color: rgba(255, 201, 138, 0.4); background: rgba(255, 201, 138, 0.1); color: var(--warn); }
+
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 8px 8px; text-align: left; font-size: 12.5px; }
+    th { color: var(--text-3); font-weight: 500; font-size: 11.5px; letter-spacing: 0.06em; white-space: nowrap; }
+    tbody tr { border-top: 1px solid rgba(255, 255, 255, 0.055); }
+    tbody tr:hover { background: rgba(255, 255, 255, 0.02); }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .tbl-wrap { overflow-x: auto; }
+    .pos { display: inline-block; width: 22px; color: var(--text-3); font-variant-numeric: tabular-nums; }
+    .pos.p1 { color: var(--gold-hi); }
+    .pos.p2, .pos.p3 { color: var(--text); }
+
+    .empty {
+      margin: 0;
+      padding: 20px 8px;
+      color: var(--text-3);
+      font-size: 12.5px;
+      text-align: center;
+    }
+
+    .live-laps { display: flex; flex-direction: column; gap: 6px; max-height: 260px; overflow-y: auto; }
+    .lap-row {
+      display: grid;
+      grid-template-columns: 62px 1fr auto;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 10px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: var(--r-sm);
+      background: rgba(255, 255, 255, 0.015);
+      font-size: 12.5px;
+      font-variant-numeric: tabular-nums;
+    }
+    .lap-row .car { color: var(--gold-hi); }
+    .lap-row .splits { color: var(--text-3); font-size: 11.5px; }
+    .lap-row .time { color: var(--text); font-weight: 600; }
+    .lap-row.is-partial .time { color: var(--text-3); font-weight: 500; }
+
+    .footnote { margin-top: 22px; color: var(--text-3); font-size: 11.5px; line-height: 1.8; }
+    .footnote code { color: var(--text-2); }
+
+    @media (max-width: 900px) {
+      .grid { grid-template-columns: minmax(0, 1fr); }
+      .brand img { width: 132px; }
+      .brand h1 { font-size: 19px; }
+    }
+  </style>
+    <link rel="preload" href="vendor/fonts/smiley-sans-zzz.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="_tz-page-room.css?v=539111353">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebPage","name":"赛事房间","description":"WINNER 模拟赛车赛事房间：ACC 服务器状态、本场报名车手、实时圈速与赛后成绩。","url":"https://tzccgt.cn/room.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WINNER 模拟赛车赛事平台","url":"https://tzccgt.cn/"}}
+    </script>
+</head>
+<body>
+    <noscript><div class="tz-noscript">本页的赛程、名单、成绩等数据由脚本加载，当前浏览器未启用 JavaScript，列表可能为空。请启用 JavaScript 后刷新，或直接联系组委会。</div></noscript>
+  <div class="wrap">
+    <header class="top">
+      <div class="brand">
+        <img src="/api/files/brand-wordmark-v3-20261106" alt="WINNER" width="220" height="16">
+        <div>
+          <p class="kicker">RACE ROOM</p>
+          <h1>赛事房间</h1>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button class="btn" type="button" id="refresh-btn">立即刷新</button>
+        <a class="btn is-gold" href="index.html">返回官网</a>
+      </div>
+    </header>
+
+    <main id="main-content">
+    <div class="statusbar">
+      <span id="status-dot-wrap"><span class="dot" id="status-dot"></span><strong id="status-text">连接中…</strong></span>
+      <span class="muted" id="status-beat"></span>
+      <span class="spacer"></span>
+      <span class="muted" id="status-next"></span>
+    </div>
+
+    <div class="grid">
+      <div class="col">
+        <section class="card" id="server-card">
+          <h2>服务器 <span class="tag" id="server-tag">—</span></h2>
+          <dl class="kv" id="server-kv">
+            <dt>地址</dt><dd class="mono">—</dd>
+          </dl>
+        </section>
+
+        <section class="card">
+          <h2>现在在房间里 <span class="tag" id="room-tag">—</span></h2>
+          <div id="room-body"><p class="empty">读取房间名单…</p></div>
+        </section>
+
+        <section class="card">
+          <h2>这场报名 <span class="tag" id="race-tag">—</span></h2>
+          <div id="race-body"><p class="empty">还没有安排这场的赛程。</p></div>
+        </section>
+      </div>
+
+      <div class="col">
+        <section class="card">
+          <h2>实时圈速 <span class="tag" id="live-tag">—</span></h2>
+          <div id="live-body"><p class="empty">等待服务器画面数据…</p></div>
+        </section>
+
+        <section class="card">
+          <h2>赛后成绩 <span class="tag" id="result-tag">—</span></h2>
+          <div id="result-body"><p class="empty">还没有导入成绩。每个 session 结束会自动从 ACC results 目录同步。</p></div>
+        </section>
+      </div>
+    </div>
+
+    <p class="footnote">
+      数据由赛事服务器每 20 秒上报一次：房间状态与实时圈速来自服务器日志，赛后成绩来自每个 session 的结果文件；
+      报名名单来自本站报名系统，报名请在赛程页对应场次提交。服务器地址与管理员密码属内部信息，不在此页展示，请向组委会索取。
+    </p>
+    </main>
+  </div>
+
+  <script>
+  (function () {
+    "use strict";
+
+    var els = {
+      dot: document.getElementById("status-dot"),
+      statusText: document.getElementById("status-text"),
+      beat: document.getElementById("status-beat"),
+      next: document.getElementById("status-next"),
+      serverTag: document.getElementById("server-tag"),
+      serverKv: document.getElementById("server-kv"),
+      raceTag: document.getElementById("race-tag"),
+      raceBody: document.getElementById("race-body"),
+      roomTag: document.getElementById("room-tag"),
+      roomBody: document.getElementById("room-body"),
+      liveTag: document.getElementById("live-tag"),
+      liveBody: document.getElementById("live-body"),
+      resultTag: document.getElementById("result-tag"),
+      resultBody: document.getElementById("result-body"),
+      refresh: document.getElementById("refresh-btn"),
+    };
+
+    var state = { data: null, timer: 0, countdown: 0 };
+    var REFRESH_MS = 10000;
+
+    function esc(value) {
+      return String(value == null ? "" : value)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;").replace(/'/g, "&#039;");
+    }
+
+    function pad2(n) { return (n < 10 ? "0" : "") + n; }
+
+    function fmtTime(iso) {
+      if (!iso) return "—";
+      var d = new Date(iso);
+      if (isNaN(d.getTime())) return String(iso).slice(0, 16);
+      return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()) +
+        " " + pad2(d.getHours()) + ":" + pad2(d.getMinutes()) + ":" + pad2(d.getSeconds());
+    }
+
+    function fmtLap(ms) {
+      var n = Number(ms);
+      if (!Number.isFinite(n) || n <= 0) return "—";
+      
+      if (n > 1800000) return "—";
+      var total = n / 1000;
+      var m = Math.floor(total / 60);
+      var s = total - m * 60;
+      return m + ":" + (s < 10 ? "0" : "") + s.toFixed(3);
+    }
+
+    function fmtTotal(ms) {
+      var n = Number(ms);
+      if (!Number.isFinite(n) || n <= 0) return "—";
+      var total = Math.floor(n / 1000);
+      var h = Math.floor(total / 3600);
+      var m = Math.floor((total % 3600) / 60);
+      var s = total % 60;
+      return (h ? h + ":" + pad2(m) : m) + ":" + pad2(s);
+    }
+
+    function ago(iso) {
+      if (!iso) return "";
+      var t = Date.parse(iso);
+      if (!Number.isFinite(t)) return "";
+      var sec = Math.max(0, Math.round((Date.now() - t) / 1000));
+      if (sec < 60) return sec + " 秒前";
+      if (sec < 3600) return Math.round(sec / 60) + " 分钟前";
+      return Math.round(sec / 3600) + " 小时前";
+    }
+
+    function sessionLabel(def) {
+      var map = { P: "练习", Q: "排位", R: "正赛", FP: "练习" };
+      var type = String((def && def.sessionType) || "").toUpperCase();
+      var label = map[type] || type || "会话";
+      var minutes = Number(def && def.sessionDurationMinutes);
+      return label + (minutes ? " · " + minutes + " 分钟" : "");
+    }
+
+    function renderStatus(data) {
+      var online = Boolean(data && data.online);
+      var phase = data && data.session;
+      els.dot.className = "dot " + (online ? "on" : "off");
+      els.statusText.textContent = (online ? "服务器在线" : "服务器离线") +
+        (phase && phase.label ? " · " + phase.label + (phase.finished ? "" : "进行中") : "");
+      els.beat.textContent = data && data.heartbeatAt ? "心跳 " + ago(data.heartbeatAt) + " · " + fmtTime(data.heartbeatAt) : "";
+    }
+
+    function renderServer(data) {
+      var server = (data && data.server) || null;
+      if (!server) {
+        els.serverTag.textContent = "未上报";
+        els.serverKv.innerHTML = '<dt>地址</dt><dd class="mono">等待桥接上报…</dd>';
+        return;
+      }
+      els.serverTag.innerHTML = data.online
+        ? '<span class="pill ok">在线</span>'
+        : '<span class="pill warn">离线</span>';
+      var sessions = Array.isArray(server.sessions) ? server.sessions : [];
+      var sessionText = sessions.length
+        ? sessions.map(sessionLabel).join(" → ")
+        : (server.sessionName || "—");
+      
+      var phase = data && data.session;
+      var phaseText = phase && phase.label
+        ? '<span class="pill ' + (phase.finished ? "plain" : "ok") + '">' + esc(phase.label) +
+          (phase.finished ? "" : "进行中") + "</span>" +
+          (!phase.finished && Number(phase.remainingMin) > 0
+            ? ' <span class="muted">剩余 ' + Number(phase.remainingMin) + " 分钟</span>"
+            : (Number(phase.elapsedMin) > 0
+              ? ' <span class="muted">已进行 ' + Number(phase.elapsedMin) + " 分钟</span>"
+              : ""))
+        : (data.online ? '<span class="muted">读取中…</span>' : "—");
+      
+      var rows = [
+        ["服务器名", esc(server.name || "—")],
+        ["赛道", esc(server.track || "—") + (server.trackName ? " · " + esc(server.trackName) : "")],
+        ["当前阶段", phaseText],
+        ["模式", esc(sessionText)],
+        ["房间密码", server.password ? '<span class="mono">' + esc(server.password) + "</span>" : "无"],
+        ["车组", esc(server.carGroup || "—") + " · 车位 " + esc(server.maxCarSlots || "—")],
+      ];
+      els.serverKv.innerHTML = rows.map(function (pair) {
+        return "<dt>" + pair[0] + "</dt><dd>" + pair[1] + "</dd>";
+      }).join("");
+    }
+
+    function renderRace(data) {
+      var race = data && data.race;
+      var parts = (data && data.participants) || [];
+      if (!race) {
+        els.raceTag.textContent = "—";
+        els.raceBody.innerHTML = '<p class="empty">还没有安排这场的赛程。</p>';
+        return;
+      }
+      var approved = parts.filter(function (p) { return p.status === "approved" || p.status === "pending"; }).length;
+      els.raceTag.innerHTML = parts.length
+        ? '<span class="pill">' + (Number(race.capacity) > 0 ? approved + " / " + race.capacity : approved + " 人") + "</span>"
+        : '<span class="pill plain">0 人</span>';
+      var head =
+        '<dl class="kv" style="margin-bottom:12px">' +
+        "<dt>场次</dt><dd>" + esc(race.title || race.id) + "</dd>" +
+        "<dt>时间</dt><dd class=\"mono\">" + esc(race.date || "—") + (race.time ? " · " + esc(race.time) : "") + "</dd>" +
+        "<dt>状态</dt><dd>" + (race.statusText
+          ? '<span class="pill ' + (race.status === "racing" ? "warn" : (race.status === "open" ? "ok" : "plain")) + '">' +
+            esc(race.statusText) + "</span>" + (race.regClosed ? ' <span class="muted">报名已关闭</span>' : "")
+          : "—") + "</dd>" +
+        "<dt>赛道 / 组别</dt><dd>" + esc(race.track || "—") + " · " + esc(race.group || "—") + "</dd>" +
+        "<dt>报名截止</dt><dd class=\"mono\">" + esc(race.regDeadline || "未设置") + "</dd>" +
+        "</dl>";
+      if (!parts.length) {
+        els.raceBody.innerHTML = head + '<p class="empty">这场还没有人报名。<a href="schedule.html">去赛程页报名 →</a></p>';
+        return;
+      }
+      var rows = parts.map(function (p, i) {
+        var seat = p.seat === "waitlist" ? "候补" + (p.waitlistPosition ? " #" + p.waitlistPosition : "")
+          : (p.seat === "reserve" ? (p.status === "approved" ? "正选" : "待审核") : p.status);
+        return "<tr>" +
+          '<td><span class="pos">' + (i + 1) + "</span></td>" +
+          "<td><strong>" + esc(p.name || "—") + "</strong>" +
+          (p.driverCode ? ' <span style="color:var(--text-3)">' + esc(p.driverCode) + "</span>" : "") + "</td>" +
+          "<td>" + esc(p.teamName || "—") + "</td>" +
+          "<td>" + esc(p.carModel || "—") + "</td>" +
+          '<td class="num">' + esc(p.carNumber || "—") + "</td>" +
+          '<td><span class="pill ' + (p.seat === "waitlist" ? "warn" : (p.status === "approved" ? "ok" : "plain")) + '">' + esc(seat) + "</span></td>" +
+          "</tr>";
+      }).join("");
+      els.raceBody.innerHTML = head +
+        '<div class="tbl-wrap"><table><thead><tr><th>#</th><th>车手</th><th>车队</th><th>车型</th><th class="num">车号</th><th>状态</th></tr></thead><tbody>' +
+        rows + "</tbody></table></div>";
+    }
+
+    function renderRoom(data) {
+      var parts = (data && data.participants) || [];
+      var players = Number(data && data.live && data.live.players) || 0;
+      if (!parts.length) {
+        els.roomTag.innerHTML = '<span class="pill plain">空</span>';
+        els.roomBody.innerHTML = '<p class="empty">这还没有人报名，房间里也还没有人。报名后加入服务器的车手会出现在这里。</p>';
+        return;
+      }
+      var inRoom = parts.filter(function (p) { return p.inRoom; });
+      els.roomTag.innerHTML = inRoom.length
+        ? '<span class="pill ok">' + inRoom.length + " 人在房间</span>"
+        : '<span class="pill plain">' + (players ? players + " 人在服务器" : "暂无车手") + "</span>";
+      var rows = parts.slice().sort(function (a, b) {
+        return (b.inRoom ? 1 : 0) - (a.inRoom ? 1 : 0);
+      }).map(function (p) {
+        var seat = p.seat === "waitlist"
+          ? "候补" + (p.waitlistPosition ? " #" + p.waitlistPosition : "")
+          : (p.status === "approved" ? "正选" : (p.status === "pending" ? "待审核" : (p.status || "—")));
+        return "<tr>" +
+          "<td>" + (p.inRoom
+            ? '<span class="pill ok">在房间</span>'
+            : '<span class="pill plain">未加入服务器</span>') + "</td>" +
+          "<td><strong>" + esc(p.name || p.driverCode || "—") + "</strong>" +
+          (p.driverCode ? ' <span style="color:var(--text-3)">' + esc(p.driverCode) + "</span>" : "") + "</td>" +
+          '<td class="num">' + esc(p.carNumber || "—") + "</td>" +
+          "<td>" + esc(p.teamName || "—") + "</td>" +
+          "<td>" + esc(p.carModel || "—") + "</td>" +
+          "<td>" + esc(seat) + "</td>" +
+          "</tr>";
+      }).join("");
+      els.roomBody.innerHTML =
+        '<div class="tbl-wrap"><table><thead><tr><th>状态</th><th>车手</th>' +
+        '<th class="num">车号</th><th>车队</th><th>车型</th><th>席位</th></tr></thead><tbody>' +
+        rows + "</tbody></table></div>" +
+        '<p class="muted" style="margin:10px 0 0;font-size:12.5px;color:var(--text-3)">' +
+        "按 ACC 服务器连接记录（SteamID）比对报名名单；未加入服务器的车手还在维修区。" +
+        (players ? " 服务器当前 " + players + " 个连接。" : "") + "</p>";
+    }
+
+    function renderLive(data) {
+      var live = data && data.live;
+      if (!data.online) {
+        els.liveTag.innerHTML = '<span class="pill plain">离线</span>';
+        els.liveBody.innerHTML = '<p class="empty">服务器心跳中断，等它上线后再看。</p>';
+        return;
+      }
+      var laps = (live && Array.isArray(live.laps)) ? live.laps : [];
+      var online = live && Number(live.players);
+      els.liveTag.innerHTML = '<span class="pill ' + (online ? "ok" : "plain") + '">' +
+        (online ? online + " 人在线" : "无人在线") + "</span>";
+      var headStyle = 'margin:0 0 10px;color:var(--text-3);font-size:12.5px';
+      var phaseInfo = data && data.session;
+      var head = "";
+      if (phaseInfo && phaseInfo.label) {
+        head = '<p class="muted" style="' + headStyle + '">当前 ' + esc(phaseInfo.label) +
+          (phaseInfo.finished
+            ? " · 已结束"
+            : (Number(phaseInfo.remainingMin) > 0 ? " · 剩余 " + Number(phaseInfo.remainingMin) + " 分钟" : "")) +
+          "</p>";
+      } else if (live && live.sessionName) {
+        head = '<p class="muted" style="' + headStyle + '">当前 ' + esc(live.sessionName) + "</p>";
+      }
+      if (!laps.length) {
+        els.liveBody.innerHTML = head + '<p class="empty">还没有圈速数据（车手完成一圈后这里会自动出现）。</p>';
+        return;
+      }
+      var sorted = laps.slice().sort(function (a, b) { return Number(b.ts) - Number(a.ts); }).slice(0, 24);
+      var rows = sorted.map(function (lap) {
+        var partial = !(Number(lap.lapTimeMs) > 0);
+        var splits = Array.isArray(lap.splits) && lap.splits.length
+          ? lap.splits.map(function (s, i) { return "S" + (i + 1) + " " + fmtLap(s); }).join(" · ")
+          : "";
+        return '<div class="lap-row' + (partial ? " is-partial" : "") + '">' +
+          '<span class="car">车 ' + esc(lap.carId) + "</span>" +
+          '<span class="splits">' + (splits || (partial ? "正在跑…" : "—")) + "</span>" +
+          '<span class="time">' + (partial ? "进行中" : fmtLap(lap.lapTimeMs)) + "</span></div>";
+      }).join("");
+      els.liveBody.innerHTML = head + '<div class="live-laps">' + rows + "</div>";
+    }
+
+    function renderResults(data) {
+      var results = (data && Array.isArray(data.results)) ? data.results : [];
+      if (!results.length) {
+        els.resultTag.textContent = "—";
+        els.resultBody.innerHTML = '<p class="empty">还没有导入成绩。每个 session 结束会自动从 ACC results 目录同步。</p>';
+        return;
+      }
+      var latest = results[0];
+      els.resultTag.innerHTML = '<span class="pill plain">' + esc(sessionLabel({ sessionType: latest.sessionType })) + "</span>";
+      var rows = (latest.drivers || []).map(function (d) {
+        var posClass = d.pos === 1 ? " pos p1" : (d.pos <= 3 ? " pos p2" : " pos");
+        return "<tr>" +
+          '<td><span class="' + posClass + '">' + d.pos + "</span></td>" +
+          '<td><strong>' + esc(d.name) + "</strong>" +
+          (d.shortName ? ' <span style="color:var(--text-3)">' + esc(d.shortName) + "</span>" : "") + "</td>" +
+          "<td>" + esc(d.raceNumber || "—") + "</td>" +
+          "<td>" + esc(d.carGroup || "—") + "</td>" +
+          '<td class="num">' + (d.lapCount || 0) + "</td>" +
+          '<td class="num">' + fmtLap(d.bestLapMs) + "</td>" +
+          '<td class="num">' + fmtLap(d.lastLapMs) + "</td>" +
+          '<td class="num">' + fmtTotal(d.totalTimeMs) + "</td>" +
+          "</tr>";
+      }).join("");
+      var head = '<p class="muted" style="margin:0 0 10px;color:var(--text-3);font-size:12.5px">' +
+        esc(latest.serverName || "") + (latest.trackName ? " · " + esc(latest.trackName) : "") +
+        " · " + esc(latest.name || "") + "</p>";
+      els.resultBody.innerHTML = head +
+        '<div class="tbl-wrap"><table><thead><tr><th>#</th><th>车手</th><th>车号</th><th>组别</th>' +
+        '<th class="num">圈数</th><th class="num">最快圈</th><th class="num">最后圈</th><th class="num">总时间</th>' +
+        "</tr></thead><tbody>" + rows + "</tbody></table></div>";
+    }
+
+    function render(data) {
+      state.data = data;
+      renderStatus(data);
+      renderServer(data);
+      renderRoom(data);
+      renderRace(data);
+      renderLive(data);
+      renderResults(data);
+    }
+
+    function load() {
+      window.fetch("/api/room", { headers: { Accept: "application/json" }, credentials: "same-origin" })
+        .then(function (resp) { return resp.json(); })
+        .then(function (data) {
+          if (!data || data.ok === false) throw new Error((data && data.error) || "读取失败");
+          render(data);
+        })
+        .catch(function (err) {
+          els.dot.className = "dot off";
+          els.statusText.textContent = "读取失败：" + ((err && err.message) || "网络异常");
+        });
+    }
+
+    function tickCountdown() {
+      state.countdown = REFRESH_MS;
+      if (state.timer) window.clearInterval(state.timer);
+      state.timer = window.setInterval(function () {
+        state.countdown -= 1000;
+        if (state.countdown <= 0) { load(); state.countdown = REFRESH_MS; }
+        els.next.textContent = Math.ceil(state.countdown / 1000) + " 秒后自动刷新";
+      }, 1000);
+    }
+
+    if (els.refresh) els.refresh.addEventListener("click", function () { load(); state.countdown = REFRESH_MS; });
+
+    load();
+    tickCountdown();
+  })();
+  </script>
+    <script src="table-scroll-hint.js?v=771967446" defer></script>
+  <script src="error-collector.js?v=99269756" defer></script>
+<script defer src="haute.js?v=139600524"></script>
+  <script defer src="room-scope.js?v=263588976"></script>
+  <script src="spa-router.js?v=486763048"></script>
+</body>
+</html>

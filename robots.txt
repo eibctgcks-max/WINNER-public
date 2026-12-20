@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /api/
+Disallow: /backups/
+Disallow: /ui-kit-preview.html
+Disallow: /ad-preview.html
+Disallow: /403.html
+Disallow: /404.html
+Disallow: /500.html
+
+Sitemap: https://tzccgt.cn/sitemap.xml

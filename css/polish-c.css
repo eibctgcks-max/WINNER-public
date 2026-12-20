@@ -1,0 +1,669 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+:root {
+  
+  --c-gold: var(--tz-gold);
+  --c-gold-hi: var(--tz-gold-hi);
+  --c-gold-deep: var(--tz-gold-soft);
+  --c-red: var(--tz-red);
+
+  
+  --c-surface: #181d26;
+  --c-surface-cta: #1b2130;
+  --c-face-top: rgba(255, 255, 255, 0.045);
+  --c-face-glow: rgba(232, 201, 135, 0.055);
+
+  
+  --c-hair-top: rgba(232, 201, 135, 0.55);
+  --c-hair-mid: rgba(255, 255, 255, 0.085);
+  --c-hair-tail: var(--tz-line-gold);
+
+  
+  --c-inset-hi: rgba(255, 255, 255, 0.055);
+  --c-inset-lo: rgba(0, 0, 0, 0.30);
+  --c-shadow-1: inset 0 1px 0 var(--c-inset-hi),
+    inset 0 -1px 0 var(--c-inset-lo), 0 1px 2px rgba(0, 0, 0, 0.42),
+    0 16px 34px -28px rgba(0, 0, 0, 0.95);
+  --c-shadow-2: inset 0 1px 0 rgba(255, 255, 255, 0.075),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.34), 0 2px 5px rgba(0, 0, 0, 0.45),
+    0 26px 52px -26px rgba(0, 0, 0, 1), 0 0 0 1px rgba(201, 164, 92, 0.14),
+    0 0 32px -12px rgba(201, 164, 92, 0.24);
+
+  
+  --c-r-card: calc(20px * var(--r-scale, 1));
+  --c-r-media: calc(20px * var(--r-scale, 1));
+  --c-r-pill: calc(7px * var(--r-scale, 1));
+  --c-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --c-ease-out: var(--tz-ease);
+}
+
+
+html:not(.theme-dark) {
+  --c-surface: var(--tz-white);
+  --c-surface-cta: #fbf7ef;
+  --c-face-top: var(--tz-white-90);
+  --c-face-glow: rgba(168, 134, 61, 0.05);
+  --c-hair-top: rgba(168, 134, 61, 0.55);
+  --c-hair-mid: rgba(20, 24, 33, 0.10);
+  --c-hair-tail: rgba(168, 134, 61, 0.26);
+  --c-inset-hi: var(--tz-white-95);
+  --c-inset-lo: rgba(20, 24, 33, 0.05);
+  --c-shadow-1: inset 0 1px 0 var(--c-inset-hi),
+    inset 0 -1px 0 var(--c-inset-lo), 0 1px 2px rgba(20, 24, 33, 0.06),
+    0 16px 32px -28px rgba(20, 24, 33, 0.4);
+  --c-shadow-2: inset 0 1px 0 rgba(255, 255, 255, 0.98),
+    inset 0 -1px 0 rgba(20, 24, 33, 0.06), 0 2px 6px rgba(20, 24, 33, 0.08),
+    0 26px 48px -28px rgba(20, 24, 33, 0.34),
+    0 0 0 1px rgba(168, 134, 61, 0.18),
+    0 0 26px -14px rgba(168, 134, 61, 0.32);
+}
+
+
+
+
+
+
+
+
+html.theme-dark body .feature-card,
+html.theme-dark body .team-card,
+html.theme-dark body .season-card,
+html.theme-dark body .gallery-card,
+html.theme-dark body .sponsor-card,
+html.theme-dark body .standards-grid > article,
+html:not(.theme-dark) body .feature-card,
+html:not(.theme-dark) body .team-card,
+html:not(.theme-dark) body .season-card,
+html:not(.theme-dark) body .gallery-card,
+html:not(.theme-dark) body .sponsor-card,
+html:not(.theme-dark) body .standards-grid > article {
+  background-color: var(--c-surface) !important;
+  background-image:
+    radial-gradient(120% 96% at 50% -18%, var(--c-face-glow), rgba(232, 201, 135, 0) 62%),
+    linear-gradient(180deg, var(--c-face-top) 0%, rgba(255, 255, 255, 0) 44%) !important;
+  box-shadow: var(--c-shadow-1) !important;
+  border-radius: var(--c-r-card) !important;
+}
+
+
+
+html.theme-dark body .section.dark .standards-grid > article,
+html:not(.theme-dark) body .section.dark .standards-grid > article,
+html.theme-dark body #about-principles > article,
+html:not(.theme-dark) body #about-principles > article {
+  background-color: var(--c-surface) !important;
+  background-image:
+    radial-gradient(120% 96% at 50% -18%, var(--c-face-glow), rgba(232, 201, 135, 0) 62%),
+    linear-gradient(180deg, var(--c-face-top) 0%, rgba(255, 255, 255, 0) 44%) !important;
+  border-radius: var(--c-r-card) !important;
+}
+
+
+html.theme-dark body .sponsor-card.sponsor-cta,
+html:not(.theme-dark) body .sponsor-card.sponsor-cta {
+  background-color: var(--c-surface-cta) !important;
+  background-image:
+    radial-gradient(120% 110% at 82% -14%, rgba(200, 16, 46, 0.14), rgba(200, 16, 46, 0) 62%),
+    radial-gradient(120% 96% at 50% -18%, var(--c-face-glow), rgba(232, 201, 135, 0) 62%) !important;
+}
+
+
+html.theme-dark body .metric-band,
+html:not(.theme-dark) body .metric-band {
+  position: relative;
+  background-color: var(--c-surface) !important;
+  border-top: 1px solid rgba(201, 164, 92, 0.22) !important;
+  border-bottom: 1px solid var(--tz-gold-18) !important;
+}
+
+html.theme-dark body .metric,
+html:not(.theme-dark) body .metric {
+  position: relative;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+
+html.theme-dark body .metric + .metric,
+html:not(.theme-dark) body .metric + .metric {
+  box-shadow: inset 1px 0 0 var(--tz-gold-16) !important;
+}
+
+
+html.theme-dark body .card-image,
+html.theme-dark body .team-card-media,
+html:not(.theme-dark) body .card-image,
+html:not(.theme-dark) body .team-card-media {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--c-r-media) !important;
+  box-shadow: inset 0 0 0 1px var(--tz-white-06),
+    inset 0 18px 26px -22px rgba(255, 255, 255, 0.16) !important;
+}
+
+
+html.theme-dark body .section .sponsor-card .sponsor-logo {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.26), rgba(0, 0, 0, 0.12)) !important;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.055),
+    inset 0 1px 0 var(--tz-white-06) !important;
+}
+
+html:not(.theme-dark) body .section .sponsor-card .sponsor-logo {
+  background: linear-gradient(180deg, rgba(20, 24, 33, 0.05), rgba(20, 24, 33, 0.02)) !important;
+  box-shadow: inset 0 0 0 1px rgba(20, 24, 33, 0.07),
+    inset 0 1px 0 var(--tz-white-90) !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+html body .feature-card::after,
+html body .team-card::after,
+html body .season-card::after,
+html body .gallery-card::after,
+html body .sponsor-card::after,
+html body .standards-grid > article::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  
+
+  width: auto;
+  height: auto;
+  z-index: 3;
+  box-sizing: border-box;
+  padding: 1px;
+  border-radius: inherit;
+  pointer-events: none;
+  background-size: 34% 100%, 100% 100%, 100% 100%;
+  background-position: -70% 0, 0 0, 0 0;
+  background-repeat: no-repeat, no-repeat, repeat;
+  -webkit-mask: linear-gradient(var(--tz-black) 0 0) content-box, linear-gradient(var(--tz-black) 0 0);
+  mask: linear-gradient(var(--tz-black) 0 0) content-box, linear-gradient(var(--tz-black) 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0.62;
+  transition: opacity 320ms var(--c-ease), filter 320ms var(--c-ease);
+}
+
+
+html body .metric-band::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  box-sizing: border-box;
+  padding: 1px;
+  pointer-events: none;
+  -webkit-mask: linear-gradient(var(--tz-black) 0 0) content-box, linear-gradient(var(--tz-black) 0 0);
+  mask: linear-gradient(var(--tz-black) 0 0) content-box, linear-gradient(var(--tz-black) 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0.8;
+}
+
+
+html body .metric::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0.7;
+  transition: opacity 320ms var(--c-ease);
+}
+
+
+
+
+
+
+
+html body .sponsor-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(
+    120% 90% at 50% -8%,
+    rgba(232, 201, 135, 0.13) 0%,
+    rgba(232, 201, 135, 0.04) 42%,
+    rgba(232, 201, 135, 0) 72%
+  );
+  opacity: 0;
+  transition: opacity 320ms var(--c-ease);
+}
+
+
+@media (hover: hover) and (pointer: fine) {
+  html body .feature-card:hover::after,
+  html body .team-card:hover::after,
+  html body .season-card:hover::after,
+  html body .gallery-card:hover::after,
+  html body .sponsor-card:hover::after,
+  html body .standards-grid > article:hover::after {
+    opacity: 1;
+  }
+
+  
+  html.theme-dark body .feature-card:hover,
+  html.theme-dark body .team-card:hover,
+  html.theme-dark body .season-card:hover,
+  html.theme-dark body .gallery-card:hover,
+  html.theme-dark body .sponsor-card:hover,
+  html.theme-dark body .standards-grid > article:hover,
+  html:not(.theme-dark) body .feature-card:hover,
+  html:not(.theme-dark) body .team-card:hover,
+  html:not(.theme-dark) body .season-card:hover,
+  html:not(.theme-dark) body .gallery-card:hover,
+  html:not(.theme-dark) body .sponsor-card:hover,
+  html:not(.theme-dark) body .standards-grid > article:hover {
+    box-shadow: var(--c-shadow-2) !important;
+  }
+
+  
+  html body .sponsor-card:hover::before {
+    opacity: 1;
+  }
+
+  
+  html body .standards-grid > article > span,
+  html body .sponsor-card .sponsor-slot,
+  html body .feature-card .card-image span,
+  html body .team-card .team-code,
+  html body .team-card .team-platform {
+    transition: transform 320ms var(--c-ease-out), color 320ms var(--c-ease),
+      box-shadow 320ms var(--c-ease), text-shadow 320ms var(--c-ease);
+  }
+
+  html body .standards-grid > article:hover > span {
+    transform: translate(-1px, -3px);
+  }
+
+  html body .sponsor-card:hover .sponsor-slot {
+    transform: translateY(-2px);
+  }
+
+  html body .feature-card:hover .card-image span {
+    transform: translateY(-3px) scale(1.02);
+  }
+
+  html body .team-card:hover .team-code {
+    transform: translateY(-1px);
+    box-shadow: var(--tz-sh-2);
+  }
+
+  html body .team-card:hover .team-platform {
+    transform: translateY(-1px);
+    box-shadow: inset 0 0 0 1px var(--tz-line-gold);
+  }
+
+  
+  html body .sponsor-cta .button,
+  html body .feature-card .button {
+    transition: transform 320ms var(--c-ease-out), box-shadow 320ms var(--c-ease);
+  }
+
+  html body .sponsor-card:hover .sponsor-cta .button,
+  html body .sponsor-cta:hover .button {
+    transform: translateY(-2px);
+  }
+
+  
+  html body .feature-card h3,
+  html body .team-card h3,
+  html body .season-card h3,
+  html body .gallery-card figcaption strong,
+  html body .standards-grid > article h3 {
+    position: relative;
+  }
+
+  html body .feature-card h3::after,
+  html body .team-card h3::after,
+  html body .season-card h3::after,
+  html body .gallery-card figcaption strong::after,
+  html body .standards-grid > article h3::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -9px;
+    width: 0;
+    height: 1px;
+    pointer-events: none;
+    transition: width 320ms var(--c-ease-out), opacity 320ms var(--c-ease);
+    opacity: 0;
+  }
+
+  html body .feature-card:hover h3::after,
+  html body .team-card:hover h3::after,
+  html body .season-card:hover h3::after,
+  html body .gallery-card:hover figcaption strong::after,
+  html body .standards-grid > article:hover h3::after {
+    width: 76px;
+    opacity: 1;
+  }
+
+  
+  html body .metric::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background: radial-gradient(70% 90% at 50% 8%, rgba(232, 201, 135, 0.13), rgba(232, 201, 135, 0) 68%);
+    opacity: 0;
+    transition: opacity 320ms var(--c-ease);
+  }
+
+  html body .metric:hover::before {
+    opacity: 1;
+  }
+
+  html body .metric:hover::after {
+    opacity: 1;
+  }
+
+  html body .metric strong {
+    transition: filter 320ms var(--c-ease);
+  }
+
+  html body .metric:hover strong {
+    filter: drop-shadow(0 0 14px rgba(232, 201, 135, 0.4));
+  }
+}
+
+
+
+
+
+
+
+
+
+
+html body .card-image:has(img)::after,
+html body .team-card-media:has(img)::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 46%;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(12, 14, 20, 0) 0%, rgba(12, 14, 20, 0.38) 100%);
+  opacity: 0.7;
+  transition: opacity 320ms var(--c-ease);
+}
+
+html:not(.theme-dark) body .card-image::after,
+html:not(.theme-dark) body .team-card-media::after {
+  opacity: 0.5;
+}
+
+
+html body .card-image img,
+html body .team-card-media img,
+html body .gallery-card img {
+  transition: transform 320ms var(--c-ease-out), filter 320ms var(--c-ease);
+  will-change: transform;
+}
+
+html body .gallery-card img {
+  border-radius: 0 !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  html body .feature-card:hover .card-image img,
+  html body .team-card:hover .team-card-media img {
+    transform: scale(1.055);
+    filter: saturate(1.06) brightness(1.04);
+  }
+
+  html body .gallery-card:hover img {
+    transform: scale(1.06);
+    filter: saturate(1.06) brightness(1.04);
+  }
+
+  html body .feature-card:hover .card-image::after,
+  html body .feature-card:hover .team-card-media::after,
+  html body .team-card:hover .team-card-media::after,
+  html body .team-card:hover .card-image::after {
+    opacity: 0.45;
+  }
+}
+
+
+
+
+
+html.theme-dark body .table-wrap,
+html:not(.theme-dark) body .table-wrap {
+  position: relative;
+  border: 1px solid var(--c-hair-mid) !important;
+  border-radius: var(--c-r-card) !important;
+  box-shadow: var(--c-shadow-1) !important;
+  background: var(--c-surface) !important;
+}
+
+
+html.theme-dark body .schedule-table thead th,
+html:not(.theme-dark) body .schedule-table thead th {
+  background-color: #12161e !important;
+  color: rgba(232, 201, 135, 0.82) !important;
+  border-bottom: 1px solid rgba(201, 164, 92, 0.34) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 1px 0 var(--tz-gold-18), var(--tz-sh-1);
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.4);
+}
+
+html:not(.theme-dark) body .schedule-table thead th {
+  background-color: #f4f1ea !important;
+  color: var(--c-gold-deep) !important;
+  border-bottom: 1px solid rgba(168, 134, 61, 0.35) !important;
+  box-shadow: inset 0 1px 0 var(--tz-white-90),
+    0 1px 0 rgba(168, 134, 61, 0.16), var(--tz-sh-1);
+  text-shadow: none;
+}
+
+
+html body .schedule-table tbody td {
+  background-size: 220% 100%;
+  background-position: 100% 0;
+  background-repeat: no-repeat;
+  transition: background-position 320ms var(--c-ease-out),
+    color 0.3s var(--c-ease);
+}
+
+
+html body .schedule-table tbody tr::before {
+  background: linear-gradient(180deg, var(--c-gold-hi), var(--c-red)) !important;
+}
+
+html body .schedule-table tbody tr:hover td {
+  background-position: 0 0;
+  color: #f2f4f7;
+}
+
+html:not(.theme-dark) body .schedule-table tbody tr:hover td {
+  color: #14171d;
+}
+
+
+html.theme-dark body .schedule-table tbody td:first-child {
+  color: #eef1f5 !important;
+}
+
+html.theme-dark body .schedule-table tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.018) !important;
+}
+
+
+
+
+
+html body .status {
+  border: 1px solid color-mix(in srgb, currentColor 34%, transparent) !important;
+  box-shadow: inset 0 1px 0 var(--tz-line-strong),
+    inset 0 0 0 1px color-mix(in srgb, currentColor 10%, transparent),
+    0 0 16px -8px currentColor !important;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.28);
+}
+
+html:not(.theme-dark) body .status {
+  box-shadow: inset 0 1px 0 var(--tz-white-90),
+    inset 0 0 0 1px color-mix(in srgb, currentColor 8%, transparent),
+    0 0 14px -10px currentColor !important;
+  text-shadow: none;
+}
+
+html body .team-code,
+html body .team-platform {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    inset 0 0 0 1px var(--tz-white-06),
+    var(--tz-sh-1);
+}
+
+html body .team-platform {
+  box-shadow: inset 0 0 0 1px var(--tz-white-06);
+}
+
+html body .penalty-level {
+  box-shadow: inset 0 1px 0 var(--tz-line-strong),
+    inset 0 0 0 1px color-mix(in srgb, currentColor 12%, transparent),
+    0 0 14px -8px currentColor;
+}
+
+
+
+
+
+
+@media (hover: none) {
+  html body .feature-card::after,
+  html body .team-card::after,
+  html body .season-card::after,
+  html body .gallery-card::after,
+  html body .sponsor-card::after,
+  html body .standards-grid > article::after {
+    animation: none;
+  }
+
+  html body .metric::before {
+    display: none;
+  }
+}
+
+@media (max-width: 720px) {
+  
+  html body .feature-card::after,
+  html body .team-card::after,
+  html body .season-card::after,
+  html body .gallery-card::after,
+  html body .sponsor-card::after,
+  html body .standards-grid > article::after {
+    opacity: 0.5;
+  }
+
+  html.theme-dark body .feature-card,
+  html.theme-dark body .team-card,
+  html.theme-dark body .season-card,
+  html.theme-dark body .gallery-card,
+  html.theme-dark body .sponsor-card,
+  html.theme-dark body .standards-grid > article,
+  html:not(.theme-dark) body .feature-card,
+  html:not(.theme-dark) body .team-card,
+  html:not(.theme-dark) body .season-card,
+  html:not(.theme-dark) body .gallery-card,
+  html:not(.theme-dark) body .sponsor-card,
+  html:not(.theme-dark) body .standards-grid > article {
+    box-shadow: inset 0 1px 0 var(--c-inset-hi), var(--tz-sh-2) !important;
+  }
+
+  
+  html.theme-dark body .table-wrap,
+  html:not(.theme-dark) body .table-wrap {
+    max-width: 100%;
+  }
+}
+
+
+
+
+
+@media (prefers-reduced-motion: reduce) {
+  html body .feature-card::after,
+  html body .team-card::after,
+  html body .season-card::after,
+  html body .gallery-card::after,
+  html body .sponsor-card::after,
+  html body .standards-grid > article::after,
+  html body .feature-card::before,
+  html body .sponsor-card::before,
+  html body .standards-grid > article::before,
+  html body .metric::before,
+  html body .metric::after,
+  html body .card-image::after,
+  html body .team-card-media::after,
+  html body .card-image img,
+  html body .team-card-media img,
+  html body .gallery-card img,
+  html body .schedule-table tbody td,
+  html body .metric strong,
+  html body .standards-grid > article > span,
+  html body .sponsor-card .sponsor-slot,
+  html body .feature-card .card-image span,
+  html body .team-card .team-code,
+  html body .team-card .team-platform {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  html body .feature-card:hover::after,
+  html body .team-card:hover::after,
+  html body .season-card:hover::after,
+  html body .gallery-card:hover::after,
+  html body .sponsor-card:hover::after,
+  html body .standards-grid > article:hover::after {
+    animation: none !important;
+    filter: none;
+  }
+
+  html body .feature-card h3::after,
+  html body .team-card h3::after,
+  html body .season-card h3::after,
+  html body .gallery-card figcaption strong::after,
+  html body .standards-grid > article h3::after {
+    display: none;
+  }
+}

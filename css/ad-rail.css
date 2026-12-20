@@ -1,0 +1,345 @@
+
+
+
+
+
+
+.ad-rail {
+  --ad-gap: 14px;
+  --ad-duration: 42s;
+  
+  --ad-h: 88px;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+  border-bottom: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+  background: var(--tz-bg, #08090b);
+}
+
+.ad-rail[hidden] {
+  display: none !important;
+}
+
+.ad-rail-inner {
+  width: min(100%, var(--tz-max, 1440px));
+  margin: 0 auto;
+  padding: 28px var(--tz-gutter, 48px) 24px;
+}
+
+.ad-rail-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin: 0 0 16px;
+}
+
+.ad-rail-kicker {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  color: var(--tz-gold, #c9a45c);
+}
+
+.ad-rail-title {
+  margin: 2px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--tz-text, rgba(255, 255, 255, 0.94));
+}
+
+.ad-rail-link {
+  color: var(--tz-text-3, rgba(255, 255, 255, 0.42));
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 180ms var(--tz-ease, ease);
+}
+
+.ad-rail-link:hover,
+.ad-rail-link:focus-visible {
+  color: var(--tz-gold-hi, #e8c987);
+}
+
+.ad-rail-viewport {
+  position: relative;
+  overflow: hidden;
+  padding: 2px 0;
+}
+
+.ad-rail-viewport::before,
+.ad-rail-viewport::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  width: 56px;
+  pointer-events: none;
+}
+
+.ad-rail-viewport::before {
+  left: 0;
+  background: linear-gradient(90deg, var(--tz-bg, #08090b), rgba(8, 9, 11, 0));
+}
+
+.ad-rail-viewport::after {
+  right: 0;
+  background: linear-gradient(270deg, var(--tz-bg, #08090b), rgba(8, 9, 11, 0));
+}
+
+.ad-rail-track {
+  display: flex;
+  width: max-content;
+  animation: ad-rail-scroll var(--ad-duration) linear infinite;
+  will-change: transform;
+}
+
+.ad-rail-viewport:hover .ad-rail-track,
+.ad-rail-viewport:focus-within .ad-rail-track {
+  animation-play-state: paused;
+}
+
+.ad-rail-group {
+  display: flex;
+  flex: none;
+}
+
+.ad-rail-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  margin-right: var(--ad-gap);
+  padding: 8px 18px 8px 10px;
+  border: 1px solid var(--tz-line, rgba(255, 255, 255, 0.08));
+  border-radius: var(--tz-r-sm, 8px);
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--tz-text, rgba(255, 255, 255, 0.94));
+  text-decoration: none;
+  transition:
+    border-color 180ms var(--tz-ease, ease),
+    background-color 180ms var(--tz-ease, ease);
+}
+
+.ad-rail-item:hover,
+.ad-rail-item:focus-visible {
+  border-color: var(--tz-line-gold-strong, rgba(201, 164, 92, 0.55));
+  background: rgba(201, 164, 92, 0.08);
+}
+
+.ad-rail-logo {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  border-radius: var(--tz-r-xs, 6px);
+  background: #fff;
+}
+
+.ad-rail-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.ad-rail-logo.is-text {
+  background: rgba(201, 164, 92, 0.14);
+  color: var(--tz-gold-hi, #e8c987);
+  font-family: var(--font-mono);
+  font-size: 15px;
+  letter-spacing: 0.02em;
+}
+
+.ad-rail-logo.is-light {
+  background: var(--tz-surface-2, #11151d);
+  box-shadow: inset 0 0 0 1px var(--tz-line-strong, rgba(255, 255, 255, 0.14));
+}
+
+.ad-rail-text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.ad-rail-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.ad-rail-sub {
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--tz-text-3, rgba(255, 255, 255, 0.42));
+  white-space: nowrap;
+}
+
+@keyframes ad-rail-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
+
+
+.ad-rail-item.is-creative {
+  flex: none;
+  min-height: 0;
+  padding: 6px;
+  align-items: stretch;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.ad-rail-creative {
+  display: block;
+  height: var(--ad-h);
+  width: auto;
+  border-radius: var(--tz-r-xs, 6px);
+  overflow: hidden;
+}
+
+
+.ad-rail-creative-img {
+  display: block;
+  height: var(--ad-h);
+  width: auto;
+  max-width: 100%;
+  aspect-ratio: var(--ad-ratio, auto);
+  object-fit: contain;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.ad-rail-creative-text {
+  display: grid;
+  place-content: center;
+  gap: 4px;
+  height: var(--ad-h);
+  padding: 0 24px;
+  color: var(--tz-text, rgba(255, 255, 255, 0.94));
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+.ad-rail-creative-text em {
+  font-style: normal;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--tz-text-3, rgba(255, 255, 255, 0.42));
+}
+
+
+
+
+.ad-rail.is-single .ad-rail-single {
+  position: relative;
+  display: grid;
+}
+
+.ad-rail.is-single .ad-rail-single .ad-rail-item {
+  display: none;
+  width: 100%;
+  margin-right: 0;
+  box-sizing: border-box;
+}
+
+.ad-rail.is-single .ad-rail-single .ad-rail-item.is-current {
+  display: flex;
+  animation: ad-rail-fade 320ms var(--tz-ease, ease) both;
+}
+
+.ad-rail.is-single .ad-rail-creative {
+  width: 100%;
+  height: auto;
+}
+
+.ad-rail.is-single .ad-rail-creative-img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  
+  max-height: 50vw;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+@keyframes ad-rail-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 980px) {
+  .ad-rail {
+    --ad-h: 76px;
+  }
+}
+
+@media (max-width: 640px) {
+  .ad-rail {
+    --ad-h: 64px;
+  }
+
+  .ad-rail-inner {
+    padding: 20px var(--tz-gutter, 24px) 18px;
+  }
+
+  .ad-rail-viewport::before,
+  .ad-rail-viewport::after {
+    width: 28px;
+  }
+
+  .ad-rail-item {
+    min-height: 48px;
+    padding: 6px 14px 6px 8px;
+  }
+
+  .ad-rail-item.is-creative {
+    padding: 6px;
+  }
+
+  .ad-rail-logo {
+    width: 34px;
+    height: 34px;
+  }
+
+  .ad-rail-sub {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ad-rail-track {
+    animation: none;
+    transform: none;
+  }
+
+  .ad-rail-viewport {
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+
+  .ad-rail-group[aria-hidden="true"] {
+    display: none;
+  }
+
+  .ad-rail.is-single .ad-rail-single .ad-rail-item.is-current {
+    animation: none;
+  }
+}

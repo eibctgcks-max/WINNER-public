@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WINNER 比赛详情 | WINNER 模拟赛车</title>
+    <meta name="description" content="WINNER 单场比赛官方详情：比赛信息、总成绩、车手圈速与仲裁判罚公告。">
+    <link rel="icon" type="image/png" href="WINNER1.png">
+    <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add("js-anim");</script>
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="topbar-inner">
+        <span class="topbar-official">WINNER 官方赛事网站</span>
+        <span class="topbar-meta">
+          <span>2026 夏季赛季进行中</span>
+          <a href="mailto:3608642248@qq.com">赛事咨询：3608642248@qq.com</a>
+        </span>
+      </div>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="WINNER 首页">
+        <img src="WINNER1.png" alt="WINNER">
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="打开导航">
+      <label class="nav-button" for="nav-toggle"><span></span></label>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">主页</a>
+        <a href="schedule.html">赛程表</a>
+        <a href="teams.html">车队</a>
+        <a href="register.html">报名</a>
+</nav>
+    </header>
+
+    <main>
+      <section class="admin-hero race-detail-hero">
+        <div>
+          <p class="eyebrow accent">RACE DETAIL</p>
+          <h1 id="race-detail-title">比赛详情</h1>
+          <p id="race-detail-subtitle">读取比赛信息中...</p>
+        </div>
+        <a class="button ghost" href="schedule.html">返回赛程表</a>
+      </section>
+
+      <section class="section light race-results-section" id="race-detail-root"></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="WINNER1.png" alt="WINNER">
+          <p class="footer-en">WINNER Sim Racing</p>
+          <p>WINNER 模拟赛车组委会 · 模拟赛车官方赛事组织。赛历、报名、成绩与判罚信息以此网站及官方社群发布为准。</p>
+        </div>
+        <div class="footer-col">
+          <h4>快速导航</h4>
+          <a href="index.html">网站主页</a>
+          <a href="schedule.html">赛季赛程表</a>
+          <a href="teams.html">参赛车队</a>
+          <a href="register.html">车手报名</a>
+</div>
+        <div class="footer-col">
+          <h4>赛事体系</h4>
+          <a href="index.html#series">WINNER GT 锦标赛</a>
+          <a href="index.html#series">耐力挑战赛</a>
+          <a href="index.html#series">新秀训练营</a>
+          <a href="index.html#standards">办赛标准</a>
+        </div>
+        <div class="footer-col">
+          <h4>联系组委会</h4>
+          <a href="mailto:3608642248@qq.com">3608642248@qq.com</a>
+          <a href="index.html#contact">商务与赞助合作</a>
+          <a href="register.html">报名咨询</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 WINNER 模拟赛车 WINNER · 保留所有权利</span>
+        <span>本网站为模拟赛车爱好者赛事平台，赛事内容不涉及真实道路驾驶。</span>
+      </div>
+    </footer>
+
+<script src="schedule-data.js"></script>
+    <script src="registration-data.js"></script>
+    <script src="team-store.js"></script>
+    <script src="media-store.js"></script>
+    <script src="race-detail.js"></script>
+    <script src="page-transition.js"></script>
+  </body>
+</html>

@@ -1,0 +1,161 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+:root {
+  --shell-header-h: 68px;
+  --shell-header-h-sm: 56px;
+}
+
+
+
+
+
+
+html body .site-header {
+  height: var(--shell-header-h) !important;
+  min-height: var(--shell-header-h) !important;
+  max-height: var(--shell-header-h) !important;
+}
+
+@media (max-width: 768px) {
+  html body .site-header {
+    height: var(--shell-header-h-sm) !important;
+    min-height: var(--shell-header-h-sm) !important;
+    max-height: var(--shell-header-h-sm) !important;
+    
+    padding: 0 16px !important;
+  }
+}
+
+
+
+
+@media (max-width: 980px) {
+  html body .site-header .site-nav:not(.nav-return) {
+    top: var(--shell-header-h) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  html body .site-header .site-nav:not(.nav-return) {
+    top: var(--shell-header-h-sm) !important;
+  }
+}
+
+
+
+
+
+
+
+
+
+main.shell-main {
+  width: calc(100% - 96px);
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  min-width: 0;
+  
+  overflow-x: clip;
+  overflow-clip-margin: 8px;
+}
+
+@media (min-width: 1441px) {
+  main.shell-main {
+    width: 1440px;
+  }
+}
+
+@media (max-width: 1080px) {
+  main.shell-main {
+    width: calc(100% - 48px);
+  }
+}
+
+@media (max-width: 768px) {
+  main.shell-main {
+    width: calc(100% - 32px);
+  }
+}
+
+@media (max-width: 480px) {
+  main.shell-main {
+    width: calc(100% - 24px);
+  }
+}
+
+
+
+html body main.shell-main > section {
+  
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+
+
+
+
+html body .site-footer {
+  padding-left: 48px;
+  padding-right: 48px;
+}
+
+html body .site-footer .footer-grid {
+  grid-template-columns: minmax(240px, 1.4fr) repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 1080px) {
+  html body .site-footer {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (max-width: 980px) {
+  html body .site-footer .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  html body .site-footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  html body .site-footer .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  html body .site-footer {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
+
+
+
+
+
+@supports (corner-shape: squircle) {
+  html body :is(.tm-btn, .tm-card, .results-empty, .section.dark, .admin-panel, .admin-panel-head) {
+    corner-shape: squircle;
+  }
+}

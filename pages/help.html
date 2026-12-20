@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="zh-CN" id="fp-skin">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>系统帮助 · WINNER</title>
+    <link rel="canonical" href="https://tzccgt.cn/help.html">
+    <meta name="description" content="WINNER 系统帮助文档：报名流程、车手测试、赛事规则、赛季积分、申诉举报与常见问题。">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WINNER">
+    <meta property="og:title" content="系统帮助 · 文档中心 | WINNER">
+    <meta property="og:description" content="赛事参与全流程指南：报名、车手测试、规则、积分、申诉与常见问题。">
+    <meta property="og:image" content="https://tzccgt.cn/assets/img/winner-wordmark.webp">
+    <meta property="og:url" content="https://tzccgt.cn/help.html">
+    <link rel="icon" type="image/webp" href="favicon.webp?v=145366996">
+    <link rel="apple-touch-icon" href="apple-touch-icon.webp?v=273698203">
+    <link rel="preload" href="vendor/fonts/smiley-sans-zzz.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-sans-var.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-cond-600.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="_tz-page-help.css?v=927765146">
+    <script>document.documentElement.classList.add("js-anim");</script>
+    <script>
+      (function () {
+        var t = "apple";
+        try { t = window.localStorage.getItem("tzcc.theme.v1") === "classic" ? "classic" : "apple"; } catch (e) {}
+        document.documentElement.classList.add(t === "classic" ? "theme-classic" : "theme-apple");
+        try {
+          if (window.localStorage.getItem("tzcc.darkmode.v1") === "dark") {
+            document.documentElement.classList.add("theme-dark");
+          } else if (window.localStorage.getItem("tzcc.darkmode.v1") === null) {
+            document.documentElement.classList.add("theme-dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebPage","name":"系统帮助 · 文档中心","description":"WINNER 系统帮助文档：报名流程、车手测试、赛事规则、赛季积分、申诉举报与常见问题。","url":"https://tzccgt.cn/help.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WINNER 模拟赛车赛事平台","url":"https://tzccgt.cn/"}}
+    </script>
+</head>
+  <body data-feature="help" class="page-sub help-page">
+<div class="topbar">
+      <div class="topbar-inner">
+        <span class="topbar-official">WINNER 官方赛事网站</span>
+        <span class="topbar-meta">
+          赛事咨询：QQ:3515138405
+        </span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="WINNER 首页">
+        <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER" width="800" height="427">
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="打开导航">
+      <label class="nav-button" for="nav-toggle"><span></span></label>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">赛事</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">赛程与直播</p>
+            <a data-feature="schedule" href="schedule.html">赛程</a>
+            <a data-feature="calendar" href="calendar.html">赛历</a>
+            <a data-feature="live" data-racing-link="live" href="live.html">赛事直播</a>
+            <p class="nav-dropdown-group">赛事与参与</p>
+            <a href="index.html#series">赛事体系</a>
+            <a href="series.html">赛事详情</a>
+            <a data-feature="driverTest" href="test.html">车手测试</a>
+            <a data-feature="registration" href="championship.html">车手报名</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">数据</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">榜单</p>
+            <a data-feature="seasons" href="seasons.html">车手积分榜</a>
+            <a data-feature="speedRanking" href="speed-ranking.html">圈速榜</a>
+            <a data-feature="ratings" href="ratings.html">车手评级</a>
+            <p class="nav-dropdown-group">比赛</p>
+            <a data-feature="speedRanking" href="timing.html">实时计时</a>
+            <a data-feature="entrylist" href="entrylist.html">参赛名单</a>
+            <a data-feature="teams" href="teams.html">车队</a>
+            <p class="nav-dropdown-group">档案</p>
+            <a data-feature="driverCareer" href="driver.html">车手生涯</a>
+            <a data-feature="tracks" data-racing-link="tracks" href="tracks.html">赛道资料</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">社区</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">社区</p>
+            <a data-feature="community" href="community-feed.html">社区动态</a>
+            <a data-feature="community" href="community-register.html">社区报名</a>
+            <a data-feature="community" href="community-create.html">社区比赛创建</a>
+            <p class="nav-dropdown-group">内容</p>
+            <a data-feature="news" href="news.html">新闻</a>
+            <a data-feature="gallery" href="gallery.html">赛事相册</a>
+            <a href="showcase.html">实机演示</a>
+          </div>
+        </div>
+<div class="nav-dropdown nav-dropdown--about">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">关于</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">关于</p>
+            <a href="about.html">关于我们</a>
+            <a data-feature="associations" href="associations.html">赛会</a>
+            <p class="nav-dropdown-group">规则与治理</p>
+            <a data-feature="rules" href="rules.html">线上竞赛规则</a>
+            <a data-feature="penalties" href="penalties.html">判罚公示</a>
+            <a data-feature="reports" href="reports.html">举报与申诉</a>
+            <a data-feature="bans" href="bans.html">封禁公示</a>
+            <p class="nav-dropdown-group">帮助</p>
+            <a data-feature="help" href="help.html">系统帮助</a>
+            <a data-feature="updates" href="updates.html">更新日志</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="admin-hero admin-hero-compact help-hero">
+        <div>
+          <p class="eyebrow accent">DOCUMENTATION · HELP CENTER</p>
+          <h1>系统帮助</h1>
+          <p>赛事参与全流程指南：从注册报名到车手测试、从赛事规则到积分申诉，遇到问题先看这里。</p>
+        </div>
+        <div class="hero-actions">
+          <a data-feature="register" class="button primary compact-button" href="register.html">开始报名</a>
+          <a data-feature="driverTest" class="button ghost compact-button" href="test.html">车手测试</a>
+        </div>
+      </section>
+
+      <section class="section light help-layout">
+        
+        <aside class="help-sidebar" aria-label="文档目录">
+          <p class="help-sidebar-title">文档目录</p>
+          <nav class="help-nav" id="help-nav">
+            <a href="#quick-start" class="help-link active" data-help-link="quick-start"><span class="help-index">01</span>快速开始</a>
+            <a href="#registration" class="help-link" data-help-link="registration"><span class="help-index">02</span>报名指南</a>
+            <a href="#driver-test" class="help-link" data-help-link="driver-test"><span class="help-index">03</span>车手测试</a>
+            <a href="#rules" class="help-link" data-help-link="rules"><span class="help-index">04</span>赛事规则</a>
+            <a href="#seasons" class="help-link" data-help-link="seasons"><span class="help-index">05</span>赛季与积分</a>
+            <a href="#appeals" class="help-link" data-help-link="appeals"><span class="help-index">06</span>申诉与举报</a>
+            <a href="#faq" class="help-link" data-help-link="faq"><span class="help-index">07</span>常见问题</a>
+            <a href="#contact" class="help-link" data-help-link="contact"><span class="help-index">08</span>联系组委会</a>
+          </nav>
+          <div class="help-sidebar-foot">
+            <p class="admin-help">找不到答案？</p>
+            <a class="button ghost compact-button" href="help.html#contact">联系组委会</a>
+          </div>
+        </aside>
+
+        
+        <div class="help-content" id="help-content">
+          <article class="help-article" id="quick-start">
+            <p class="eyebrow accent">GETTING STARTED</p>
+            <h2>快速开始</h2>
+            <p class="help-lead">四步完成参赛准备：注册账号 → 绑定 Steam → 通过车手测试 → 报名赛事。</p>
+            <ol class="help-steps">
+              <li>
+                <strong>注册账号</strong>
+                <p>点击右上角「登录 / 注册」，使用用户名和密码创建账号。注册时需要填写并验证 Steam ID，这是赛事身份核对的基础。</p>
+                <a data-feature="register" class="help-link-inline" href="register.html">前往注册 →</a>
+              </li>
+              <li>
+                <strong>绑定 Steam</strong>
+                <p>登录后进入「个人设置 → 游戏绑定」，确认 Steam 账号绑定正确。已绑定的账号会显示车手名与「已验证」状态，可随时更换或解绑。</p>
+                <a class="help-link-inline" href="profile.html">前往个人设置 →</a>
+              </li>
+              <li>
+                <strong>通过车手测试</strong>
+                <p>首次测试前需要完整观看《旗语与发车》教学视频，之后参加规则答题。测试成绩会永久记录，作为部分赛事的准入条件。</p>
+                <a data-feature="driverTest" class="help-link-inline" href="test.html">前往车手测试 →</a>
+              </li>
+              <li>
+                <strong>报名赛事</strong>
+                <p>在赛程或赛历中选择目标比赛提交报名，也可以先在赛季页报名整个赛季，通过审批后再逐站报名。</p>
+                <a data-feature="schedule" class="help-link-inline" href="schedule.html">前往赛程 →</a>
+              </li>
+            </ol>
+          </article>
+
+          <article class="help-article" id="registration">
+            <p class="eyebrow accent">REGISTRATION</p>
+            <h2>报名指南</h2>
+            <p class="help-lead">WINNER 报名分「单场报名」和「赛季报名」两种方式，都需要组委会审批。</p>
+
+            <h3>单场报名</h3>
+            <p>在赛程或赛历中找到目标比赛，点击报名按钮。报名表单需要填写：姓名、车队、车型、车号。提交后状态为「待审核」，组委会审核通过后变为「已批准」，此时席位才算确认。</p>
+            <p class="help-note">报名截止时间以比赛详情页显示为准。截止后系统不再接受新的报名。</p>
+
+            <h3>赛季报名与分站报名</h3>
+            <p>赛季页可以报名整个赛季。赛季报名通过审批后，才能在赛季卡片内逐站报名分站。分站报名同样需要审批，每站可分别查看已报名人数与自己的报名状态。</p>
+            <p class="help-note">未通过赛季报名审批的车手无法报名分站，这是为了保证赛季参赛名单的可控性。</p>
+
+            <h3>席位状态说明</h3>
+            <dl class="help-dl">
+              <div><dt>待审核</dt><dd>报名已提交，等待组委会审核。</dd></div>
+              <div><dt>已批准</dt><dd>席位确认，可以按公告时间进入服务器。</dd></div>
+              <div><dt>已拒绝</dt><dd>报名未通过，通常会在备注中说明原因。</dd></div>
+            </dl>
+          </article>
+
+          <article class="help-article" id="driver-test">
+            <p class="eyebrow accent">DRIVER TEST</p>
+            <h2>车手测试</h2>
+            <p class="help-lead">车手测试用于验证参赛者对竞赛规则的理解，通过后成绩永久记录。</p>
+
+            <h3>测试流程</h3>
+            <ol class="help-steps compact">
+              <li>
+                <strong>观看教学视频</strong>
+                <p>首次进入测试页需要完整观看《旗语与发车》视频，达到设定观看比例后「开始答题」按钮才会解锁。视频要求由组委会在后台配置。</p>
+              </li>
+              <li>
+                <strong>答题</strong>
+                <p>题目覆盖竞赛规则、判罚标准、旗语与发车流程。每题只能选择一次，提交后立即出分。</p>
+              </li>
+              <li>
+                <strong>查看成绩</strong>
+                <p>测试成绩会记录在个人档案中，可重复刷题提升分数。部分赛事把测试成绩作为准入条件。</p>
+              </li>
+            </ol>
+          </article>
+
+          <article class="help-article" id="rules">
+            <p class="eyebrow accent">RULES</p>
+            <h2>赛事规则</h2>
+            <p class="help-lead">WINNER 参照 LFM 标准制定判罚规则，核心是「可预期、可解释、可申诉」。</p>
+            <ul class="help-list">
+              <li><strong>赛道行为</strong>：禁止切线、恶意阻挡、故意碰撞；超车需要明确的车位优势。</li>
+              <li><strong>旗语与发车</strong>：遵守蓝旗让车、黄旗减速、红旗停车的规则；发车抢跑会被判罚。</li>
+              <li><strong>判罚标准</strong>：轻微事故警告，造成对手损失按秒数或位置处罚，恶性事件可能禁赛。</li>
+              <li><strong>回放与审查</strong>：组委会保留回放审查权，车手可通过申诉提交证据。</li>
+            </ul>
+            <a data-feature="rules" class="help-link-inline" href="rules.html">查看完整赛事规则 →</a>
+          </article>
+
+          <article class="help-article" id="seasons">
+            <p class="eyebrow accent">SEASONS &amp; STANDINGS</p>
+            <h2>赛季与积分</h2>
+            <p class="help-lead">赛季页展示赛季战报、分站报名与车手 / 车队双积分榜。</p>
+
+            <h3>赛季战报</h3>
+            <p>每张赛季卡片顶部是战报概览：赛季进度、车手领先、车队领先、最多胜场与下一站信息；下方列出各分站冠军。所有数据由分站成绩自动汇总。</p>
+
+            <h3>积分规则</h3>
+            <p>分站名次对应积分：第 1 名 25 分、第 2 名 18 分、第 3 名 15 分，依次递减至第 10 名 1 分。车队积分由所属车手成绩叠加。积分榜随成绩导入实时重算。</p>
+
+            <h3>圈速数据</h3>
+            <p>比赛详情页会显示每位车手的最快圈与理论最快圈。无效圈（出界、被删除的圈速）不计入最快圈统计，全场最快圈会高亮显示。</p>
+            <a data-feature="seasons" class="help-link-inline" href="seasons.html">查看赛季与积分榜 →</a>
+          </article>
+
+          <article class="help-article" id="appeals">
+            <p class="eyebrow accent">APPEALS &amp; REPORTS</p>
+            <h2>申诉与举报</h2>
+            <p class="help-lead">对判罚有异议可以申诉，遇到违规行为可以举报，两者都会被记录并处理。</p>
+
+            <h3>提交申诉</h3>
+            <p>进入「个人设置 → 我的数据 → 我的申诉」，点击「提交申诉」。选择申诉场次、申诉类型并填写理由（建议附上时间点与涉及车手）。提交后可以在列表中查看处理状态。</p>
+
+            <h3>举报违规</h3>
+            <p>页面右下角的举报入口可以对违规行为发起举报。举报信息只有组委会可见，处理结果会记录在封禁公示页。</p>
+
+            <h3>处理时效</h3>
+            <p>常规申诉在 3 个工作日内处理。涉及取消资格的申诉可能需要更长时间，会通过系统通知或公告说明。</p>
+          </article>
+
+                    <article class="help-article" id="faq">
+            <p class="eyebrow accent">FAQ</p>
+            <h2>常见问题</h2>
+            <p class="help-lead">点击问题展开答案，再次点击收起；支持键盘操作（Tab 聚焦，Enter / Space 切换）。</p>
+
+            <div class="tz-faq">
+              <div class="tz-faq-it" data-tz-fold data-open="0" role="region" aria-labelledby="faq-q1">
+                <h3 class="tz-faq-h">
+                  <button class="tz-faq-q" type="button" id="faq-q1" aria-expanded="false" aria-controls="faq-a1" data-tz-fold-toggle>登录后页面没有显示我的信息？</button>
+                </h3>
+                <div class="tz-faq-a tz-fold" id="faq-a1">
+                  <div class="tz-fold-inner"><div class="tz-faq-a-inner"><p>请先确认右上角显示的是你的昵称而不是「登录 / 注册」。如果已登录但内容为空，尝试刷新页面；持续异常请联系组委会并提供账号名。</p></div></div>
+                </div>
+              </div>
+              <div class="tz-faq-it" data-tz-fold data-open="0" role="region" aria-labelledby="faq-q2">
+                <h3 class="tz-faq-h">
+                  <button class="tz-faq-q" type="button" id="faq-q2" aria-expanded="false" aria-controls="faq-a2" data-tz-fold-toggle>报名后状态一直是「待审核」怎么办？</button>
+                </h3>
+                <div class="tz-faq-a tz-fold" id="faq-a2">
+                  <div class="tz-fold-inner"><div class="tz-faq-a-inner"><p>报名需要组委会人工审核，通常在报名截止前完成。如果临近比赛仍未审核，可以在官方社群提醒或在申诉中反馈。</p></div></div>
+                </div>
+              </div>
+              <div class="tz-faq-it" data-tz-fold data-open="0" role="region" aria-labelledby="faq-q3">
+                <h3 class="tz-faq-h">
+                  <button class="tz-faq-q" type="button" id="faq-q3" aria-expanded="false" aria-controls="faq-a3" data-tz-fold-toggle>Steam 账号绑定错了/被占用了？</button>
+                </h3>
+                <div class="tz-faq-a tz-fold" id="faq-a3">
+                  <div class="tz-fold-inner"><div class="tz-faq-a-inner"><p>在「个人设置 → 游戏绑定」可以更换 Steam 账号。如果提示被其他车手占用，说明该 Steam 已被绑定，请联系组委会核实处理。</p></div></div>
+                </div>
+              </div>
+              <div class="tz-faq-it" data-tz-fold data-open="0" role="region" aria-labelledby="faq-q4">
+                <h3 class="tz-faq-h">
+                  <button class="tz-faq-q" type="button" id="faq-q4" aria-expanded="false" aria-controls="faq-a4" data-tz-fold-toggle>为什么看不到分站报名按钮？</button>
+                </h3>
+                <div class="tz-faq-a tz-fold" id="faq-a4">
+                  <div class="tz-fold-inner"><div class="tz-faq-a-inner"><p>需要先完成赛季报名并通过审批，分站报名按钮才会出现；此外赛季草稿或已结束状态下不开放报名。</p></div></div>
+                </div>
+              </div>
+              <div class="tz-faq-it" data-tz-fold data-open="0" role="region" aria-labelledby="faq-q5">
+                <h3 class="tz-faq-h">
+                  <button class="tz-faq-q" type="button" id="faq-q5" aria-expanded="false" aria-controls="faq-a5" data-tz-fold-toggle>测试前的视频一直无法播放？</button>
+                </h3>
+                <div class="tz-faq-a tz-fold" id="faq-a5">
+                  <div class="tz-fold-inner"><div class="tz-faq-a-inner"><p>视频由组委会在后台配置。如果提示「视频地址尚未配置」，可以先开始答题，组委会会尽快补充。其他播放异常请检查网络或联系组委会。</p></div></div>
+                </div>
+              </div>
+              <div class="tz-faq-it" data-tz-fold data-open="0" role="region" aria-labelledby="faq-q6">
+                <h3 class="tz-faq-h">
+                  <button class="tz-faq-q" type="button" id="faq-q6" aria-expanded="false" aria-controls="faq-a6" data-tz-fold-toggle>圈速为什么显示 --？</button>
+                </h3>
+                <div class="tz-faq-a tz-fold" id="faq-a6">
+                  <div class="tz-fold-inner"><div class="tz-faq-a-inner"><p>表示该比赛还没有导入成绩，或者你在这场比赛中没有有效圈。成绩导入后会自动显示最快圈与理论最快圈。</p></div></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="help-article" id="contact">
+            <p class="eyebrow accent">CONTACT</p>
+            <h2>联系组委会</h2>
+            <p class="help-lead">文档没有覆盖的问题，欢迎通过以下方式联系。</p>
+            <dl class="help-contact">
+              <div><dt>赛事咨询</dt><dd>QQ:3515138405</dd></div>
+              <div><dt>举报与申诉</dt><dd><a data-feature="reports" href="reports.html">提交举报 / 查看我的举报</a></dd></div>
+              <div><dt>更新日志</dt><dd><a data-feature="updates" href="updates.html">查看系统更新记录</a></dd></div>
+              <div><dt>封禁公示</dt><dd><a data-feature="bans" href="bans.html">查看封禁与处罚公示</a></dd></div>
+            </dl>
+            <p class="help-note">反馈问题时请说明：使用设备与浏览器、操作步骤、出现问题的页面，必要时附截图，方便快速定位。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+<footer class="site-footer">
+      <div class="footer-grid hd-footer-grid">
+        <div class="footer-brand">
+          <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER" width="800" height="427">
+          <p class="footer-en">WINNER</p>
+          <p>WINNER 赛会 · 模拟赛车官方赛事组织。赛历、报名、成绩与判罚信息以此网站及官方社群发布为准。</p>
+        </div>
+        <div class="footer-col">
+          <h3>关于赛事</h3>
+          <a href="about.html">关于 WINNER</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+          <a href="index.html#series">赛事体系</a>
+          <a data-feature="help" href="help.html">帮助中心</a>
+        </div>
+        <div class="footer-col">
+          <h3>快速导航</h3>
+          <a href="index.html">网站主页</a>
+          <a data-feature="schedule" href="schedule.html">赛季赛程</a>
+          <a data-feature="teams" href="teams.html">参赛车队</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">车手报名</a>
+          <a href="about.html">关于我们</a>
+          <a href="privacy.html">隐私政策</a>
+          <a href="terms.html">用户协议</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a data-feature="seasons" href="seasons.html">赛季积分</a>
+          <a data-feature="associations" href="associations.html">赛会</a>
+          <a data-feature="driverTest" href="test.html">车手测试</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+          <a data-feature="bans" href="bans.html">封禁公示</a>
+        </div>
+        <div class="footer-col">
+          <h3>赛事体系</h3>
+          <a href="index.html#series">ACC 官方联赛</a>
+          <a href="index.html#series">LMU 耐力挑战</a>
+          <a href="index.html#series">F1 系列赛</a>
+          <a href="index.html#series">Everything 综合赛</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+        </div>
+        <div class="footer-col">
+          <h3>媒体</h3>
+          <a data-feature="news" href="news.html">新闻动态</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a href="showcase.html">实机演示</a>
+          <a data-feature="live" href="live.html">赛事直播</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+        </div>
+        <div class="footer-col">
+          <h3>联系与社交</h3>
+          <span class="footer-quiet">赛事咨询：QQ:3515138405</span>
+          <a href="https://space.bilibili.com/3632314183584402" target="_blank" rel="noopener">B 站官方账号</a>
+          <a href="index.html#contact">商务与赞助合作</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">报名咨询</a>
+          <a data-feature="help" href="help.html#contact">联系赛会</a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-links-label">友情链接</span>
+        <a href="https://acc.hh17.top/" target="_blank" rel="noopener">争锋小助手</a>
+      </div>
+      <div class="footer-bottom">
+        <span data-c="footer.bottom.copy">© 2026 WINNER · 保留所有权利</span>
+        <a class="footer-icp" data-icp href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" hidden></a>
+        <span class="footer-disclaimer">本网站为模拟赛车爱好者赛事平台，赛事内容不涉及真实道路驾驶。</span>
+      </div>
+    </footer>
+
+    <script src="auth.js?v=838317316"></script>
+    <script src="page-content-store.js?v=521898372"></script>
+    <script src="page-content.js?v=847775730"></script>
+    <script src="utils.js?v=125908213"></script>
+    <script src="table-scroll-hint.js?v=771967446"></script>
+    <script src="theme.js?v=300060242"></script>
+    <script src="curve-loader.js?v=253747300"></script>
+    <script src="page-transition.js?v=687601082"></script>
+    <script src="report-float.js?v=126472250"></script>
+    <script src="ban-guard.js?v=930459178"></script>
+    <script src="nav-auth.js?v=609365097"></script>
+    <script src="nav-dropdown.js?v=819544953"></script>
+    <script src="error-guard.js?v=25492885"></script>
+    <script src="smooth-nav.js?v=318450896"></script>
+    <script src="help.js?v=469307605"></script>
+      <script src="premium-ui.js?v=652847986" defer></script>
+      <script src="fullpush-skin.js?v=582642224" defer></script>
+    <script src="stage-guard.js?v=72230442"></script>
+      <script src="feature-guard.js?v=227088604"></script>
+    <script src="vendor/gsap.min.js?v=999972741"></script>
+    <script src="motion.js?v=307992252"></script>
+      <script src="registration-link.js?v=280371306"></script>
+    <script src="error-collector.js?v=99269756" defer></script>
+      <script src="calm.js?v=275812598" defer></script>
+  <script src="enterprise.js?v=682103605" defer></script>
+  <script defer src="haute.js?v=139600524"></script>
+  <script src="spa-router.js?v=486763048"></script>
+</body>
+</html>

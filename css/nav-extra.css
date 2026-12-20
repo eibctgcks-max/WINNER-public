@@ -1,0 +1,21 @@
+
+
+
+
+
+
+
+@media (max-width: 980px) {
+  html body .site-header .site-nav:not(.nav-return) {
+    max-height: calc(100vh - 110px);
+    max-height: calc(100dvh - 110px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  html body .site-nav .nav-dropdown-menu {
+    max-height: none;
+    overflow: visible;
+  }
+}

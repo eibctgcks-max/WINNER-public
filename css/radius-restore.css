@@ -1,0 +1,553 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+:root {
+  
+  --tz-radius-xs: 6px;
+  --tz-radius-input: 12px;
+  --tz-radius-btn: 12px;
+  --tz-radius-card: 20px;
+  --tz-radius-surface: 24px;
+  --tz-radius-pill: 999px;
+  
+  --tz-radius-ad: 20px;
+  --tz-radius-ad-sm: 8px;
+
+  
+  --tz-r-xs: var(--tz-radius-xs);
+  --tz-r-sm: 8px;
+  --tz-r-md: var(--tz-radius-input);
+  --tz-r-lg: var(--tz-radius-card);
+  --tz-r-xl: var(--tz-radius-surface);
+  --tz-r-pill: var(--tz-radius-pill);
+  --c-r-card: var(--tz-radius-card);
+  --c-r-media: var(--tz-radius-card);
+  --ef-radius: var(--tz-radius-btn);
+}
+
+
+
+html.theme-apple,
+html.theme-classic,
+html.theme-dark,
+html.theme-light {
+  --radius-card: calc(20px * var(--r-scale, 1));
+  --radius-btn: calc(12px * var(--r-scale, 1));
+  --radius-btn-sm: calc(8px * var(--r-scale, 1));
+  --radius-input: calc(12px * var(--r-scale, 1));
+  --radius-pill: 999px;
+}
+
+
+
+
+
+#fp-skin body :is(
+  .button,
+  .compact-button,
+  .tz-btn-gold,
+  .tz-btn-glow,
+  .tz-btn-ghost,
+  .tz-btn-danger,
+  .tz-btn-icon,
+  .tz-tab,
+  .tz-page,
+  .tz-input,
+  .tz-input-search,
+  .tz-field,
+  .tz-select,
+  .reg-form input,
+  .reg-form select,
+  .racing-sub-guide,
+  .series-join
+) {
+  border-radius: var(--tz-radius-btn) !important;
+}
+
+
+
+#fp-skin body input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+#fp-skin body select,
+#fp-skin body textarea {
+  border-radius: var(--tz-radius-btn) !important;
+}
+
+
+
+
+#fp-skin body :is(
+  .tz-panel,
+  .tz-card-glow,
+  .tz-card-tilt,
+  .tz-card-edge,
+  .tg-card,
+  .shop-card,
+  .product-card,
+  .showcase-card,
+  .community-card,
+  .feature-card,
+  .season-card,
+  .team-card,
+  .gallery-card,
+  .sponsor-card,
+  .standards-grid article,
+  .tz-stat,
+  .shop-aside-card,
+  .cp-hero-aside,
+  .fd-composer,
+  .fd-empty-wrap,
+  .fd-hot,
+  .table-wrap,
+  .tz-empty,
+  .card-image,
+  .nav-dropdown-menu,
+  .tz-ad-frame,
+  .tz-ad,
+  .ad-rail,
+  .tz-alert,
+  .tz-toast,
+  .shop-trust,
+  .shop-sale-note,
+  .hero-sponsor
+) {
+  border-radius: var(--tz-radius-card) !important;
+}
+
+
+
+
+#fp-skin body :is(.hero, .home-hero, .schedule-hero, .admin-hero, .next-race-card) {
+  border-radius: var(--tz-radius-surface) !important;
+}
+
+
+
+
+#fp-skin body :is(
+  .series-badge,
+  .series-group-tag,
+  .home-race-badge,
+  .fp-card-no,
+  .auth-menu-item,
+  .fs-icon
+) {
+  border-radius: var(--tz-radius-sm);
+}
+
+
+
+
+#fp-skin body :is(
+  .shop-card img,
+  .product-card img,
+  .showcase-card img,
+  .feature-card img,
+  .series-cover img
+) {
+  border-radius: var(--tz-radius-card);
+}
+
+
+@media (max-width: 640px) {
+  :root {
+    --tz-radius-ad: var(--tz-radius-ad-sm);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@supports (corner-shape: squircle) {
+  #fp-skin body :is(
+    
+    .tz-panel, .tz-card-glow, .tz-card-tilt, .tz-card-edge, .tg-card,
+    .shop-card, .product-card, .showcase-card, .community-card, .feature-card,
+    .season-card, .team-card, .gallery-card, .sponsor-card, .series-card,
+    .standards-grid, .standards-grid article, .tz-stat, .shop-aside-card,
+    .cp-hero-aside, .fd-composer, .fd-empty-wrap, .fd-hot, .table-wrap,
+    .admin-table-wrap, .tz-table-wrap, .tz-glass, .tz-empty, .card-image,
+    .nav-dropdown-menu, .tz-ad-frame, .tz-ad, .tz-ad-card, .ad-rail,
+    .tz-alert, .tz-toast, .tz-tooltip, .shop-trust, .shop-sale-note,
+    .hero-sponsor, .home-race, .sponsor-wall-item, .cta-band,
+    .next-race-inner, .next-race-card, .metric-band, .footer-bottom,
+    .hero, .home-hero, .schedule-hero, .admin-hero, .shop-hero,
+    
+
+    .section-heading, .timeline, .schedule-toolbar, .schedule-table,
+    .clickable-race-row, .tg-empty, .fd-note, .admin-sidebar,
+    
+
+
+    
+
+
+    .hd-series-card, .hd-card, .hd-hero, .hd-thumb, .hd-contact, .hd-news-note,
+    .hd-empty, .countdown-unit, .tm-btn, .tm-card, .section.dark,
+    .tz-share-dialog, .tz-share-preview, .cp-panel-head,
+    .help-sidebar, .help-sidebar-foot, .help-note, .help-faq,
+    .profile-hero-card, .profile-stats, .profile-card, .registration-edit-form,
+    .reg-form, .reg-mine, .admin-panel, .admin-panel-head, .admin-mini-list,
+    .assoc-export, .team-card-body, .team-members,
+    .calendar-wrap, .calendar-grid, .cal-legend, .cal-list,
+    .empty-state, .results-empty,
+    .season-list, .season-races, .season-race-row,
+    .battle-chips, .battle-chip, .battle-winners, .battle-winner,
+    .promo-steps, .promo-admin, .changelog-list, .admin-help,
+    
+    .tz-ad-badge, .tz-ad-close, .hd-skel, .assoc-month-track, .assoc-month-bar,
+    .archive-expand, .archive-race, .rt-driver-class, .rt-lic, .showcase-live,
+    .showcase-duration, .showcase-cat, .showcase-flag, .showcase-dur, .showcase-playing,
+    .tm-class, .dash-card, .racing-empty, .racing-table-wrap
+  ),
+  #fp-skin body :is(
+    
+    .button, .compact-button, .tz-btn-gold, .tz-btn-glow, .tz-btn-ghost,
+    .tz-btn-danger, .tz-btn-icon, .tz-tab, .tz-page, .tz-input,
+    .tz-input-search, .tz-field, .tz-select, .tz-textarea, .series-join,
+    .racing-sub-guide, .nav-auth-link, .nav-dropdown-toggle, .theme-toggle,
+    .auth-btn, .site-nav, .countdown, .fp-tools, .fp-tool, .eyebrow,
+    .tz-ad-tile, .tz-ad-cta, .sponsor-logo, .auth-menu-item,
+    .tz-badge, .tz-chip, .tz-kbd, .tz-pagination, .tz-skeleton,
+    
+
+
+    .topbar, .site-header, .brand, .skip-to-main, .hero-actions,
+    .home-race-thumb, .racing-sub-url, .fd-tool, .fd-submit, .fd-btn,
+    .admin-tab, .calm-group-head, .calm-fold-toggle,
+    
+
+
+    .cp-panel, .cp-notice, .cp-state, .cp-steps, .cp-platform, .cp-copy-btn,
+    .cp-login-line, .cp-gate-hint, .cp-facts,
+    .cs-details, .cs-note, .fd-error,
+    .calendar-dow, .calendar-cell, .calendar-day,
+    .team-code, .assoc-metrics, .admin-actions,
+    .form-grid, .inline-row, .text-button,
+    .promo-code, .promo-fact, .reg-admission, .reg-mine-empty,
+    .showcase-player, .sr-class, .archive-kv,
+    .rsg-inner, .status-meta, .status-reasons, .tab-index, .tz-num
+  ) {
+    
+    corner-shape: squircle;
+  }
+
+  
+
+
+  #fp-skin body :is(img, a, article, li, th) {
+    corner-shape: squircle;
+  }
+
+  
+  #fp-skin body #aix-drop-panel,
+  #fp-skin body #aix-drop-panel-inner {
+    corner-shape: squircle;
+  }
+
+  
+
+
+
+  #aix-drop-panel,
+  #aix-drop-panel-inner,
+  .rsg-inner {
+    corner-shape: squircle;
+  }
+
+  
+  #fp-skin body input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+  #fp-skin body select,
+  #fp-skin body textarea {
+    corner-shape: squircle;
+  }
+
+  
+  #fp-skin body .help-dl > div,
+  #fp-skin body .help-contact > div {
+    corner-shape: squircle;
+  }
+
+  
+
+
+
+
+  #fp-skin body :is(
+    [class*="pill"], [class*="avatar"], [class*="dot"], [class*="switch"],
+    .promo-badge, .tz-share-close, .btn, #aix-drop-panel-close-btn, .cursor-glow
+  ) {
+    corner-shape: round;
+  }
+  
+
+  #fp-skin body input.showcase-seek:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+  #fp-skin body :is(.site-nav:not(.nav-return), .help-link) {
+    corner-shape: round;
+  }
+  
+  #fp-skin#fp-skin body :is(.battle-winner, .cal-legend) {
+    corner-shape: round;
+  }
+}
+
+
+
+
+
+#fp-skin body :is(
+  .tz-panel, .shop-card, .shop-aside-card, .series-card, .home-race,
+  .sponsor-wall-item, .sponsor-card, .table-wrap, .admin-table-wrap,
+  .tz-table-wrap, .cta-band, .tz-ad-card, .hero-sponsor, .shop-trust,
+  .standards-grid article, .next-race-card, .community-card,
+  .feature-card, .season-card, .team-card, .gallery-card, .showcase-card,
+  .product-card, .tz-stat, .fd-composer, .fd-empty-wrap, .fd-hot,
+  .tz-empty, .tg-card, .tz-glass, .tz-card-glow, .tz-card-tilt, .tz-card-edge
+) {
+  background-image: linear-gradient(var(--tz-material-1), var(--tz-material-1)) !important;
+  
+
+  border-color: var(--tz-fallback-line, var(--tz-card-line)) !important;
+  box-shadow: var(--tz-shadow-card) !important;
+}
+
+
+
+
+#fp-skin body :is(.nav-dropdown-menu, .tz-toast, .tz-tooltip, .fp-tools, .countdown) {
+  background-color: var(--tz-material-overlay) !important;
+  -webkit-backdrop-filter: var(--tz-blur-panel);
+  backdrop-filter: var(--tz-blur-panel);
+  border-color: var(--tz-card-line);
+  box-shadow: var(--tz-shadow-card) !important;
+}
+
+
+
+
+#fp-skin body :is(
+  .schedule-table, .rt-table, .results-table, .entrylist-table, .admin-table
+) thead th,
+#fp-skin body .tz-table th {
+  background-color: var(--tz-material-head) !important;
+  background-image: none;
+}
+
+
+#fp-skin body :is(
+  .schedule-table, .rt-table, .results-table, .entrylist-table, .admin-table
+) tbody td,
+#fp-skin body .tz-table td {
+  border-bottom-color: var(--tz-hairline);
+}
+
+
+
+
+#fp-skin body :is(
+  .tz-input, .tz-input-search, .tz-field, .tz-select, .tz-textarea,
+  input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+  select, textarea
+) {
+  border-color: var(--tz-field-line) !important;
+  background-image: linear-gradient(var(--tz-material-1), var(--tz-material-1)) !important;
+}
+
+
+
+
+#fp-skin body :is(.tz-btn-ghost, .button.ghost, .series-join, .theme-toggle, .tz-btn-icon) {
+  border-color: var(--tz-btn-line);
+}
+
+#fp-skin body :is(.tz-btn-ghost, .button.ghost, .series-join, .theme-toggle, .tz-btn-icon):hover {
+  background-color: var(--tz-material-2);
+}
+
+#fp-skin body .series-join.is-disabled {
+  border-color: var(--tz-card-line);
+}
+
+
+
+
+#fp-skin body :is(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  box-shadow: var(--tz-focus-ring) !important;
+}
+
+
+#fp-skin body :is(
+  input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+  select, textarea, .tz-input, .tz-select, .tz-textarea
+):focus {
+  border-color: var(--tz-line-gold-strong) !important;
+  box-shadow: var(--tz-focus-ring) !important;
+}
+
+
+
+
+#fp-skin body :is(.button.primary, .button.outline-dark, .tz-btn-gold) {
+  border-radius: var(--tz-radius-btn-primary) !important;
+}
+
+#fp-skin body :is(.button, .tz-btn-gold, .series-join) {
+  min-height: 40px;
+}
+
+#fp-skin body :is(.theme-toggle, .auth-btn, .tz-tab, .tz-page, .tz-btn-icon) {
+  min-height: 32px;
+}
+
+
+
+
+#fp-skin body :is(.site-nav, .home-race, .sponsor-wall-item) {
+  border-radius: var(--tz-radius-card);   
+}
+
+#fp-skin body .standards-grid {
+  border-radius: var(--tz-radius-surface); 
+}
+
+#fp-skin body :is(.home-race-thumb, .tz-ad-tile, .tz-ad-cta) {
+  border-radius: var(--tz-radius-btn);     
+}
+
+
+
+
+
+#fp-skin body :is(.countdown, .fp-card-no, .fp-tool, .site-footer) {
+  border-color: var(--tz-card-line) !important;
+}
+
+
+
+
+
+
+
+#fp-skin body :is(.race-detail-empty, .penalty-board, .driver-detail-panel, .rt-empty) {
+  border-radius: var(--tz-radius-card) !important;
+}
+
+
+.race-detail-empty {
+  overflow: hidden;
+}
+
+
+#fp-skin body .rt-empty {
+  overflow: hidden;
+}
+
+
+
+
+
+
+
+
+#fp-skin body :is(.button.ghost, .button.compact-button:not(.primary), .button.ghost.compact-button) {
+  border-radius: var(--tz-radius-btn) !important;
+}
+
+
+
+
+#fp-skin body .rt-table-wrap {
+  border-radius: var(--tz-radius-card);
+}
+
+
+
+
+
+.race-detail-empty,
+.rt-empty,
+.rt-table-wrap,
+.penalty-board,
+.driver-detail-panel {
+  border-radius: var(--tz-radius-card, 20px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@supports not (corner-shape: squircle) {
+  #fp-skin body :is(
+    .tz-panel, .tz-card-glow, .tz-card-tilt, .tz-card-edge, .tg-card,
+    .shop-card, .product-card, .showcase-card, .community-card, .feature-card,
+    .season-card, .team-card, .gallery-card, .sponsor-card, .series-card,
+    .standards-grid article, .tz-stat, .shop-aside-card, .cp-hero-aside,
+    .fd-composer, .fd-empty-wrap, .fd-hot, .table-wrap, .admin-table-wrap,
+    .tz-table-wrap, .tz-glass, .tz-empty, .card-image, .nav-dropdown-menu,
+    .tz-ad-frame, .tz-ad, .tz-ad-card, .ad-rail, .tz-alert,
+    .shop-trust, .shop-sale-note, .hero-sponsor, .home-race, .sponsor-wall-item,
+    .cta-band, .next-race-inner, .next-race-card, .metric-band, .footer-bottom
+  ) {
+    --tz-fallback-line: rgba(255, 255, 255, 0.04);
+    border-radius: calc(var(--tz-r-card, 20px) + 2px) !important;
+  }
+}

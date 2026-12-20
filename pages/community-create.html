@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="zh-CN" id="fp-skin">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WINNER">
+    <meta property="og:title" content="创建社区比赛 | WINNER">
+    <meta property="og:description" content="WINNER 社区赛事创建：填写赛事名称、赛道、日期、组别、赛制、人数上限与报名截止，提交后进入待审核并生成分享链接。">
+    <meta property="og:image" content="https://tzccgt.cn/tzcc-logo.webp">
+    <meta property="og:url" content="https://tzccgt.cn/community-create.html">
+    <meta name="twitter:card" content="summary">
+
+    <title>创建社区比赛 · WINNER</title>
+    <link rel="canonical" href="https://tzccgt.cn/community-create.html">
+    <meta name="description" content="WINNER 社区赛事创建：填写赛事名称、赛道、日期、组别、赛制、人数上限与报名截止，提交后进入待审核并生成分享链接。">
+    <link rel="icon" type="image/webp" href="favicon.webp?v=145366996">
+    <link rel="apple-touch-icon" href="apple-touch-icon.webp?v=273698203">
+    <link rel="preload" href="vendor/fonts/smiley-sans-zzz.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-sans-var.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-cond-600.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="_tz-page-community-create.css?v=668429586">
+    <script>document.documentElement.classList.add("js-anim");</script>
+    <script>
+      (function () {
+        var t = "apple";
+        try { t = window.localStorage.getItem("tzcc.theme.v1") === "classic" ? "classic" : "apple"; } catch (e) {}
+        document.documentElement.classList.add(t === "classic" ? "theme-classic" : "theme-apple");
+        document.documentElement.classList.add("theme-dark");
+      })();
+    </script>
+    <script>
+      (function () {
+        
+        window.setTimeout(function () {
+          if (!document.body || !document.body.classList.contains("page-ready")) {
+            document.documentElement.classList.add("page-loading");
+          }
+        }, 350);
+      })();
+    </script>
+
+
+
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebPage","name":"创建社区比赛","description":"WINNER 社区赛事创建：填写赛事名称、赛道、日期、组别、赛制、人数上限与报名截止，提交后进入待审核并生成分享链接。","url":"https://tzccgt.cn/community-create.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WINNER 模拟赛车赛事平台","url":"https://tzccgt.cn/"}}
+    </script>
+</head>
+  <body data-feature="community" class="page-sub cp-body">
+    <div class="page-loader" aria-hidden="true"><span class="page-loader-ring"></span></div>
+<div class="topbar">
+      <div class="topbar-inner">
+        <span class="topbar-official">WINNER 官方赛事网站</span>
+        <span class="topbar-meta">
+          赛事咨询：QQ:3515138405
+        </span>
+      </div>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="WINNER 首页">
+        <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER">
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="打开导航">
+      <label class="nav-button" for="nav-toggle"><span></span></label>
+            <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">赛事</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">赛程与直播</p>
+            <a data-feature="schedule" href="schedule.html">赛程</a>
+            <a data-feature="calendar" href="calendar.html">赛历</a>
+            <a data-feature="live" data-racing-link="live" href="live.html">赛事直播</a>
+            <p class="nav-dropdown-group">赛事与参与</p>
+            <a href="index.html#series">赛事体系</a>
+            <a href="series.html">赛事详情</a>
+            <a data-feature="driverTest" href="test.html">车手测试</a>
+            <a data-feature="registration" href="championship.html">车手报名</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">数据</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">榜单</p>
+            <a data-feature="seasons" href="seasons.html">车手积分榜</a>
+            <a data-feature="speedRanking" href="speed-ranking.html">圈速榜</a>
+            <a data-feature="ratings" href="ratings.html">车手评级</a>
+            <p class="nav-dropdown-group">比赛</p>
+            <a data-feature="speedRanking" href="timing.html">实时计时</a>
+            <a data-feature="entrylist" href="entrylist.html">参赛名单</a>
+            <a data-feature="teams" href="teams.html">车队</a>
+            <p class="nav-dropdown-group">档案</p>
+            <a data-feature="driverCareer" href="driver.html">车手生涯</a>
+            <a data-feature="tracks" data-racing-link="tracks" href="tracks.html">赛道资料</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">社区</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">社区</p>
+            <a data-feature="community" href="community-feed.html">社区动态</a>
+            <a data-feature="community" href="community-register.html">社区报名</a>
+            <a data-feature="community" href="community-create.html">社区比赛创建</a>
+            <p class="nav-dropdown-group">内容</p>
+            <a data-feature="news" href="news.html">新闻</a>
+            <a data-feature="gallery" href="gallery.html">赛事相册</a>
+            <a href="showcase.html">实机演示</a>
+          </div>
+        </div>
+<div class="nav-dropdown nav-dropdown--about">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">关于</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">关于</p>
+            <a href="about.html">关于我们</a>
+            <a data-feature="associations" href="associations.html">赛会</a>
+            <p class="nav-dropdown-group">规则与治理</p>
+            <a data-feature="rules" href="rules.html">线上竞赛规则</a>
+            <a data-feature="penalties" href="penalties.html">判罚公示</a>
+            <a data-feature="reports" href="reports.html">举报与申诉</a>
+            <a data-feature="bans" href="bans.html">封禁公示</a>
+            <p class="nav-dropdown-group">帮助</p>
+            <a data-feature="help" href="help.html">系统帮助</a>
+            <a data-feature="updates" href="updates.html">更新日志</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="cs-page cp-page">
+      
+      <section class="cs-hero cp-hero" aria-labelledby="page-title">
+        <div class="cs-hero-inner">
+          <div class="cs-hero-main">
+            <nav class="cp-crumbs" aria-label="面包屑">
+              <ol>
+                <li></li>
+                <li><a href="community-feed.html">社区</a></li>
+                <li aria-current="page">社区比赛创建</li>
+              </ol>
+            </nav>
+            <p class="cs-kicker">COMMUNITY ORGANIZER · 社区主办方</p>
+            <h1 class="cs-hero-title" id="page-title">创建社区比赛</h1>
+            <p class="cs-hero-lead">
+              面向社区主办方：填写赛事信息并提交审核，支持自行组织 iRacing 比赛，也可选择 Assetto Corsa Competizione。审核通过后，赛事会出现在社区赛事列表中并开放报名；社区赛事由社区主办，非官方锦标赛。
+            </p>
+            <div class="cs-hero-meta">
+              <span class="cp-badge cp-badge--neutral">非官方赛事</span>
+              <span class="cp-badge">提交后待审核</span>
+              <span class="cp-badge cp-badge--neutral">服务端保存</span>
+            </div>
+          </div>
+          <aside class="cp-hero-aside" aria-label="创建流程">
+            <p class="cp-hero-aside-title">HOW IT WORKS</p>
+            <dl class="cp-facts">
+              <div><dt>审核状态</dt><dd>待审核</dd></div>
+              <div><dt>审核通过</dt><dd>开放报名</dd></div>
+              <div><dt>赛事性质</dt><dd>社区主办</dd></div>
+            </dl>
+            <div class="cp-hero-actions">
+              <a class="button ghost" href="#my-events">我创建的赛事</a>
+            </div>
+            <p class="cp-hero-note">请确保赛事信息真实、可联系；虚假赛事或收费欺诈将被下架并限制创建权限。</p>
+          </aside>
+        </div>
+      </section>
+
+      
+      <section class="cs-section" id="create" aria-labelledby="create-title">
+        <div class="cs-section-head">
+          <span class="cs-eyebrow">/ 01</span>
+          <h2 class="cs-title" id="create-title">赛事信息</h2>
+          <i class="cs-rule" aria-hidden="true"></i>
+        </div>
+        <div class="cp-notice" role="note">
+          <span class="cp-notice-icon" aria-hidden="true">i</span>
+          <div>
+            <p><strong>社区赛事由社区主办，非官方锦标赛。</strong>请提前确认平台、session / 服务器、语音频道、判罚标准与奖品安排；组委会仅提供信息展示与报名工具。</p>
+            <p>赛事创建后状态为「待审核」；审核通过前不会出现在公开的社区赛事列表中。</p>
+          </div>
+        </div>
+
+        <div class="cp-split">
+          <div class="cp-panel">
+            <div class="cp-form-error-summary" id="create-summary" role="alert" hidden>
+              <p>请修正以下问题后再提交：</p>
+              <ul id="create-summary-list"></ul>
+            </div>
+
+            <div class="cp-success" id="create-success" role="status" hidden>
+              <div class="cp-success-head">
+                <span class="cp-success-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+                <h3 class="cp-success-title">赛事已创建，正在打开详情页…</h3>
+              </div>
+              <p class="cp-success-text" id="create-success-text">状态为「待审核」，审核通过后开放报名。</p>
+              <div class="cp-success-actions">
+                <a class="button ghost" id="create-success-link" href="community-register.html">如果页面没有自动跳转，点此打开详情</a>
+              </div>
+            </div>
+
+            <form class="cp-form is-wide" id="create-form" novalidate>
+              <div class="cp-form-grid">
+                <div class="cp-field" data-field="platform">
+                  <label for="create-platform">游戏平台 <span class="cp-required" aria-hidden="true">*</span></label>
+                  <select id="create-platform" name="platform" required aria-describedby="create-platform-hint" data-describedby="create-platform-hint">
+                    <option value="iRacing" selected>iRacing</option>
+                    <option value="Assetto Corsa Competizione">Assetto Corsa Competizione（ACC）</option>
+                    <option value="其他">其他平台</option>
+                  </select>
+                  <p class="cp-field-hint" id="create-platform-hint">选择 iRacing 时，请先在 iRacing 内创建 session，并把 session 名称填入赛事说明。</p>
+                  <p class="cp-field-error" id="create-platform-error" hidden></p>
+                </div>
+                <div class="cp-field" data-field="name">
+                  <label for="create-name">赛事名称 <span class="cp-required" aria-hidden="true">*</span></label>
+                  <input id="create-name" name="name" type="text" maxlength="40" required
+                    aria-describedby="create-name-hint" data-describedby="create-name-hint" placeholder="如：社区夜跑杯 · 第 4 站">
+                  <p class="cp-field-hint" id="create-name-hint">2–40 个字符，建议包含赛事系列与分站。</p>
+                  <p class="cp-field-error" id="create-name-error" hidden></p>
+                </div>
+              </div>
+              <div class="cp-form-grid">
+                <div class="cp-field" data-field="track">
+                  <label for="create-track">赛道 <span class="cp-required" aria-hidden="true">*</span></label>
+                  <input id="create-track" name="track" type="text" maxlength="40" list="create-track-options" required
+                    aria-describedby="create-track-hint" data-describedby="create-track-hint" placeholder="如：Monza">
+                  <datalist id="create-track-options">
+                    <option value="Monza"></option>
+                    <option value="Imola"></option>
+                    <option value="Spa-Francorchamps"></option>
+                    <option value="Silverstone"></option>
+                    <option value="Nürburgring"></option>
+                    <option value="Watkins Glen"></option>
+                    <option value="COTA"></option>
+                    <option value="Hungaroring"></option>
+                  </datalist>
+                  <p class="cp-field-hint" id="create-track-hint">填写 ACC 赛道名，便于车手识别。</p>
+                  <p class="cp-field-error" id="create-track-error" hidden></p>
+                </div>
+                <div class="cp-field" data-field="group">
+                  <label for="create-group">组别 <span class="cp-required" aria-hidden="true">*</span></label>
+                  <select id="create-group" name="group" required aria-describedby="create-group-hint" data-describedby="create-group-hint">
+                    <option value="">请选择组别</option>
+                    <option value="GT3">GT3</option>
+                    <option value="GT4">GT4</option>
+                    <option value="GT2">GT2</option>
+                    <option value="混组">混组</option>
+                    <option value="单一车型">单一车型</option>
+                  </select>
+                  <p class="cp-field-hint" id="create-group-hint">组别将显示在赛事卡与详情页。</p>
+                  <p class="cp-field-error" id="create-group-error" hidden></p>
+                </div>
+              </div>
+              <div class="cp-form-grid cp-form-grid--3">
+                <div class="cp-field" data-field="date">
+                  <label for="create-date">比赛日期 <span class="cp-required" aria-hidden="true">*</span></label>
+                  <input id="create-date" name="date" type="date" required
+                    aria-describedby="create-date-hint" data-describedby="create-date-hint">
+                  <p class="cp-field-hint" id="create-date-hint">不能早于今天。</p>
+                  <p class="cp-field-error" id="create-date-error" hidden></p>
+                </div>
+                <div class="cp-field" data-field="time">
+                  <label for="create-time">开赛时间 <span class="cp-required" aria-hidden="true">*</span></label>
+                  <input id="create-time" name="time" type="time" required
+                    aria-describedby="create-time-hint" data-describedby="create-time-hint">
+                  <p class="cp-field-hint" id="create-time-hint">北京时间（UTC+8）。</p>
+                  <p class="cp-field-error" id="create-time-error" hidden></p>
+                </div>
+                <div class="cp-field" data-field="format">
+                  <label for="create-format">赛制 <span class="cp-required" aria-hidden="true">*</span></label>
+                  <select id="create-format" name="format" required aria-describedby="create-format-hint" data-describedby="create-format-hint">
+                    <option value="">请选择赛制</option>
+                    <option value="冲刺赛">冲刺赛</option>
+                    <option value="耐力赛">耐力赛</option>
+                    <option value="练习赛">练习赛</option>
+                    <option value="计时赛">计时赛</option>
+                    <option value="双回合">双回合</option>
+                  </select>
+                  <p class="cp-field-hint" id="create-format-hint">如为特殊赛制，可在说明中补充。</p>
+                  <p class="cp-field-error" id="create-format-error" hidden></p>
+                </div>
+              </div>
+              <div class="cp-form-grid cp-form-grid--3">
+                <div class="cp-field" data-field="maxEntries">
+                  <label for="create-max">人数上限 <span class="cp-required" aria-hidden="true">*</span></label>
+                  <input id="create-max" name="maxEntries" type="number" min="2" max="60" step="1" required
+                    inputmode="numeric" aria-describedby="create-max-hint" data-describedby="create-max-hint" placeholder="2–60">
+                  <p class="cp-field-hint" id="create-max-hint">含预留席位，2–60 人。</p>
+                  <p class="cp-field-error" id="create-max-error" hidden></p>
+                </div>
+                <div class="cp-field" data-field="deadline">
+                  <label for="create-deadline">报名截止 <span class="cp-required" aria-hidden="true">*</span></label>
+                  <input id="create-deadline" name="deadline" type="date" required
+                    aria-describedby="create-deadline-hint" data-describedby="create-deadline-hint">
+                  <p class="cp-field-hint" id="create-deadline-hint">截止当天 23:59 前仍可报名。</p>
+                  <p class="cp-field-error" id="create-deadline-error" hidden></p>
+                </div>
+                <div class="cp-field" data-field="contact">
+                  <label for="create-contact">联系方式 <span class="cp-required" aria-hidden="true">*</span></label>
+                  <input id="create-contact" name="contact" type="text" maxlength="50" required
+                    aria-describedby="create-contact-hint" data-describedby="create-contact-hint" placeholder="QQ 群 / 微信 / 邮箱">
+                  <p class="cp-field-hint" id="create-contact-hint">仅对报名车手展示，请填写可联系到主办方的渠道。</p>
+                  <p class="cp-field-error" id="create-contact-error" hidden></p>
+                </div>
+              </div>
+              <div class="cp-field" data-field="description">
+                <label for="create-description">赛事说明 <span class="cp-optional" id="create-description-required">（iRacing / ACC 必填）</span></label>
+                <textarea id="create-description" name="description" maxlength="500"
+                  aria-describedby="create-description-hint" data-describedby="create-description-hint"
+                  placeholder="iRacing session 名称、服务器名、准入要求、进站规则、语音频道、奖品安排等"></textarea>
+                <p class="cp-field-hint" id="create-description-hint">iRacing 请填写 session 名称；ACC 请填写服务器名。最多 500 字，换行会保留在详情页。<span id="create-desc-count" class="cp-num">0 / 500</span></p>
+                <p class="cp-field-error" id="create-description-error" hidden></p>
+              </div>
+              <div class="cp-form-actions">
+                <button class="button primary" type="submit" id="create-submit">提交审核</button>
+                <button class="button ghost" type="reset" id="create-reset">清空</button>
+                <p class="cp-form-aside-note">提交后由组委会审核；审核通过前可在「我创建的赛事」查看状态。</p>
+              </div>
+            </form>
+          </div>
+
+          <aside class="cp-panel cp-panel--sticky" aria-labelledby="create-guide-title">
+            <div class="cp-panel-head">
+              <h3 class="cp-panel-title" id="create-guide-title">主办方须知</h3>
+              <span class="cp-panel-note">发布前必读</span>
+            </div>
+            <ol class="cs-timeline">
+              <li class="cs-timeline-item">
+                <span class="cs-timeline-dot" aria-hidden="true"></span>
+                <h4 class="cs-timeline-title">信息真实</h4>
+                <p class="cs-timeline-body">赛事名称、赛道、日期与联系方式需真实可核验；禁止冒用官方名义。</p>
+              </li>
+              <li class="cs-timeline-item">
+                <span class="cs-timeline-dot" aria-hidden="true"></span>
+                <h4 class="cs-timeline-title">规则先行</h4>
+                <p class="cs-timeline-body">提前公布组别、准入、判罚与重启规则；建议保留赛后回放与申诉窗口。</p>
+              </li>
+              <li class="cs-timeline-item">
+                <span class="cs-timeline-dot" aria-hidden="true"></span>
+                <h4 class="cs-timeline-title">尊重车手</h4>
+                <p class="cs-timeline-body">报名截止后及时确认席位；如取消赛事，请第一时间通知已报名车手。</p>
+              </li>
+              <li class="cs-timeline-item">
+                <span class="cs-timeline-dot" aria-hidden="true"></span>
+                <h4 class="cs-timeline-title">非官方声明</h4>
+                <p class="cs-timeline-body">详情页会标注「社区主办，非官方锦标赛」，请勿删改该说明。</p>
+              </li>
+            </ol>
+            <p class="cs-note">对审核结果有疑问，可联系组委会社区运营组：QQ:3515138405。</p>
+          </aside>
+        </div>
+      </section>
+
+      
+      <section class="cs-section" id="my-events" aria-labelledby="my-events-title">
+        <div class="cs-section-head">
+          <span class="cs-eyebrow">/ 02</span>
+          <h2 class="cs-title" id="my-events-title">我创建的赛事</h2>
+          <i class="cs-rule" aria-hidden="true"></i>
+        </div>
+        <p class="cs-section-lead">以下记录由服务端保存，用于展示创建结果与审核状态；登录后可在任意设备查看。</p>
+        <div class="cp-panel" id="create-mine" aria-busy="true">
+          <div class="cp-skel-stack" aria-hidden="true">
+            <span class="cp-skel cp-skel--title"></span>
+            <span class="cp-skel cp-skel--short"></span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+<footer class="site-footer">
+      <div class="footer-grid hd-footer-grid">
+        <div class="footer-brand">
+          <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER" width="800" height="427">
+          <p class="footer-en">WINNER</p>
+          <p>WINNER 赛会 · 模拟赛车官方赛事组织。赛历、报名、成绩与判罚信息以此网站及官方社群发布为准。</p>
+        </div>
+        <div class="footer-col">
+          <h3>关于赛事</h3>
+          <a href="about.html">关于 WINNER</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+          <a href="index.html#series">赛事体系</a>
+          <a data-feature="help" href="help.html">帮助中心</a>
+        </div>
+        <div class="footer-col">
+          <h3>快速导航</h3>
+          <a href="index.html">网站主页</a>
+          <a data-feature="schedule" href="schedule.html">赛季赛程</a>
+          <a data-feature="teams" href="teams.html">参赛车队</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">车手报名</a>
+          <a href="about.html">关于我们</a>
+          <a href="privacy.html">隐私政策</a>
+          <a href="terms.html">用户协议</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a data-feature="seasons" href="seasons.html">赛季积分</a>
+          <a data-feature="associations" href="associations.html">赛会</a>
+          <a data-feature="driverTest" href="test.html">车手测试</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+          <a data-feature="bans" href="bans.html">封禁公示</a>
+        </div>
+        <div class="footer-col">
+          <h3>赛事体系</h3>
+          <a href="index.html#series">ACC 官方联赛</a>
+          <a href="index.html#series">LMU 耐力挑战</a>
+          <a href="index.html#series">F1 系列赛</a>
+          <a href="index.html#series">Everything 综合赛</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+        </div>
+        <div class="footer-col">
+          <h3>媒体</h3>
+          <a data-feature="news" href="news.html">新闻动态</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a href="showcase.html">实机演示</a>
+          <a data-feature="live" href="live.html">赛事直播</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+        </div>
+        <div class="footer-col">
+          <h3>联系与社交</h3>
+          <span class="footer-quiet">赛事咨询：QQ:3515138405</span>
+          <a href="https://space.bilibili.com/3632314183584402" target="_blank" rel="noopener">B 站官方账号</a>
+          <a href="index.html#contact">商务与赞助合作</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">报名咨询</a>
+          <a data-feature="help" href="help.html#contact">联系赛会</a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-links-label">友情链接</span>
+        <a href="https://acc.hh17.top/" target="_blank" rel="noopener">争锋小助手</a>
+      </div>
+      <div class="footer-bottom">
+        <span data-c="footer.bottom.copy">© 2026 WINNER · 保留所有权利</span>
+        <a class="footer-icp" data-icp href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" hidden></a>
+        <span class="footer-disclaimer">本网站为模拟赛车爱好者赛事平台，赛事内容不涉及真实道路驾驶。</span>
+      </div>
+    </footer>
+
+    <script src="auth.js?v=838317316"></script>
+    <script src="page-content-store.js?v=521898372"></script>
+    <script src="page-content.js?v=847775730"></script>
+    <script src="utils.js?v=125908213"></script>
+    <script src="table-scroll-hint.js?v=771967446"></script>
+    <script src="theme.js?v=300060242"></script>
+    <script src="curve-loader.js?v=253747300"></script>
+    <script src="page-transition.js?v=687601082"></script>
+    <script src="registration-link.js?v=280371306"></script>
+    <script src="report-float.js?v=126472250"></script>
+    <script src="ban-guard.js?v=930459178"></script>
+    <script src="nav-dropdown.js?v=819544953"></script>
+    <script src="nav-auth.js?v=609365097"></script>
+    <script src="error-guard.js?v=25492885"></script>
+    <script src="smooth-nav.js?v=318450896" defer></script>
+    <script src="premium-ui.js?v=652847986" defer></script>
+    <script src="fullpush-skin.js?v=582642224" defer></script>
+    <script src="stage-guard.js?v=72230442"></script>
+    <script src="content-text.js?v=303659755"></script>
+    <script src="feature-guard.js?v=227088604"></script>
+    <script src="pages-common.js?v=344467086"></script>
+    <script src="community-store.js?v=117266783"></script>
+    <script src="community-create.js?v=393807606"></script>
+    <script src="error-collector.js?v=99269756" defer></script>
+      <script src="calm.js?v=275812598" defer></script>
+  <script src="enterprise.js?v=682103605" defer></script>
+  <script defer src="haute.js?v=139600524"></script>
+  <script src="spa-router.js?v=486763048"></script>
+</body>
+</html>

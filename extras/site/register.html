@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WINNER 车手报名 | WINNER 模拟赛车</title>
+    <meta name="description" content="WINNER WINNER 模拟赛车官方车手报名通道：填写赛车信息参与 GT 锦标赛、耐力挑战赛和新秀训练营。">
+    <link rel="icon" type="image/png" href="WINNER1.png">
+    <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add("js-anim");</script>
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="topbar-inner">
+        <span class="topbar-official">WINNER 官方赛事网站</span>
+        <span class="topbar-meta">
+          <span>2026 夏季赛季进行中</span>
+          <a href="mailto:3608642248@qq.com">赛事咨询：3608642248@qq.com</a>
+        </span>
+      </div>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="WINNER 首页">
+        <img src="WINNER1.png" alt="WINNER">
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="打开导航">
+      <label class="nav-button" for="nav-toggle"><span></span></label>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">主页</a>
+        <a href="schedule.html">赛程表</a>
+        <a href="teams.html">车队</a>
+        <a href="index.html#series">赛事体系</a>
+        <a href="index.html#standards">办赛标准</a>
+<a href="index.html#contact">报名咨询</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="admin-hero">
+        <div>
+          <p class="eyebrow accent">ENTRY FORM</p>
+          <h1>车手报名</h1>
+          <p>请如实填写以下信息提交报名。提交后由组委会进行席位审核，审核结果将记录于报名后台，并以官方社群通知为准。</p>
+        </div>
+        <a class="button ghost" href="index.html">返回首页</a>
+      </section>
+
+      <section class="admin-layout single-form-layout">
+        <form class="admin-form" id="registration-form" novalidate>
+          <div class="admin-form-head">
+            <div>
+              <p class="eyebrow accent">DRIVER INFO</p>
+              <h2>基本信息</h2>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <label>
+              姓
+              <input id="reg-last-name" type="text" placeholder="例如：张" required>
+            </label>
+            <label>
+              名
+              <input id="reg-first-name" type="text" placeholder="例如：三" required>
+            </label>
+          </div>
+
+          <label>
+            SteamID
+            <input id="reg-steam-id" type="text" placeholder="例如：76561198012345678" required>
+          </label>
+
+          <label>
+            车队名称
+            <input id="reg-team-name" type="text" list="team-list" placeholder="选择已注册车队，或输入名称" required>
+            <datalist id="team-list"></datalist>
+          </label>
+
+          <div class="admin-form-head" style="margin-top: 8px;">
+            <div>
+              <p class="eyebrow accent">CAR INFO</p>
+              <h2>赛车信息</h2>
+            </div>
+          </div>
+
+          <label>
+            驾驶车辆
+            <input id="reg-car-model" type="text" placeholder="例如：Ferrari 296 GT3" required>
+          </label>
+
+          <div class="form-grid">
+            <label>
+              车号
+              <input id="reg-car-number" type="text" placeholder="例如：88" required maxlength="3">
+            </label>
+            <label>
+              车手简称
+              <input id="reg-driver-code" type="text" placeholder="三位大写英文，如：TBR" required maxlength="3" style="text-transform:uppercase;">
+            </label>
+          </div>
+
+          <div id="form-error" style="display:none;color:var(--primary);font-size:13px;font-weight:700;" aria-live="polite"></div>
+
+          <button class="button primary" type="submit">提交报名</button>
+        </form>
+
+        <div id="success-panel" class="admin-panel" style="display:none;">
+          <div class="admin-panel-head">
+            <div>
+              <p class="eyebrow accent">SUBMITTED</p>
+              <h2>报名成功</h2>
+            </div>
+          </div>
+          <p style="color:var(--body-light);margin:16px 0;">您的报名已收到，组委会将在比赛日前完成席位审核，并通过官方社群与您联系。</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px;">
+            <a class="button primary" href="index.html">返回首页</a>
+            <a class="button ghost" href="schedule.html">查看赛程</a>
+          </div>
+        </div>
+
+        <section class="admin-panel">
+          <div class="admin-panel-head">
+            <div>
+              <p class="eyebrow accent">ENTRY NOTES</p>
+              <h2>报名须知</h2>
+            </div>
+          </div>
+          <p style="color:var(--body-light);margin:16px 0;">提交报名即视为同意以下条款：</p>
+          <div class="admin-mini-list">
+            <div><strong>信息核实</strong><span>SteamID 与车手简称须与参赛账号信息一致</span></div>
+            <div><strong>席位确认</strong><span>报名须经组委会审核，审核通过方可获得参赛席位</span></div>
+            <div><strong>赛前须知</strong><span>比赛日流程与判罚规则以组委会发布的车手手册为准</span></div>
+            <div><strong>申诉机制</strong><span>赛后申诉请在规定窗口期内通过官方社群提交</span></div>
+          </div>
+        </section>
+
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="WINNER1.png" alt="WINNER">
+          <p class="footer-en">WINNER Sim Racing</p>
+          <p>WINNER 模拟赛车组委会 · 模拟赛车官方赛事组织。赛历、报名、成绩与判罚信息以此网站及官方社群发布为准。</p>
+        </div>
+        <div class="footer-col">
+          <h4>快速导航</h4>
+          <a href="index.html">网站主页</a>
+          <a href="schedule.html">赛季赛程表</a>
+          <a href="teams.html">参赛车队</a>
+          <a href="register.html">车手报名</a>
+</div>
+        <div class="footer-col">
+          <h4>赛事体系</h4>
+          <a href="index.html#series">WINNER GT 锦标赛</a>
+          <a href="index.html#series">耐力挑战赛</a>
+          <a href="index.html#series">新秀训练营</a>
+          <a href="index.html#standards">办赛标准</a>
+        </div>
+        <div class="footer-col">
+          <h4>联系组委会</h4>
+          <a href="mailto:3608642248@qq.com">3608642248@qq.com</a>
+          <a href="index.html#contact">商务与赞助合作</a>
+          <a href="register.html">报名咨询</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 WINNER 模拟赛车 WINNER · 保留所有权利</span>
+        <span>本网站为模拟赛车爱好者赛事平台，赛事内容不涉及真实道路驾驶。</span>
+      </div>
+    </footer>
+
+<script src="schedule-data.js"></script>
+    <script src="registration-data.js"></script>
+    <script src="team-store.js"></script>
+    <script src="registration-form.js"></script>
+    <script src="page-transition.js"></script>
+  </body>
+</html>

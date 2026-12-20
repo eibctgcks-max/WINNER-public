@@ -1,0 +1,90 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 900px) {
+  html body main > section.section.tg-hero,
+  html body main > section.section.entrylist-hero {
+    padding-top: 126px !important;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1080px) {
+  html body main > section.section.tg-hero,
+  html body main > section.section.entrylist-hero {
+    padding-top: 138px !important;
+  }
+}
+
+
+
+
+
+
+
+@media (max-width: 640px) {
+  
+  .tz-ad-close {
+    min-width: 32px;
+    min-height: 32px;
+  }
+
+  
+  .tz-ad-dot {
+    min-width: 28px;
+  }
+
+  
+  #rt-tab-appeal {
+    min-width: 44px;
+    justify-content: center;
+  }
+
+  
+  .shop-card-actions .shop-card-link {
+    min-width: 44px;
+    justify-content: center;
+  }
+
+  
+  .shop-tabs .tz-tab {
+    min-width: 44px;
+    justify-content: center;
+  }
+
+  
+  .calendar-races {
+    min-height: 32px;
+    align-items: center;
+  }
+
+  .calendar-races .calendar-race {
+    width: 100%;
+    min-width: 0;
+    min-height: 32px;
+    align-items: center;
+    box-sizing: border-box;
+  }
+
+  .calendar-races .calendar-race-title {
+    font-size: 9.5px;
+    line-height: 1.15;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}

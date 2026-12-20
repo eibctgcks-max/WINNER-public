@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="zh-CN" id="fp-skin">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>判罚档案 · WINNER</title>
+    <link rel="canonical" href="https://tzccgt.cn/penalties-archive.html">
+    <meta name="description" content="WINNER 公开判罚档案：按赛季、赛道、判罚类型与车手检索历年判罚记录，逐条标注依据条款、罚则、判定人与关联场次。">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WINNER">
+    <meta property="og:title" content="判罚档案 | WINNER">
+    <meta property="og:description" content="可筛选、可追溯的公开判罚档案：依据条款、罚则、判定人与关联场次。">
+    <meta property="og:image" content="https://tzccgt.cn/tzcc-logo.webp">
+    <meta property="og:url" content="https://tzccgt.cn/penalties-archive.html">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/webp" href="favicon.webp?v=145366996">
+    <link rel="apple-touch-icon" href="apple-touch-icon.webp?v=273698203">
+    <link rel="preload" href="vendor/fonts/smiley-sans-zzz.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-sans-var.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/tzcc-cond-600.woff2?v1" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="_tz-page-penalties-archive.css?v=886952958">
+    <script>document.documentElement.classList.add("js-anim");</script>
+    <script>
+      (function () {
+        var t = "apple";
+        try { t = window.localStorage.getItem("tzcc.theme.v1") === "classic" ? "classic" : "apple"; } catch (e) {}
+        document.documentElement.classList.add(t === "classic" ? "theme-classic" : "theme-apple");
+        document.documentElement.classList.add("theme-dark");
+      })();
+    </script>
+    <script>
+      (function () {
+        window.setTimeout(function () {
+          if (!document.body || !document.body.classList.contains("page-ready")) {
+            document.documentElement.classList.add("page-loading");
+          }
+        }, 350);
+      })();
+    </script>
+
+
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebPage","name":"判罚档案","description":"WINNER 公开判罚档案：按赛季、赛道、判罚类型与车手检索历年判罚记录，逐条标注依据条款、罚则、判定人与关联场次。","url":"https://tzccgt.cn/penalties-archive.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WINNER 模拟赛车赛事平台","url":"https://tzccgt.cn/"}}
+    </script>
+</head>
+  <body data-feature="penalties" class="page-sub">
+    <div class="page-loader" aria-hidden="true"><span class="page-loader-ring"></span></div>
+
+    <div class="topbar">
+      <div class="topbar-inner">
+        <span class="topbar-official">WINNER 官方赛事网站</span>
+        <span class="topbar-meta">
+          赛事咨询：QQ:3515138405
+        </span>
+      </div>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="WINNER 首页">
+        <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER" width="800" height="427">
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="打开导航">
+      <label class="nav-button" for="nav-toggle"><span></span></label>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">赛事</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">赛程与直播</p>
+            <a data-feature="schedule" href="schedule.html">赛程</a>
+            <a data-feature="calendar" href="calendar.html">赛历</a>
+            <a data-feature="live" data-racing-link="live" href="live.html">赛事直播</a>
+            <p class="nav-dropdown-group">赛事与参与</p>
+            <a href="index.html#series">赛事体系</a>
+            <a href="series.html">赛事详情</a>
+            <a data-feature="driverTest" href="test.html">车手测试</a>
+            <a data-feature="registration" href="championship.html">车手报名</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">数据</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">榜单</p>
+            <a data-feature="seasons" href="seasons.html">车手积分榜</a>
+            <a data-feature="speedRanking" href="speed-ranking.html">圈速榜</a>
+            <a data-feature="ratings" href="ratings.html">车手评级</a>
+            <p class="nav-dropdown-group">比赛</p>
+            <a data-feature="speedRanking" href="timing.html">实时计时</a>
+            <a data-feature="entrylist" href="entrylist.html">参赛名单</a>
+            <a data-feature="teams" href="teams.html">车队</a>
+            <p class="nav-dropdown-group">档案</p>
+            <a data-feature="driverCareer" href="driver.html">车手生涯</a>
+            <a data-feature="tracks" data-racing-link="tracks" href="tracks.html">赛道资料</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">社区</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">社区</p>
+            <a data-feature="community" href="community-feed.html">社区动态</a>
+            <a data-feature="community" href="community-register.html">社区报名</a>
+            <a data-feature="community" href="community-create.html">社区比赛创建</a>
+            <p class="nav-dropdown-group">内容</p>
+            <a data-feature="news" href="news.html">新闻</a>
+            <a data-feature="gallery" href="gallery.html">赛事相册</a>
+            <a href="showcase.html">实机演示</a>
+          </div>
+        </div>
+<div class="nav-dropdown nav-dropdown--about">
+          <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false">关于</button>
+          <div class="nav-dropdown-menu">
+            <p class="nav-dropdown-group">关于</p>
+            <a href="about.html">关于我们</a>
+            <a data-feature="associations" href="associations.html">赛会</a>
+            <p class="nav-dropdown-group">规则与治理</p>
+            <a data-feature="rules" href="rules.html">线上竞赛规则</a>
+            <a data-feature="penalties" href="penalties.html">判罚公示</a>
+            <a data-feature="reports" href="reports.html">举报与申诉</a>
+            <a data-feature="bans" href="bans.html">封禁公示</a>
+            <p class="nav-dropdown-group">帮助</p>
+            <a data-feature="help" href="help.html">系统帮助</a>
+            <a data-feature="updates" href="updates.html">更新日志</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="admin-hero admin-hero-compact">
+        <div>
+          <p class="eyebrow accent">PENALTY ARCHIVE</p>
+          <h1>判罚档案</h1>
+          <p>公开可查的判罚记录档案：数据来自各场次的判罚录入与已发布的《赛事判罚决定书》，逐条标注依据条款、罚则与关联场次。判定人、公示时间等未记录字段一律留空并标注，不做补写。</p>
+          <p class="archive-hero-note">数据接口 <code class="archive-mono">GET /api/penalties</code> · 档案总数 <b id="hero-total">—</b> 条 · 覆盖场次 <b id="hero-races">—</b> 场</p>
+        </div>
+        <div class="archive-hero-actions">
+          <a class="tz-btn-ghost" href="provenance.html">成绩溯源查询</a>
+          <a class="tz-btn-ghost" href="penalties.html">判罚公示</a>
+        </div>
+      </section>
+
+      <section class="section light">
+        <div class="archive-wrap">
+          <noscript>
+            <div class="tz-alert tz-alert--warn" role="alert">
+              <span class="tz-alert-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none"><path d="M10 3 2 17h16L10 3Z" stroke="currentColor" stroke-width="1.5"></path><path d="M10 8v3.5M10 14.5v.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
+              </span>
+              <div class="tz-alert-body">
+                <p class="tz-alert-title">需要启用 JavaScript</p>
+                <p class="tz-alert-desc">判罚档案由 <code class="archive-mono">/api/penalties</code> 实时聚合，关闭脚本后无法筛选与显示。可在「判罚公示」页查看静态决定书。</p>
+              </div>
+            </div>
+          </noscript>
+
+          
+          <div class="tz-panel">
+            <div class="tz-panel-head">
+              <div>
+                <h2 class="tz-panel-title">档案概览</h2>
+                <p class="tz-panel-desc">统计口径为当前筛选结果；右侧分布条按「条数 ÷ 本组最大值」绘制。</p>
+              </div>
+              <div class="tz-panel-actions">
+                <span class="tz-badge tz-badge--gold tz-badge--dot" id="panel-total-badge">加载中</span>
+              </div>
+            </div>
+            <div class="tz-panel-body">
+              <div class="archive-stats">
+                <div class="tz-stat">
+                  <span class="tz-stat-label">当前筛选条数</span>
+                  <span class="tz-stat-value" id="stat-total">—<span class="tz-stat-unit">条</span></span>
+                  <span class="tz-stat-delta" id="stat-total-note">全部档案 — 条</span>
+                </div>
+                <div class="archive-bars" id="bars-type">
+                  <div class="archive-bars-head">
+                    <h3 class="archive-bars-title">按判罚类型</h3>
+                    <span class="archive-bars-hint">条</span>
+                  </div>
+                </div>
+                <div class="archive-bars" id="bars-season">
+                  <div class="archive-bars-head">
+                    <h3 class="archive-bars-title">按赛季</h3>
+                    <span class="archive-bars-hint">条</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          
+          <div class="tz-panel">
+            <div class="tz-panel-head">
+              <div>
+                <h2 class="tz-panel-title">筛选与搜索</h2>
+                <p class="tz-panel-desc">按赛季、赛道、判罚类型或车手/车队/条款关键词检索；每次筛选都会带上查询参数重新请求 <code class="archive-mono">/api/penalties</code>。</p>
+              </div>
+              <div class="tz-panel-actions">
+                <button class="tz-btn-ghost tz-btn--sm" type="button" id="filter-reset">重置筛选</button>
+              </div>
+            </div>
+            <div class="tz-panel-body">
+              <div class="archive-filters">
+                <label class="tz-input-search archive-search">
+                  <svg class="tz-input-search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <circle cx="9" cy="9" r="5.5" stroke="currentColor" stroke-width="1.5"></circle>
+                    <path d="M13 13l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                  </svg>
+                  <input id="filter-q" type="search" placeholder="搜索车手 / 车队 / 条款 / 理由" aria-label="搜索车手、车队、条款或判罚理由" autocomplete="off">
+                  <kbd class="tz-kbd">/</kbd>
+                </label>
+                <div class="tz-form-row">
+                  <label class="tz-form-label" for="filter-season">赛季</label>
+                  <select class="tz-select" id="filter-season">
+                    <option value="">全部赛季</option>
+                  </select>
+                </div>
+                <div class="tz-form-row">
+                  <label class="tz-form-label" for="filter-track">赛道</label>
+                  <select class="tz-select" id="filter-track">
+                    <option value="">全部赛道</option>
+                  </select>
+                </div>
+              </div>
+              <div class="archive-chips">
+                <span class="archive-chip-label">判罚类型</span>
+                <div class="archive-chip-group" id="filter-types" role="group" aria-label="按判罚类型筛选"></div>
+              </div>
+              <p class="archive-filter-summary" id="filter-summary" aria-live="polite">正在加载档案…</p>
+            </div>
+          </div>
+
+          
+          <div class="tz-panel">
+            <div class="tz-panel-head">
+              <div>
+                <h2 class="tz-panel-title">判罚记录</h2>
+                <p class="tz-panel-desc" id="table-desc">按公示日期倒序排列；点击行首箭头展开决定书全文。</p>
+              </div>
+              <div class="tz-panel-actions">
+                <span class="tz-badge" id="table-count">—</span>
+              </div>
+            </div>
+            <div class="tz-panel-body">
+              <div class="tz-table-wrap" role="region" aria-label="判罚档案列表" tabindex="0">
+                <table class="tz-table archive-table">
+                  <caption id="table-caption">判罚档案</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">日期</th>
+                      <th scope="col">场次</th>
+                      <th scope="col">车手</th>
+                      <th scope="col">车队</th>
+                      <th scope="col">判罚类型</th>
+                      <th scope="col">依据条款</th>
+                      <th scope="col">罚则</th>
+                      <th scope="col">判定人</th>
+                      <th scope="col">公示时间</th>
+                      <th scope="col">关联比赛</th>
+                    </tr>
+                  </thead>
+                  <tbody id="penalty-rows"></tbody>
+                </table>
+              </div>
+              <p class="archive-scroll-hint" id="table-scroll-hint" hidden>← 左右滑动查看完整表格 →</p>
+              <div class="archive-state" id="penalty-state" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+
+          
+          <div class="tz-panel">
+            <div class="tz-panel-head">
+              <div>
+                <h2 class="tz-panel-title">数据口径与缺口</h2>
+                <p class="tz-panel-desc">本页只展示站内已有字段；缺失项不做推断，也不填默认值。</p>
+              </div>
+            </div>
+            <div class="tz-panel-body">
+              <ul class="archive-note-list">
+                <li><b>判定人</b>：决定书与本库都没有署名干事字段，列内显示「未记录」。</li>
+                <li><b>公示时间</b>：只有决定书日期，没有独立的发布/公示时间；列内按决定书日期展示并标注。</li>
+                <li><b>车队</b>：成绩数据的 team 字段目前为空，无法回填。</li>
+                <li><b>违规类型</b>：现有分类只有「等级一/二/三 · 轻微/一般/严重」，没有「危险驾驶 / 赛道限制 / 无视蓝旗」这类行为类型字段。</li>
+                <li><b>场次关联</b>：决定书没有 raceId，按「车号 + 车手名 + 日期 ±2 天」与成绩匹配；匹配不上的记录显示「未关联」。</li>
+                <li><b>数据来源</b>：场次判罚来自后台「赛程 → 判罚」录入（罚时 / DSQ），判罚决定书来自 <code class="archive-mono">penalties-data.js</code> 归档。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid hd-footer-grid">
+        <div class="footer-brand">
+          <img loading="lazy" decoding="async" src="assets/img/winner-wordmark.webp?v=804796486" alt="WINNER" width="800" height="427">
+          <p class="footer-en">WINNER</p>
+          <p>WINNER 赛会 · 模拟赛车官方赛事组织。赛历、报名、成绩与判罚信息以此网站及官方社群发布为准。</p>
+        </div>
+        <div class="footer-col">
+          <h3>关于赛事</h3>
+          <a href="about.html">关于 WINNER</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+          <a href="index.html#series">赛事体系</a>
+          <a data-feature="help" href="help.html">帮助中心</a>
+        </div>
+        <div class="footer-col">
+          <h3>快速导航</h3>
+          <a href="index.html">网站主页</a>
+          <a data-feature="schedule" href="schedule.html">赛季赛程</a>
+          <a data-feature="teams" href="teams.html">参赛车队</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">车手报名</a>
+          <a href="about.html">关于我们</a>
+          <a href="privacy.html">隐私政策</a>
+          <a href="terms.html">用户协议</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a data-feature="seasons" href="seasons.html">赛季积分</a>
+          <a data-feature="associations" href="associations.html">赛会</a>
+          <a data-feature="driverTest" href="test.html">车手测试</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+          <a data-feature="bans" href="bans.html">封禁公示</a>
+        </div>
+        <div class="footer-col">
+          <h3>赛事体系</h3>
+          <a href="index.html#series">ACC 官方联赛</a>
+          <a href="index.html#series">LMU 耐力挑战</a>
+          <a href="index.html#series">F1 系列赛</a>
+          <a href="index.html#series">Everything 综合赛</a>
+          <a data-feature="rules" href="rules.html">赛事规则</a>
+        </div>
+        <div class="footer-col">
+          <h3>媒体</h3>
+          <a data-feature="news" href="news.html">新闻动态</a>
+          <a data-feature="gallery" href="gallery.html">赛事相册</a>
+          <a href="showcase.html">实机演示</a>
+          <a data-feature="live" href="live.html">赛事直播</a>
+          <a data-feature="updates" href="updates.html">更新日志</a>
+        </div>
+        <div class="footer-col">
+          <h3>联系与社交</h3>
+          <span class="footer-quiet">赛事咨询：QQ:3515138405</span>
+          <a href="https://space.bilibili.com/3632314183584402" target="_blank" rel="noopener">B 站官方账号</a>
+          <a href="index.html#contact">商务与赞助合作</a>
+          <a data-feature="registration" href="race.html?register=1" data-reg-action="general">报名咨询</a>
+          <a data-feature="help" href="help.html#contact">联系赛会</a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-links-label">友情链接</span>
+        <a href="https://acc.hh17.top/" target="_blank" rel="noopener">争锋小助手</a>
+      </div>
+      <div class="footer-bottom">
+        <span data-c="footer.bottom.copy">© 2026 WINNER · 保留所有权利</span>
+        <a class="footer-icp" data-icp href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" hidden></a>
+        <span class="footer-disclaimer">本网站为模拟赛车爱好者赛事平台，赛事内容不涉及真实道路驾驶。</span>
+      </div>
+    </footer>
+
+    <script src="auth.js?v=838317316"></script>
+    <script src="page-content-store.js?v=521898372"></script>
+    <script src="page-content.js?v=847775730"></script>
+    <script src="utils.js?v=125908213"></script>
+    <script src="table-scroll-hint.js?v=771967446"></script>
+    <script src="theme.js?v=300060242"></script>
+    <script src="curve-loader.js?v=253747300"></script>
+    <script src="page-transition.js?v=687601082"></script>
+    <script src="registration-link.js?v=280371306"></script>
+    <script src="report-float.js?v=126472250"></script>
+    <script src="ban-guard.js?v=930459178"></script>
+    <script src="nav-dropdown.js?v=819544953"></script>
+    <script src="nav-auth.js?v=609365097"></script>
+    <script src="error-guard.js?v=25492885"></script>
+    <script src="smooth-nav.js?v=318450896" defer></script>
+    <script src="penalties-archive.js?v=179368677"></script>
+    <script src="premium-ui.js?v=652847986" defer></script>
+    <script src="fullpush-skin.js?v=582642224" defer></script>
+    <script src="stage-guard.js?v=72230442"></script>
+    <script src="feature-guard.js?v=227088604"></script>
+    <script src="vendor/gsap.min.js?v=999972741"></script>
+    <script src="motion.js?v=307992252"></script>
+    <script src="error-collector.js?v=99269756" defer></script>
+      <script src="calm.js?v=275812598" defer></script>
+  <script src="enterprise.js?v=682103605" defer></script>
+  <script defer src="haute.js?v=139600524"></script>
+  <script src="spa-router.js?v=486763048"></script>
+</body>
+</html>
